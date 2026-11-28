@@ -105,6 +105,8 @@ import {
   ModuleDocsStructureGate,
   NATIVE_HOOK_EVENTS,
   NO_VERDICT_RECORD,
+  OPENAI_PLUGIN_HOST,
+  OPENAI_PLUGIN_RUNTIME_ROOT,
   OnboardingOrchestrator,
   PAQAD_AGENT_TOOL_MATCHER,
   PAQAD_ANY_SUBAGENT_MATCHER,
@@ -244,6 +246,7 @@ import {
   buildAnalyticsIndex,
   buildApiDocContext,
   buildBoundaryReport,
+  buildCodexPluginHookChain,
   buildCompactArtifact,
   buildControlLayerAudit,
   buildCoverageOverlay,
@@ -484,6 +487,7 @@ import {
   validateUserFlow,
   verdictSessionId,
   verifyFullSuite,
+  windowsPluginCommand,
   withSchemaMigrationLock,
   withoutRemovedRetiredFiles,
   workIsDone,
@@ -501,11 +505,11 @@ import {
   writeSkillIndexFromArtifacts,
   writeVerdictAgreement,
   writeVerificationEvidence
-} from "./chunk-MNDIAGVL.js";
-import "./chunk-YT7KYIQP.js";
-import "./chunk-NWKNIJBO.js";
-import "./chunk-HH727BKB.js";
-import "./chunk-QZYGLSRK.js";
+} from "./chunk-32Y4DQYF.js";
+import "./chunk-4JDMLTDP.js";
+import "./chunk-FSYVLYQD.js";
+import "./chunk-5W643NAP.js";
+import "./chunk-UJ27GXFS.js";
 import {
   EcosystemParserRegistry,
   StackIntrospector,
@@ -523,7 +527,7 @@ import {
   writeJsonPreservingTimestamp,
   writeOnboardingManifest,
   writeProjectProfile
-} from "./chunk-NJCFQXHN.js";
+} from "./chunk-CRGIFEIQ.js";
 import "./chunk-FQVAS2WV.js";
 import {
   AGENT_ROLES,
@@ -532,13 +536,13 @@ import {
   ROLE_TOKEN_BUDGETS,
   resolveContextBudgetForModel,
   resolveContextBudgetForModelTier
-} from "./chunk-XT45N7K2.js";
+} from "./chunk-7JQHXO3Y.js";
 import {
   ADAPTER_TYPES
 } from "./chunk-C3FH5AYD.js";
-import "./chunk-QIHQFCHB.js";
+import "./chunk-DNZDU2XN.js";
 import "./chunk-DKFOHIMU.js";
-import "./chunk-TBR64PVU.js";
+import "./chunk-GOCJQ4YJ.js";
 import {
   HEURISTIC_TOKENIZER_VERSION,
   clearTokenizerCache,
@@ -608,8 +612,8 @@ import {
   writeCompiledRules,
   writeModuleHealth,
   writeModuleHealthProfile
-} from "./chunk-FBUUUOJ6.js";
-import "./chunk-IVPPGREZ.js";
+} from "./chunk-WTBZM3OM.js";
+import "./chunk-GZ6PWQZW.js";
 import {
   AstChunker,
   CHUNKER_VERSION,
@@ -670,8 +674,8 @@ import {
   suggestPatternsForProject,
   toCrsCollectionId,
   validatePackAt
-} from "./chunk-BCVUX5PS.js";
-import "./chunk-DO526IFP.js";
+} from "./chunk-NXKRAHM4.js";
+import "./chunk-7LAAYD3J.js";
 import {
   FRAMEWORK_PACKAGE_MAP,
   buildDetectedStackProfile,
@@ -679,22 +683,22 @@ import {
   getLegacyCapabilities,
   getPrimaryStack,
   summarizeStack
-} from "./chunk-DBSQ7PHD.js";
+} from "./chunk-D2ZIQHGX.js";
 import "./chunk-K6MOAHMA.js";
 import "./chunk-HZXK65J2.js";
 import "./chunk-VAHAQVOV.js";
 import "./chunk-Y4BY35LG.js";
-import "./chunk-TFX4MDFC.js";
-import "./chunk-HULYX26E.js";
+import "./chunk-Z7JOX3NU.js";
+import "./chunk-32Z5SBJW.js";
 import "./chunk-7GJRFLQ5.js";
-import "./chunk-2GKPBFKP.js";
+import "./chunk-PXOQZB2E.js";
 import "./chunk-HEJGITDA.js";
-import "./chunk-XD6J4ZQJ.js";
+import "./chunk-L6LK34XZ.js";
 import "./chunk-F6LIB6DF.js";
-import "./chunk-VLT7T3KD.js";
-import "./chunk-73HRB4RX.js";
-import "./chunk-OXEBFC57.js";
-import "./chunk-THNFPAD7.js";
+import "./chunk-OF2CCSZ5.js";
+import "./chunk-5NXWRGXW.js";
+import "./chunk-5LVMQIKF.js";
+import "./chunk-IN25ASWK.js";
 import {
   ALWAYS_LABEL,
   DECISION_AUDIT_EVENTS,
@@ -771,8 +775,8 @@ import {
   titleCheckFor,
   toDecisionRecord,
   validateDecisionPacket
-} from "./chunk-PWOOSANH.js";
-import "./chunk-ANTLLTOX.js";
+} from "./chunk-OIPHVOJ7.js";
+import "./chunk-GFL3JZDI.js";
 import "./chunk-CJ4B24JG.js";
 import {
   ACTIVE_CAPABILITIES,
@@ -783,7 +787,7 @@ import {
   STACK_CAPABILITIES_MAP,
   isStack,
   validateCapabilitiesForStack
-} from "./chunk-3K27FBMG.js";
+} from "./chunk-G7FM7AAT.js";
 import "./chunk-Y7R46KRJ.js";
 import {
   HUD_COST_CACHE_SUFFIX,
@@ -798,10 +802,10 @@ import {
 } from "./chunk-RLWC6XFR.js";
 import "./chunk-DE72RWA7.js";
 import "./chunk-5KDVEW3I.js";
-import "./chunk-I4T6ZSTJ.js";
+import "./chunk-5E2RJC2L.js";
 import "./chunk-DPRQWAIN.js";
 import "./chunk-IYZNK7Q2.js";
-import "./chunk-WEFEQHGZ.js";
+import "./chunk-JTD4W5ZX.js";
 import {
   ANALYTICS_DECISION_PATH,
   ANALYTICS_PROVIDERS,
@@ -842,7 +846,7 @@ import {
   skillMetadataDeprecations,
   splitSkillFrontmatter,
   toLoadedSkill
-} from "./chunk-LDKFDN3R.js";
+} from "./chunk-GKISS4LS.js";
 import {
   CancelledError,
   DecisionPacketCorruptError,
@@ -879,7 +883,7 @@ import {
   setEngineLogger,
   toEngineError,
   writeProjectSecret
-} from "./chunk-H3JU5RBI.js";
+} from "./chunk-LMM6ELYR.js";
 import "./chunk-YPOHZLD5.js";
 import "./chunk-YI7GGGDM.js";
 import {
@@ -889,7 +893,7 @@ import {
   RISK_LEVELS,
   SchemaValidator,
   selectLane
-} from "./chunk-XK65VKUF.js";
+} from "./chunk-6KQ54RTC.js";
 import "./chunk-TZCIQC7B.js";
 import "./chunk-DZSC6KCZ.js";
 import {
@@ -1088,6 +1092,8 @@ export {
   NATIVE_HOOK_EVENTS,
   NO_STANDING_ANSWER_CATEGORIES,
   NO_VERDICT_RECORD,
+  OPENAI_PLUGIN_HOST,
+  OPENAI_PLUGIN_RUNTIME_ROOT,
   OnboardingOrchestrator,
   OpenAiEmbeddingProvider,
   PAQAD_AGENT_TOOL_MATCHER,
@@ -1294,6 +1300,7 @@ export {
   buildAnalyticsIndex,
   buildApiDocContext,
   buildBoundaryReport,
+  buildCodexPluginHookChain,
   buildCompactArtifact,
   buildControlLayerAudit,
   buildCoverageOverlay,
@@ -1717,6 +1724,7 @@ export {
   validateUserFlow,
   verdictSessionId,
   verifyFullSuite,
+  windowsPluginCommand,
   withSchemaMigrationLock,
   withoutRemovedRetiredFiles,
   workIsDone,

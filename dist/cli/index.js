@@ -10,17 +10,17 @@ import {
   recordRecipeInjected,
   resolveBriefSession,
   stageCommandLines
-} from "../chunk-YIQMWKTG.js";
+} from "../chunk-AYDN322R.js";
 import {
   stageSettingsReport,
   writeStageSettings
-} from "../chunk-4BR5HLS3.js";
+} from "../chunk-3L2SRRSQ.js";
 import {
   buildStageReport,
   stageReportOptions,
   stageStartRefusal,
   unknownAgentReport
-} from "../chunk-UNCCJLHQ.js";
+} from "../chunk-3DNEZLBJ.js";
 import {
   allChangedFiles,
   readLastUpdateRecord,
@@ -34,7 +34,7 @@ import {
   cleanRuleText,
   editRuleText,
   removeRuleBullet
-} from "../chunk-VY2TKYNL.js";
+} from "../chunk-W44UMDVA.js";
 import {
   AGENT_MEMORY_MAX_BYTES,
   AGENT_PERMISSION_ALLOW,
@@ -76,6 +76,7 @@ import {
   OVERRIDES_FILE,
   OVERRIDE_ADD_UNVERIFIED,
   OnboardingOrchestrator,
+  Option,
   PACK_REGISTRY_FAULT_REMEDIATION,
   PAQAD_LIVE_HOOKS,
   PAQAD_MUTATING_TOOL_MATCHER,
@@ -498,7 +499,7 @@ import {
   writeView,
   writeWorktreeInclude,
   writeYamlAtomic
-} from "../chunk-MNDIAGVL.js";
+} from "../chunk-32Y4DQYF.js";
 import {
   decodeReceiptStatement,
   latestFeatureReceipt,
@@ -510,9 +511,9 @@ import {
   readReceiptEvidenceRows,
   verifyEvidenceSeal,
   verifyReceiptSeal
-} from "../chunk-YT7KYIQP.js";
-import "../chunk-NWKNIJBO.js";
-import "../chunk-HH727BKB.js";
+} from "../chunk-4JDMLTDP.js";
+import "../chunk-FSYVLYQD.js";
+import "../chunk-5W643NAP.js";
 import {
   SKIP_NEEDS_REASON_LINE,
   SKIP_NOT_ALLOWED_LINE,
@@ -535,7 +536,7 @@ import {
   stillWaitingLine,
   writeHld,
   writeHldMarkdown
-} from "../chunk-QZYGLSRK.js";
+} from "../chunk-UJ27GXFS.js";
 import {
   PROJECT_RULES_DIR,
   RULES_ROOT,
@@ -564,7 +565,7 @@ import {
   writeDetectionReport,
   writeFrameworkVersionPreservingTimestamp,
   writeStackInventory
-} from "../chunk-NJCFQXHN.js";
+} from "../chunk-CRGIFEIQ.js";
 import {
   estimateTokens
 } from "../chunk-FQVAS2WV.js";
@@ -575,16 +576,16 @@ import {
   recordSeatedRows,
   recordWritingRow,
   scanTranscriptLines
-} from "../chunk-XT45N7K2.js";
+} from "../chunk-7JQHXO3Y.js";
 import {
   ADAPTER_TYPES,
   stageLedgerEra
 } from "../chunk-C3FH5AYD.js";
-import "../chunk-QIHQFCHB.js";
+import "../chunk-DNZDU2XN.js";
 import "../chunk-DKFOHIMU.js";
 import {
   legacyAfterWindowLines
-} from "../chunk-TBR64PVU.js";
+} from "../chunk-GOCJQ4YJ.js";
 import "../chunk-BDNBTMZL.js";
 import {
   compileRules,
@@ -594,12 +595,12 @@ import {
   queryPatterns,
   syncModuleHealth,
   writeCompiledRules
-} from "../chunk-FBUUUOJ6.js";
+} from "../chunk-WTBZM3OM.js";
 import {
   appendHooksLog,
   appendRouteTurn,
   readRouteTurns
-} from "../chunk-IVPPGREZ.js";
+} from "../chunk-GZ6PWQZW.js";
 import {
   CONTAINER_PROCESS_CAP,
   CONTAINER_WRAPPERS,
@@ -638,7 +639,7 @@ import {
   runCommandChain,
   tokenizeCommand,
   validatePackAt
-} from "../chunk-BCVUX5PS.js";
+} from "../chunk-NXKRAHM4.js";
 import {
   MODULE_REGISTRIES_UNIT,
   ONBOARDING_STAGES,
@@ -652,12 +653,12 @@ import {
   stagesBefore,
   statusLine,
   unitRowsForStage
-} from "../chunk-DO526IFP.js";
+} from "../chunk-7LAAYD3J.js";
 import {
   FRAMEWORK_PACKAGE_MAP,
   getLegacyCapabilities,
   getPrimaryStack
-} from "../chunk-DBSQ7PHD.js";
+} from "../chunk-D2ZIQHGX.js";
 import {
   CHECKS_RUNNING_CEILING_MS,
   clearAgentRunRecord,
@@ -686,53 +687,53 @@ import {
   runFixtures,
   setRuleText,
   upsertScriptEntry
-} from "../chunk-TFX4MDFC.js";
+} from "../chunk-Z7JOX3NU.js";
 import {
   isOnPath,
   loadRuleScriptMap,
   missingBinaries,
   parseScriptHeader,
   runPool
-} from "../chunk-HULYX26E.js";
+} from "../chunk-32Z5SBJW.js";
 import {
   scanWorkingTree
 } from "../chunk-7GJRFLQ5.js";
 import {
   CHANGE_METRICS_RUN_DOC_TYPE,
   RULE_RUN_DOC_TYPE
-} from "../chunk-2GKPBFKP.js";
+} from "../chunk-PXOQZB2E.js";
 import "../chunk-HEJGITDA.js";
 import {
   activeChangeFiles,
   isTestFile,
   loadChangeEvidence,
   readGitChangedFiles
-} from "../chunk-XD6J4ZQJ.js";
+} from "../chunk-L6LK34XZ.js";
 import {
   execa,
   parseCommandString
 } from "../chunk-F6LIB6DF.js";
 import {
   markerNarrationLine
-} from "../chunk-VLT7T3KD.js";
+} from "../chunk-OF2CCSZ5.js";
 import {
   bundleArtifactFile,
   checkBundleArtifacts,
   classifyBundlePath,
   laneRunsSpecPipeline,
   normalizeArtifactPath
-} from "../chunk-73HRB4RX.js";
+} from "../chunk-5NXWRGXW.js";
 import {
   compositionForRoute,
   readSessionRoute,
   writeSessionRoute
-} from "../chunk-OXEBFC57.js";
+} from "../chunk-5LVMQIKF.js";
 import {
   ROUTED_WORKFLOWS,
   isFeatureDevelopmentRoute,
   readWorkflowState,
   writeWorkflowState
-} from "../chunk-THNFPAD7.js";
+} from "../chunk-IN25ASWK.js";
 import {
   AUTO_RESPONDER,
   DECISION_CATEGORIES,
@@ -787,7 +788,7 @@ import {
   slicesView,
   suggestEarlierAnswer,
   titleActiveFeature
-} from "../chunk-PWOOSANH.js";
+} from "../chunk-OIPHVOJ7.js";
 import {
   appendModuleMapEvent,
   canTransition,
@@ -805,7 +806,7 @@ import {
   readRawModuleMap,
   reconcileModuleMap,
   writeDecision
-} from "../chunk-ANTLLTOX.js";
+} from "../chunk-GFL3JZDI.js";
 import {
   appendEvent,
   createRun,
@@ -829,7 +830,7 @@ import {
   syncProjectProfile,
   validateCapabilitiesForStack,
   writeProjectProfile
-} from "../chunk-3K27FBMG.js";
+} from "../chunk-G7FM7AAT.js";
 import "../chunk-Y7R46KRJ.js";
 import {
   hudCostCachePath,
@@ -871,7 +872,7 @@ import {
   stampFeatureDocument,
   stampMergeCommit,
   withFileLockSync
-} from "../chunk-I4T6ZSTJ.js";
+} from "../chunk-5E2RJC2L.js";
 import {
   releaseFileLock,
   releaseLock,
@@ -906,7 +907,7 @@ import {
   sha256Hex,
   stampBundleRow,
   validateVisualEvidenceRecord
-} from "../chunk-WEFEQHGZ.js";
+} from "../chunk-JTD4W5ZX.js";
 import {
   AGENT_HOST_TARGETS,
   CHIEF_ARCHITECT_AGENT_NAME,
@@ -928,7 +929,7 @@ import {
   splitSkillFrontmatter,
   stageForAgentName,
   stripPluginAgentNamespace
-} from "../chunk-LDKFDN3R.js";
+} from "../chunk-GKISS4LS.js";
 import {
   DecisionPacketCorruptError,
   FrameworkError,
@@ -936,7 +937,7 @@ import {
   SchemaVersionError,
   engineLog,
   getProjectSecret
-} from "../chunk-H3JU5RBI.js";
+} from "../chunk-LMM6ELYR.js";
 import {
   readGitState
 } from "../chunk-YPOHZLD5.js";
@@ -976,7 +977,7 @@ import {
   stripRuleMarker,
   syncFrameworkConfig,
   versionAtLeast
-} from "../chunk-XK65VKUF.js";
+} from "../chunk-6KQ54RTC.js";
 import {
   DEFAULT_BASE_BRANCH,
   DEFAULT_TRACKER_PATTERNS,
@@ -43318,8 +43319,8 @@ function defaultSliceGateSteps(options) {
   const rules = async (files) => {
     if (files.length === 0) return [];
     const [{ enforceRuleScripts }, { resolveRuleComplianceMode }] = await Promise.all([
-      import("../enforce-XNCILYHD.js"),
-      import("../capability-QS3V352C.js")
+      import("../enforce-YH7HFEQN.js"),
+      import("../capability-YJZJCFBC.js")
     ]);
     const result2 = await enforceRuleScripts({
       projectRoot,
@@ -45304,15 +45305,18 @@ function printLastUpdate(projectRoot, json2) {
   }
 }
 function createUpdateCommand() {
-  return new Command("update").description("Update framework-managed artifacts").option("--project-root <path>", "Project root", process.cwd()).option("--silent", "Suppress output; write results to audit log only").option("--json", "Print the full report as JSON instead of the summary").option("--last", "Show what the last background update did, without updating").action(async (options) => {
+  return new Command("update").description("Update framework-managed artifacts").option("--project-root <path>", "Project root", process.cwd()).option("--silent", "Suppress output; write results to audit log only").option("--json", "Print the full report as JSON instead of the summary").option("--last", "Show what the last background update did, without updating").addOption(
+    new Option("--codex-plugin", "Leave .codex/hooks.json to the OpenAI plugin").hideHelp()
+  ).action(async (options) => {
     if (options.last) {
       printLastUpdate(options.projectRoot, options.json === true);
       return;
     }
     try {
-      const report4 = await new FrameworkUpdater({ silent: options.silent === true }).run(
-        options.projectRoot
-      );
+      const report4 = await new FrameworkUpdater({
+        silent: options.silent === true,
+        codexPluginOwnsHooks: options.codexPlugin === true
+      }).run(options.projectRoot);
       if (!options.silent) {
         if (options.json) {
           console.log(JSON.stringify(report4, null, 2));
