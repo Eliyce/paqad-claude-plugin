@@ -2,7 +2,13 @@
 import { createRequire as __paqadCreateRequire } from 'module'; const require = __paqadCreateRequire(import.meta.url);
 import {
   holdRefreshContextLock
-} from "../chunk-EWDG4DVZ.js";
+} from "../chunk-N6NQRN2O.js";
+import {
+  runPrune,
+  shouldDebounce,
+  touchMarker,
+  triggerRefresh
+} from "../chunk-XZO3FAE2.js";
 import {
   buildStageBrief,
   candidatesNeedingDecision,
@@ -10,17 +16,18 @@ import {
   recordRecipeInjected,
   resolveBriefSession,
   stageCommandLines
-} from "../chunk-AYDN322R.js";
+} from "../chunk-ET647SPO.js";
+import "../chunk-UU2AJGOT.js";
 import {
   stageSettingsReport,
   writeStageSettings
-} from "../chunk-3L2SRRSQ.js";
+} from "../chunk-WMB7MAG5.js";
 import {
   buildStageReport,
   stageReportOptions,
   stageStartRefusal,
   unknownAgentReport
-} from "../chunk-3DNEZLBJ.js";
+} from "../chunk-44SVXMNH.js";
 import {
   allChangedFiles,
   readLastUpdateRecord,
@@ -28,13 +35,13 @@ import {
 } from "../chunk-53M3TVUZ.js";
 import {
   DISABLED_SESSION_DOC_TYPE
-} from "../chunk-5WKOV45V.js";
+} from "../chunk-IUHQ5ZOK.js";
 import {
   addRule,
   cleanRuleText,
   editRuleText,
   removeRuleBullet
-} from "../chunk-W44UMDVA.js";
+} from "../chunk-VG4XRFPD.js";
 import {
   AGENT_MEMORY_MAX_BYTES,
   AGENT_PERMISSION_ALLOW,
@@ -499,11 +506,10 @@ import {
   writeView,
   writeWorktreeInclude,
   writeYamlAtomic
-} from "../chunk-32Y4DQYF.js";
+} from "../chunk-GFXQ5J22.js";
 import {
   decodeReceiptStatement,
   latestFeatureReceipt,
-  moneyText,
   projectAiBomFromFeatures,
   readAllFeatureReceiptEntries,
   readAllFeatureReceipts,
@@ -511,9 +517,18 @@ import {
   readReceiptEvidenceRows,
   verifyEvidenceSeal,
   verifyReceiptSeal
-} from "../chunk-4JDMLTDP.js";
-import "../chunk-FSYVLYQD.js";
-import "../chunk-5W643NAP.js";
+} from "../chunk-G5SXL4G3.js";
+import "../chunk-ODKWI6SA.js";
+import {
+  CONTINUE_PROMPT,
+  continueLane,
+  readUsageStopFile,
+  stageWords,
+  usageStopSentence
+} from "../chunk-2HACB5CT.js";
+import "../chunk-ATJWQGKX.js";
+import "../chunk-A7CMZ6NE.js";
+import "../chunk-2B4KZN22.js";
 import {
   SKIP_NEEDS_REASON_LINE,
   SKIP_NOT_ALLOWED_LINE,
@@ -536,7 +551,7 @@ import {
   stillWaitingLine,
   writeHld,
   writeHldMarkdown
-} from "../chunk-UJ27GXFS.js";
+} from "../chunk-BXZY3FLW.js";
 import {
   PROJECT_RULES_DIR,
   RULES_ROOT,
@@ -565,7 +580,7 @@ import {
   writeDetectionReport,
   writeFrameworkVersionPreservingTimestamp,
   writeStackInventory
-} from "../chunk-CRGIFEIQ.js";
+} from "../chunk-DMD5LQA4.js";
 import {
   estimateTokens
 } from "../chunk-FQVAS2WV.js";
@@ -576,16 +591,16 @@ import {
   recordSeatedRows,
   recordWritingRow,
   scanTranscriptLines
-} from "../chunk-7JQHXO3Y.js";
+} from "../chunk-HDELZLIY.js";
 import {
   ADAPTER_TYPES,
   stageLedgerEra
 } from "../chunk-C3FH5AYD.js";
-import "../chunk-DNZDU2XN.js";
-import "../chunk-DKFOHIMU.js";
+import "../chunk-V4IBEXMG.js";
+import "../chunk-G53ONLCQ.js";
 import {
   legacyAfterWindowLines
-} from "../chunk-GOCJQ4YJ.js";
+} from "../chunk-EBO4LTX4.js";
 import "../chunk-BDNBTMZL.js";
 import {
   compileRules,
@@ -595,12 +610,11 @@ import {
   queryPatterns,
   syncModuleHealth,
   writeCompiledRules
-} from "../chunk-WTBZM3OM.js";
+} from "../chunk-PHL5UOKX.js";
 import {
-  appendHooksLog,
   appendRouteTurn,
   readRouteTurns
-} from "../chunk-GZ6PWQZW.js";
+} from "../chunk-VY2IMX7F.js";
 import {
   CONTAINER_PROCESS_CAP,
   CONTAINER_WRAPPERS,
@@ -639,7 +653,7 @@ import {
   runCommandChain,
   tokenizeCommand,
   validatePackAt
-} from "../chunk-NXKRAHM4.js";
+} from "../chunk-P3IYZIGS.js";
 import {
   MODULE_REGISTRIES_UNIT,
   ONBOARDING_STAGES,
@@ -653,12 +667,15 @@ import {
   stagesBefore,
   statusLine,
   unitRowsForStage
-} from "../chunk-7LAAYD3J.js";
+} from "../chunk-AU3OTF6H.js";
+import {
+  appendHooksLog
+} from "../chunk-Q2UJ4277.js";
 import {
   FRAMEWORK_PACKAGE_MAP,
   getLegacyCapabilities,
   getPrimaryStack
-} from "../chunk-D2ZIQHGX.js";
+} from "../chunk-AREOSO4G.js";
 import {
   CHECKS_RUNNING_CEILING_MS,
   clearAgentRunRecord,
@@ -667,7 +684,7 @@ import {
   processStartTime,
   writeAgentRunRecord,
   writeChecksRunningMarker
-} from "../chunk-K6MOAHMA.js";
+} from "../chunk-FIC2T6U6.js";
 import {
   PAQAD_STATUS_GLYPH
 } from "../chunk-HZXK65J2.js";
@@ -687,59 +704,56 @@ import {
   runFixtures,
   setRuleText,
   upsertScriptEntry
-} from "../chunk-Z7JOX3NU.js";
+} from "../chunk-QDA56HIM.js";
 import {
   isOnPath,
   loadRuleScriptMap,
   missingBinaries,
   parseScriptHeader,
   runPool
-} from "../chunk-32Z5SBJW.js";
+} from "../chunk-RI5WZHLT.js";
 import {
   scanWorkingTree
 } from "../chunk-7GJRFLQ5.js";
 import {
   CHANGE_METRICS_RUN_DOC_TYPE,
   RULE_RUN_DOC_TYPE
-} from "../chunk-PXOQZB2E.js";
+} from "../chunk-4HB5RK5W.js";
 import "../chunk-HEJGITDA.js";
 import {
   activeChangeFiles,
   isTestFile,
   loadChangeEvidence,
   readGitChangedFiles
-} from "../chunk-L6LK34XZ.js";
-import {
-  execa,
-  parseCommandString
-} from "../chunk-F6LIB6DF.js";
+} from "../chunk-4O2YD4ZN.js";
 import {
   markerNarrationLine
-} from "../chunk-OF2CCSZ5.js";
+} from "../chunk-RXWIVUJV.js";
 import {
   bundleArtifactFile,
   checkBundleArtifacts,
   classifyBundlePath,
   laneRunsSpecPipeline,
   normalizeArtifactPath
-} from "../chunk-5NXWRGXW.js";
+} from "../chunk-EPWKWKGJ.js";
 import {
   compositionForRoute,
   readSessionRoute,
   writeSessionRoute
-} from "../chunk-5LVMQIKF.js";
+} from "../chunk-DK3ZAZNE.js";
 import {
   ROUTED_WORKFLOWS,
   isFeatureDevelopmentRoute,
   readWorkflowState,
   writeWorkflowState
-} from "../chunk-IN25ASWK.js";
+} from "../chunk-VKWKLFET.js";
 import {
   AUTO_RESPONDER,
   DECISION_CATEGORIES,
   DECISION_CATEGORY_DEFAULTS,
   DECISION_EVIDENCE_DOC_TYPE,
   DecisionStore,
+  ESTIMATE_LANES,
   addWriteInOption,
   answerPendingDecision,
   appendChoice,
@@ -750,9 +764,12 @@ import {
   checkDecision,
   clearPendingLane,
   computeDecisionFingerprint,
+  computeEstimate,
   createPendingDecision,
   developmentEndRefusal,
   droppedSlices,
+  estimateLine,
+  estimateReport,
   findDecisionPrecedents,
   foldSlices,
   formatCreateOutput,
@@ -788,7 +805,10 @@ import {
   slicesView,
   suggestEarlierAnswer,
   titleActiveFeature
-} from "../chunk-OIPHVOJ7.js";
+} from "../chunk-H6HBLOWQ.js";
+import {
+  moneyText
+} from "../chunk-TL46Z4SF.js";
 import {
   appendModuleMapEvent,
   canTransition,
@@ -806,7 +826,7 @@ import {
   readRawModuleMap,
   reconcileModuleMap,
   writeDecision
-} from "../chunk-GFL3JZDI.js";
+} from "../chunk-5EVRSGDG.js";
 import {
   appendEvent,
   createRun,
@@ -817,7 +837,7 @@ import {
   readTextOrNull,
   requireRun,
   updateRun
-} from "../chunk-CJ4B24JG.js";
+} from "../chunk-NF56FCLJ.js";
 import {
   ACTIVE_CAPABILITIES,
   DOMAIN_STACK_MAP,
@@ -830,12 +850,12 @@ import {
   syncProjectProfile,
   validateCapabilitiesForStack,
   writeProjectProfile
-} from "../chunk-G7FM7AAT.js";
-import "../chunk-Y7R46KRJ.js";
+} from "../chunk-5ZGGAE7T.js";
+import "../chunk-74OT3B42.js";
 import {
   hudCostCachePath,
   writeFileAtomic
-} from "../chunk-RLWC6XFR.js";
+} from "../chunk-6DBZVCAX.js";
 import {
   toPosixPath,
   toProjectRelativePath,
@@ -845,6 +865,7 @@ import {
   require_out
 } from "../chunk-5KDVEW3I.js";
 import {
+  GIT_CHECKPOINT_REFS,
   TICKET_ACTION_IDS,
   activeChangeKey,
   addedLinesSince,
@@ -870,9 +891,16 @@ import {
   setCommitDecision,
   settleTicketAction,
   stampFeatureDocument,
-  stampMergeCommit,
+  stampMergeCommit
+} from "../chunk-7NKZUGB2.js";
+import "../chunk-NGVOMMYL.js";
+import {
+  execa,
+  parseCommandString
+} from "../chunk-QA3JJM6G.js";
+import {
   withFileLockSync
-} from "../chunk-5E2RJC2L.js";
+} from "../chunk-XYUE3COW.js";
 import {
   releaseFileLock,
   releaseLock,
@@ -883,9 +911,17 @@ import {
   describeEarlierWork
 } from "../chunk-IYZNK7Q2.js";
 import {
+  ORCHESTRATOR_AGENT,
+  laneRank,
+  listFeatureDirs,
+  liveStageAgents,
+  readChangeConstants,
+  readFeatureRecord,
+  resolveAgentIdentity
+} from "../chunk-CBGJVWVT.js";
+import {
   AGENT_ATTACHED_JOURNEY,
   HEAVY_RUN_RECLAIM_KIND,
-  ORCHESTRATOR_AGENT,
   RECORD_REPAIR_KIND,
   SKILL_USED_KIND,
   SLICE_DONE_KIND,
@@ -896,18 +932,12 @@ import {
   VISUAL_EVIDENCE_SCHEMA_VERSION,
   buildDocumentEnvelope,
   buildTextHeader,
-  laneRank,
-  listFeatureDirs,
-  liveStageAgents,
-  readChangeConstants,
-  readFeatureRecord,
   renderHeaderScript,
-  resolveAgentIdentity,
   rowRecordedAt,
   sha256Hex,
   stampBundleRow,
   validateVisualEvidenceRecord
-} from "../chunk-JTD4W5ZX.js";
+} from "../chunk-3VPLM4VR.js";
 import {
   AGENT_HOST_TARGETS,
   CHIEF_ARCHITECT_AGENT_NAME,
@@ -929,7 +959,7 @@ import {
   splitSkillFrontmatter,
   stageForAgentName,
   stripPluginAgentNamespace
-} from "../chunk-GKISS4LS.js";
+} from "../chunk-CDKUTS6I.js";
 import {
   DecisionPacketCorruptError,
   FrameworkError,
@@ -937,7 +967,7 @@ import {
   SchemaVersionError,
   engineLog,
   getProjectSecret
-} from "../chunk-LMM6ELYR.js";
+} from "../chunk-SRAW7L4N.js";
 import {
   readGitState
 } from "../chunk-YPOHZLD5.js";
@@ -977,7 +1007,7 @@ import {
   stripRuleMarker,
   syncFrameworkConfig,
   versionAtLeast
-} from "../chunk-6KQ54RTC.js";
+} from "../chunk-E53FCJIC.js";
 import {
   DEFAULT_BASE_BRANCH,
   DEFAULT_TRACKER_PATTERNS,
@@ -1001,13 +1031,14 @@ import {
   readUnitFile,
   sessionLedgerDir,
   stampSessionRow
-} from "../chunk-2XQX5CIB.js";
+} from "../chunk-J4QODNJ7.js";
 import {
   explicitSessionHint,
   keepingLedgerSessionCache,
   readLedgerSessionId,
   resolveSessionId
-} from "../chunk-F6BUWMKO.js";
+} from "../chunk-DXLUDYVF.js";
+import "../chunk-CXOSO3MD.js";
 import {
   ULID_BODY,
   chatRagPath,
@@ -1017,13 +1048,15 @@ import {
   featureFilePath,
   featureScreenshotsDir,
   isSlugSafe,
-  join,
   parseFeatureDirName,
   ulid
-} from "../chunk-4UM6CK6G.js";
+} from "../chunk-N5NGAL5F.js";
+import {
+  join
+} from "../chunk-SDHAID2P.js";
 import {
   PATHS
-} from "../chunk-UMPIHMXN.js";
+} from "../chunk-OIZMTBKP.js";
 import {
   __toESM,
   init_esm_shims
@@ -6482,11 +6515,11 @@ function parseYamlFile(file) {
 function presence(exists, presentDetail, missingDetail) {
   return { exists, detail: exists ? presentDetail : missingDetail };
 }
-function counted(count3, singular, plural3, zero) {
+function counted(count3, singular, plural4, zero) {
   if (count3 === 0) return { exists: false, detail: zero, count: count3 };
   return {
     exists: true,
-    detail: `${count3} ${count3 === 1 ? singular : plural3}`,
+    detail: `${count3} ${count3 === 1 ? singular : plural4}`,
     count: count3
   };
 }
@@ -15577,8 +15610,13 @@ function createDisableCommand() {
 // src/cli/commands/doctor.ts
 init_esm_shims();
 function createDoctorCommand() {
-  return new Command("doctor").description("Check framework health and suggest fixes").option("--project-root <path>", "Project root", process.cwd()).action(async (options) => {
-    const report4 = await new HealthChecker().run(options.projectRoot);
+  return new Command("doctor").description("Check framework health and suggest fixes").option("--project-root <path>", "Project root", process.cwd()).option(
+    "--check-remotes",
+    "Also ask each git remote, over the network with a time limit, whether it holds paqad checkpoint refs"
+  ).action(async (options) => {
+    const report4 = await new HealthChecker({ checkRemotes: options.checkRemotes === true }).run(
+      options.projectRoot
+    );
     console.log(JSON.stringify(report4, null, 2));
     process.exitCode = report4.overall_status === "fail" ? 1 : 0;
   });
@@ -29362,7 +29400,7 @@ function createIntakeCommand() {
 
 // src/cli/commands/join.ts
 init_esm_shims();
-import { existsSync as existsSync60, mkdirSync as mkdirSync23 } from "fs";
+import { existsSync as existsSync60, mkdirSync as mkdirSync22 } from "fs";
 import { join as join100 } from "path";
 
 // src/cli/commands/rag.ts
@@ -30178,41 +30216,6 @@ init_esm_shims();
 import { execFileSync as execFileSync6 } from "child_process";
 import { readFileSync as readFileSync54 } from "fs";
 import { join as join98 } from "path";
-
-// src/background/debounce-marker.ts
-init_esm_shims();
-import { mkdirSync as mkdirSync22, statSync as statSync12, utimesSync, writeFileSync as writeFileSync21 } from "fs";
-import { dirname as dirname26 } from "path";
-function shouldDebounce(markerPath, debounceMs, now2 = Date.now) {
-  if (debounceMs <= 0) {
-    return false;
-  }
-  let mtimeMs;
-  try {
-    mtimeMs = statSync12(markerPath).mtimeMs;
-  } catch {
-    return false;
-  }
-  return now2() - mtimeMs < debounceMs;
-}
-function touchMarker(markerPath, now2 = Date.now) {
-  try {
-    mkdirSync22(dirname26(markerPath), { recursive: true });
-  } catch {
-  }
-  const seconds = now2() / 1e3;
-  try {
-    utimesSync(markerPath, seconds, seconds);
-  } catch {
-    writeFileSync21(markerPath, "");
-    try {
-      utimesSync(markerPath, seconds, seconds);
-    } catch {
-    }
-  }
-}
-
-// src/rag/base-drift.ts
 var DEFAULT_BASE_DRIFT_INTERVAL_MS = 10 * 60 * 1e3;
 var STALE_LOCK_MS2 = 10 * 60 * 1e3;
 function defaultGit(projectRoot) {
@@ -31114,7 +31117,7 @@ async function recreateLocalArtifacts(projectRoot, profile, providers) {
     await writeRuleContext(projectRoot);
   }
   if (isGitIgnored(projectRoot, PATHS.VECTORS_DIR)) {
-    mkdirSync23(join100(projectRoot, PATHS.VECTORS_DIR), { recursive: true });
+    mkdirSync22(join100(projectRoot, PATHS.VECTORS_DIR), { recursive: true });
   }
   for (const dir of [
     PATHS.DECISIONS_PENDING_DIR,
@@ -31122,7 +31125,7 @@ async function recreateLocalArtifacts(projectRoot, profile, providers) {
     PATHS.DECISIONS_EXPIRED_DIR
   ]) {
     if (isGitIgnored(projectRoot, dir)) {
-      mkdirSync23(join100(projectRoot, dir), { recursive: true });
+      mkdirSync22(join100(projectRoot, dir), { recursive: true });
     }
   }
   const hookResult = installGitHooks(projectRoot);
@@ -31216,12 +31219,12 @@ init_esm_shims();
 
 // src/pipeline/route-switch.ts
 init_esm_shims();
-import { statSync as statSync13 } from "fs";
+import { statSync as statSync12 } from "fs";
 import { join as join102 } from "path";
 
 // src/pipeline/route-override-log.ts
 init_esm_shims();
-import { appendFileSync as appendFileSync6, mkdirSync as mkdirSync24, readFileSync as readFileSync56 } from "fs";
+import { appendFileSync as appendFileSync6, mkdirSync as mkdirSync23, readFileSync as readFileSync56 } from "fs";
 import { join as join101 } from "path";
 var ROUTE_OVERRIDE_FILE = ".route-overrides.jsonl";
 function overrideLogPath(projectRoot, sessionId) {
@@ -31239,7 +31242,7 @@ function appendRouteOverride(projectRoot, sessionId, input) {
     agent_label: input.agentLabel,
     ...input.reason === void 0 ? {} : { reason: input.reason }
   };
-  mkdirSync24(join101(projectRoot, sessionLedgerDir(STAGE_EVIDENCE_DOC_TYPE, sessionId)), {
+  mkdirSync23(join101(projectRoot, sessionLedgerDir(STAGE_EVIDENCE_DOC_TYPE, sessionId)), {
     recursive: true
   });
   appendFileSync6(overrideLogPath(projectRoot, sessionId), `${JSON.stringify(row2)}
@@ -31327,7 +31330,7 @@ function routeSwitchSession(root, sessionHint3, now2 = Date.now) {
   const cached = readLedgerSessionId(root);
   if (cached === null) return null;
   try {
-    const age = now2() - statSync13(join102(root, PATHS.LEDGER_SESSION_ID)).mtimeMs;
+    const age = now2() - statSync12(join102(root, PATHS.LEDGER_SESSION_ID)).mtimeMs;
     if (age > LEDGER_SESSION_RECENT_MS) return null;
   } catch {
     return null;
@@ -31413,7 +31416,7 @@ function createLaneCommand() {
 
 // src/cli/commands/managed-settings.ts
 init_esm_shims();
-import { mkdirSync as mkdirSync25, writeFileSync as writeFileSync22 } from "fs";
+import { mkdirSync as mkdirSync24, writeFileSync as writeFileSync21 } from "fs";
 import { join as join103 } from "path";
 var MANAGED_SETTINGS_FILE = "paqad.json";
 var MANAGED_SETTINGS_REFUSAL = "managed-settings is part of paqad for teams; set enterprise.enabled=true";
@@ -31458,8 +31461,8 @@ function createManagedSettingsCommand() {
     }
     const target = join103(options.write, MANAGED_SETTINGS_FILE);
     try {
-      mkdirSync25(options.write, { recursive: true });
-      writeFileSync22(target, body);
+      mkdirSync24(options.write, { recursive: true });
+      writeFileSync21(target, body);
     } catch (error) {
       console.error(
         `could not write ${target}: ${error instanceof Error ? error.message : String(error)}`
@@ -31983,7 +31986,7 @@ init_esm_shims();
 
 // src/onboarding/create-project.ts
 init_esm_shims();
-import { existsSync as existsSync61, mkdirSync as mkdirSync26, readdirSync as readdirSync23 } from "fs";
+import { existsSync as existsSync61, mkdirSync as mkdirSync25, readdirSync as readdirSync23 } from "fs";
 import { join as join104 } from "path";
 var UNDECIDED_STACK = "undecided";
 var EMPTY_STACK_PROFILE = {
@@ -32032,7 +32035,7 @@ async function createProjectWorkspace(options) {
       { code: "PROJECT_DIR_NOT_EMPTY", details: { projectRoot: toPosixPath(projectRoot) } }
     );
   }
-  mkdirSync26(projectRoot, { recursive: true });
+  mkdirSync25(projectRoot, { recursive: true });
   let gitInitialized = false;
   let recovery;
   if (!await isInsideGitWorkTree(projectRoot)) {
@@ -33996,8 +33999,8 @@ import { join as join114 } from "path";
 // src/onboarding/journey/permissions.ts
 init_esm_shims();
 import { execFileSync as execFileSync8 } from "child_process";
-import { appendFileSync as appendFileSync7, mkdirSync as mkdirSync27 } from "fs";
-import { dirname as dirname27, join as join113, posix as posix3 } from "path";
+import { appendFileSync as appendFileSync7, mkdirSync as mkdirSync26 } from "fs";
+import { dirname as dirname26, join as join113, posix as posix3 } from "path";
 var SETTINGS_LOCAL = ".claude/settings.local.json";
 function allowListEntries(installDir2) {
   const skills = posix3.join(toSlashPath(installDir2), "runtime/base/skills");
@@ -34060,7 +34063,7 @@ function writeAllowList(projectRoot, installDir2) {
     added[key] = fresh;
     if (fresh.length > 0 || permissions[key]) permissions[key] = [...existing, ...fresh];
   }
-  mkdirSync27(dirname27(path2), { recursive: true });
+  mkdirSync26(dirname26(path2), { recursive: true });
   writeFileAtomic(path2, `${JSON.stringify({ ...settings, permissions }, null, 2)}
 `);
   return { added, ignore_line_added: ignoreAdded, path: SETTINGS_LOCAL };
@@ -34249,40 +34252,6 @@ function answerCommit(projectRoot, answer, now2) {
 init_esm_shims();
 import { readdirSync as readdirSync27 } from "fs";
 import { join as join115 } from "path";
-
-// src/background/worker-harness.ts
-init_esm_shims();
-import { spawn as spawn2 } from "child_process";
-function triggerRefresh(spec, deps = {}) {
-  const now2 = deps.now ?? Date.now;
-  const spawnWorker = deps.spawnWorker ?? spawnDetachedWorker;
-  if (shouldDebounce(spec.markerPath, spec.debounceMs, now2)) {
-    return { spawned: false, reason: "debounced" };
-  }
-  const lock = tryAcquireLock(spec.lockDir, { staleLockMs: spec.staleLockMs, now: now2 });
-  if (!lock.acquired) {
-    return { spawned: false, reason: "in-flight" };
-  }
-  touchMarker(spec.markerPath, now2);
-  try {
-    spawnWorker(spec.worker);
-  } catch (error) {
-    releaseLock(spec.lockDir);
-    throw error;
-  }
-  return { spawned: true };
-}
-function spawnDetachedWorker(worker) {
-  const child = spawn2(process.execPath, [worker.modulePath, ...worker.args ?? []], {
-    detached: true,
-    stdio: "ignore",
-    windowsHide: true,
-    env: worker.env ? { ...process.env, ...worker.env } : process.env
-  });
-  child.unref();
-}
-
-// src/onboarding/journey/finish.ts
 function rebuildRagInBackground(projectRoot) {
   const engine = describeOptionalEngine(process.env).state;
   if (engine !== "ready") return engine === "installing" ? "installing" : "off";
@@ -34410,8 +34379,8 @@ function finishJourney(projectRoot, deps, now2) {
 
 // src/onboarding/journey/install-check.ts
 init_esm_shims();
-import { cpSync as cpSync2, existsSync as existsSync63, mkdirSync as mkdirSync28, readFileSync as readFileSync60, rmSync as rmSync7 } from "fs";
-import { dirname as dirname28, join as join116 } from "path";
+import { cpSync as cpSync2, existsSync as existsSync63, mkdirSync as mkdirSync27, readFileSync as readFileSync60, rmSync as rmSync7 } from "fs";
+import { dirname as dirname27, join as join116 } from "path";
 var STAGED_CHECKS_ROOT = ".paqad/tmp/onboarding/scripts/";
 var INSTALLED_ROOT = `${PATHS.RULE_SCRIPTS_DIR}/`;
 var KINDS = ["deterministic", "heuristic"];
@@ -34463,7 +34432,7 @@ function installStagedCheck(projectRoot, input, now2) {
   if (!header.ok || !fixtures.passed) {
     return { installed: false, header_errors: header.errors, ...base };
   }
-  mkdirSync28(dirname28(installedAbs), { recursive: true });
+  mkdirSync27(dirname27(installedAbs), { recursive: true });
   cpSync2(stagedAbs, installedAbs);
   const stagedFixtures = fixturesRoot(stagedAbs);
   const installedFixtures = fixturesRoot(installedAbs);
@@ -36374,6 +36343,99 @@ function createPreflightCommand() {
   return command;
 }
 
+// src/cli/commands/estimate.ts
+init_esm_shims();
+function estimateResult(projectRoot, description, lane, history = {}) {
+  const estimate = computeEstimate(projectRoot, { ...history, lane });
+  return { description, ...estimate, line: estimateLine(estimate) };
+}
+function renderEstimateText(result2) {
+  const lines3 = estimateReport(result2);
+  const what = result2.description.trim();
+  return `${[...what ? [`For: ${what}`] : [], ...lines3].join("\n")}
+`;
+}
+function createEstimateCommand(history = {}) {
+  return new Command("estimate").description(
+    "Print the time, tokens and money a described change would likely take, from this project\u2019s past changes, without starting it"
+  ).argument("[description]", "The change in a few words", "").addOption(
+    new Option("--lane <lane>", "The lane the change would run on").choices([...ESTIMATE_LANES]).default("full")
+  ).option("--json", "Print the estimate as JSON").option("--project-root <path>", "Project root", process.cwd()).action((description, options) => {
+    const result2 = estimateResult(options.projectRoot, description, options.lane, history);
+    process.stdout.write(
+      options.json === true ? `${JSON.stringify(result2, null, 2)}
+` : renderEstimateText(result2)
+    );
+  });
+}
+
+// src/cli/commands/prune.ts
+init_esm_shims();
+var KIND_LABELS = {
+  "session-file": "session file",
+  bundle: "change bundle",
+  "checkpoint-ref": "checkpoint ref"
+};
+function formatBytes(bytes) {
+  if (bytes < 1024) return `${bytes} B`;
+  const units = ["KB", "MB", "GB"];
+  let value = bytes / 1024;
+  let unit = 0;
+  while (value >= 1024 && unit < units.length - 1) {
+    value /= 1024;
+    unit += 1;
+  }
+  return `${value.toFixed(1)} ${units[unit]}`;
+}
+function plural3(count3, word) {
+  return `${count3} ${word}${count3 === 1 ? "" : "s"}`;
+}
+function renderPruneText(result2) {
+  const lines3 = [];
+  if (result2.status === "blocked" || result2.status === "busy" || result2.status === "disabled") {
+    const nothing = result2.dry_run ? "Would remove nothing" : "Removed nothing";
+    lines3.push(`${nothing}: ${result2.reason ?? result2.status}.`);
+    if (result2.status === "blocked") {
+      lines3.push("Run paqad-ai prune again once the lane has stopped.");
+    }
+  } else {
+    const verb = result2.dry_run ? "Would remove" : "Removed";
+    lines3.push(
+      `${verb} ${plural3(result2.items.length, "item")}, freeing ${formatBytes(result2.bytes)}.`
+    );
+    for (const item2 of result2.items) {
+      lines3.push(`  ${KIND_LABELS[item2.kind]}  ${item2.path}  ${formatBytes(item2.bytes)}`);
+    }
+    if (result2.status === "stopped") {
+      lines3.push(
+        `Stopped early (${result2.reason ?? "stopped"}); ${plural3(result2.remaining, "item")} left for next time.`
+      );
+    }
+  }
+  if (result2.refused.length > 0) {
+    lines3.push(`Left alone ${plural3(result2.refused.length, "path")} it may not remove:`);
+    for (const refusal of result2.refused) lines3.push(`  ${refusal.path}  (${refusal.reason})`);
+  }
+  return `${lines3.join("\n")}
+`;
+}
+function createPruneCommand() {
+  return new Command("prune").description(
+    "Remove the files of ended sessions and old closed change bundles from .paqad/, within the housekeeping limits"
+  ).option("--dry-run", "List what would go and the space it frees, and remove nothing").option("--json", "Print the result as JSON").option("--project-root <path>", "Project root", process.cwd()).addOption(new Option("--housekeeping", "Run as the background housekeeping pass").hideHelp()).action((options) => {
+    const result2 = runPrune(options.projectRoot, {
+      origin: options.housekeeping === true ? "housekeeping" : "prune",
+      dryRun: options.dryRun === true,
+      checkpoints: GIT_CHECKPOINT_REFS
+    });
+    if (options.housekeeping === true) return;
+    process.stdout.write(
+      options.json === true ? `${JSON.stringify(result2, null, 2)}
+` : renderPruneText(result2)
+    );
+  });
+}
+
 // src/cli/commands/report.ts
 init_esm_shims();
 
@@ -37393,7 +37455,7 @@ init_esm_shims();
 
 // src/tech-debt/overview-block.ts
 init_esm_shims();
-import { existsSync as existsSync67, mkdirSync as mkdirSync29, writeFileSync as writeFileSync23 } from "fs";
+import { existsSync as existsSync67, mkdirSync as mkdirSync28, writeFileSync as writeFileSync22 } from "fs";
 import { join as join121 } from "path";
 var TECH_DEBT_BLOCK_BEGIN = "<!-- paqad:tech-debt:start -->";
 var TECH_DEBT_BLOCK_END = "<!-- paqad:tech-debt:end -->";
@@ -37433,8 +37495,8 @@ function reconcileTechDebtOverview(projectRoot, items) {
   if (next === existing) {
     return { path: path2, written: false };
   }
-  mkdirSync29(techDebtDir(projectRoot), { recursive: true });
-  writeFileSync23(path2, next);
+  mkdirSync28(techDebtDir(projectRoot), { recursive: true });
+  writeFileSync22(path2, next);
   return { path: path2, written: true };
 }
 
@@ -37921,7 +37983,7 @@ function createRagEvidenceCommand() {
 
 // src/cli/commands/refresh.ts
 init_esm_shims();
-import { existsSync as existsSync68, readFileSync as readFileSync68, writeFileSync as writeFileSync24 } from "fs";
+import { existsSync as existsSync68, readFileSync as readFileSync68, writeFileSync as writeFileSync23 } from "fs";
 import { join as join122 } from "path";
 function createRefreshCommand() {
   return new Command("refresh").description("Refresh derived framework artifacts").option("--project-root <path>", "Project root", process.cwd()).option("--stack", "Refresh the cached stack snapshot").option("--context", "Refresh chunk and vector context indexes").option(
@@ -38031,7 +38093,7 @@ async function refreshProviderEntries(projectRoot) {
 function writeRefreshDrift(projectRoot, refreshDrift) {
   const path2 = join122(projectRoot, PATHS.STACK_DRIFT);
   const current = readExistingJson(path2);
-  writeFileSync24(path2, `${JSON.stringify({ ...current ?? {}, ...refreshDrift }, null, 2)}
+  writeFileSync23(path2, `${JSON.stringify({ ...current ?? {}, ...refreshDrift }, null, 2)}
 `);
 }
 function readExistingJson(path2) {
@@ -38050,11 +38112,29 @@ async function resolveChangedFiles(projectRoot, contextChangedFiles) {
 
 // src/cli/commands/resume.ts
 init_esm_shims();
+function runContinue(root, sessionId, feature, json2) {
+  const person = process.stdout.isTTY === true;
+  const outcome = continueLane(root, { sessionId, source: "command", feature, stash: person });
+  if (outcome.status === "no-change") process.exitCode = 1;
+  if (outcome.status === "continued") refreshHudSnapshot(root, sessionId, "cli:resume");
+  if (json2) {
+    console.log(JSON.stringify({ ...outcome, context: void 0 }));
+    return;
+  }
+  for (const line of outcome.lines) console.log(line);
+  if (outcome.status === "continued") {
+    console.log(
+      person ? `Send any prompt in your AI tool, such as "${CONTINUE_PROMPT}", and it runs ${stageWords(outcome.stage)} again; paqad starts no agent itself.` : `Run the ${stageWords(outcome.stage)} stage again now.`
+    );
+  }
+}
 function createResumeCommand() {
-  return new Command("resume").description("Reactivate a paused feature-development change by ref (ULID / issue / slug)").requiredOption(
-    "--feature <ref>",
-    "The paused feature to resume (ULID, issue, slug, or dir name)"
-  ).option("--project-root <path>", "Project root", process.cwd()).option(
+  return new Command("resume").description(
+    "Reactivate a paused feature-development change by ref, or continue a lane a stop interrupted (--continue)"
+  ).option("--feature <ref>", "The paused feature to resume (ULID, issue, slug, or dir name)").option(
+    "--continue",
+    "Restart the interrupted stage on the working tree as it is; finished stages are not run again"
+  ).option("--json", "With --continue, print the result as JSON only").option("--project-root <path>", "Project root", process.cwd()).option(
     "--session <id>",
     "Session id to resume under (defaults to SE_SESSION / CLAUDE_SESSION_ID, then the shared ledger-session cache)"
   ).action((options) => {
@@ -38063,6 +38143,17 @@ function createResumeCommand() {
       root,
       options.session ?? process.env.SE_SESSION ?? process.env.CLAUDE_SESSION_ID ?? null
     );
+    if (options.continue) {
+      runContinue(root, sessionId, options.feature, options.json === true);
+      return;
+    }
+    if (!options.feature) {
+      console.error(
+        "resume needs --feature <ref>, or --continue to continue an interrupted lane."
+      );
+      process.exitCode = 1;
+      return;
+    }
     const resumed = resumeFeatureByRef(root, sessionId, options.feature);
     if (!resumed) {
       console.error(
@@ -39335,8 +39426,8 @@ function resolveProviders(projectRoot, explicit) {
 
 // src/onboarding/setup-plan.ts
 init_esm_shims();
-import { existsSync as existsSync69, mkdirSync as mkdirSync30, readFileSync as readFileSync72, renameSync as renameSync9, writeFileSync as writeFileSync25 } from "fs";
-import { dirname as dirname29, join as join125 } from "path";
+import { existsSync as existsSync69, mkdirSync as mkdirSync29, readFileSync as readFileSync72, renameSync as renameSync9, writeFileSync as writeFileSync24 } from "fs";
+import { dirname as dirname28, join as join125 } from "path";
 var SETUP_STEP_STATES = [
   "pending",
   "in_progress",
@@ -40314,8 +40405,8 @@ function autoAnswerQuestions(projectRoot, questions) {
 
 // src/spec-pipeline/experts/benchmark.ts
 init_esm_shims();
-import { mkdirSync as mkdirSync31 } from "fs";
-import { dirname as dirname30, join as join127 } from "path";
+import { mkdirSync as mkdirSync30 } from "fs";
+import { dirname as dirname29, join as join127 } from "path";
 var HIGH_TABLE_BENCHMARK = `${AUTHORING_LEDGER_DIR}/high-table-benchmark.json`;
 var BENCHMARK_MIN_CHANGES = 3;
 var BENCHMARK_TRIALS = 3;
@@ -40503,7 +40594,7 @@ function recordHighTableBenchmark(input) {
     recorded_at: (input.now ?? (() => /* @__PURE__ */ new Date()))().toISOString()
   };
   const path2 = join127(input.projectRoot, HIGH_TABLE_BENCHMARK);
-  mkdirSync31(dirname30(path2), { recursive: true });
+  mkdirSync30(dirname29(path2), { recursive: true });
   writeFileAtomic2(path2, `${JSON.stringify(record2, null, 2)}
 `);
   return {
@@ -42975,8 +43066,8 @@ import { join as join133 } from "path";
 init_esm_shims();
 import { execFileSync as execFileSync10 } from "child_process";
 import { createHash as createHash17 } from "crypto";
-import { existsSync as existsSync73, mkdirSync as mkdirSync32, readFileSync as readFileSync79, rmSync as rmSync11 } from "fs";
-import { dirname as dirname31, join as join131, normalize as normalize7 } from "path";
+import { existsSync as existsSync73, mkdirSync as mkdirSync31, readFileSync as readFileSync79, rmSync as rmSync11 } from "fs";
+import { dirname as dirname30, join as join131, normalize as normalize7 } from "path";
 var SLICE_GATE_LIMIT_MS = 10 * 60 * 1e3;
 var SLICE_GATE_TEST_WORKERS = 2;
 var SUFFIX_TEST = /(?:^|\/)[^/]+_test\.[A-Za-z0-9]+$/;
@@ -43025,7 +43116,7 @@ function resolveSpecifier(testFile, specifier) {
   if (specifier.startsWith("@/")) return stripExtension(`src/${specifier.slice(2)}`);
   if (specifier.startsWith(".")) {
     return stripExtension(
-      normalize7(join131(dirname31(testFile), specifier)).split("\\").join("/")
+      normalize7(join131(dirname30(testFile), specifier)).split("\\").join("/")
     );
   }
   return null;
@@ -43067,7 +43158,7 @@ function sliceDigest(projectRoot, id, files, gitBinary = "git") {
     `slice-gate-${id}-${process.pid}-${Date.now()}`
   );
   const index = join131(workDir, "index");
-  mkdirSync32(workDir, { recursive: true });
+  mkdirSync31(workDir, { recursive: true });
   try {
     const env = { ...process.env, GIT_INDEX_FILE: index };
     const git3 = (args) => execFileSync10(gitBinary, args, {
@@ -43319,8 +43410,8 @@ function defaultSliceGateSteps(options) {
   const rules = async (files) => {
     if (files.length === 0) return [];
     const [{ enforceRuleScripts }, { resolveRuleComplianceMode }] = await Promise.all([
-      import("../enforce-YH7HFEQN.js"),
-      import("../capability-YJZJCFBC.js")
+      import("../enforce-WYHZCXTK.js"),
+      import("../capability-WAA56Y5W.js")
     ]);
     const result2 = await enforceRuleScripts({
       projectRoot,
@@ -44027,7 +44118,8 @@ function sessionHint2(options) {
 }
 function renderHudText(snapshot2) {
   if (snapshot2.onboarding) return renderOnboardingText(snapshot2.onboarding);
-  const lines3 = [`paqad \xB7 ${snapshot2.headline.text}`];
+  const stopNote = snapshot2.usage_stop && snapshot2.headline.note ? ` ${snapshot2.headline.note}` : "";
+  const lines3 = [`paqad \xB7 ${snapshot2.headline.text}${stopNote}`];
   if (snapshot2.change) {
     const lane = snapshot2.lane ? ` \xB7 ${snapshot2.lane} lane` : "";
     lines3.push(`change: ${snapshot2.change.title ?? snapshot2.change.dir}${lane}`);
@@ -44136,6 +44228,15 @@ function createStatusCommand() {
 `);
       return;
     }
+    const stop = readUsageStopFile(
+      projectRoot,
+      hudSessionId(projectRoot, sessionHint2(options))
+    ).stop;
+    if (stop && fmt === "markdown") {
+      process.stdout.write(`paqad \xB7 ${usageStopSentence(stop, /* @__PURE__ */ new Date())}
+
+`);
+    }
     const report4 = buildReport(projectRoot);
     const output = fmt === "json" ? JSON.stringify(report4, null, 2) : renderMarkdown(report4);
     process.stdout.write(`${output}
@@ -44167,12 +44268,12 @@ init_esm_shims();
 // src/visual-evidence/attach.ts
 init_esm_shims();
 import { createHash as createHash18 } from "crypto";
-import { mkdirSync as mkdirSync34, readFileSync as readFileSync83, writeFileSync as writeFileSync27 } from "fs";
+import { mkdirSync as mkdirSync33, readFileSync as readFileSync83, writeFileSync as writeFileSync26 } from "fs";
 import { basename as basename9, extname as extname4, join as join136 } from "path";
 
 // src/visual-evidence/manifest.ts
 init_esm_shims();
-import { cpSync as cpSync3, mkdirSync as mkdirSync33, readFileSync as readFileSync82, renameSync as renameSync10, writeFileSync as writeFileSync26 } from "fs";
+import { cpSync as cpSync3, mkdirSync as mkdirSync32, readFileSync as readFileSync82, renameSync as renameSync10, writeFileSync as writeFileSync25 } from "fs";
 import { basename as basename8, join as join135 } from "path";
 function slugifyCaption(caption) {
   const slug = caption.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40).replace(/^-+|-+$/g, "");
@@ -44229,9 +44330,9 @@ function writeVisualEvidenceManifest(projectRoot, dirName, input) {
     );
   }
   const target = join135(projectRoot, featureFilePath(dirName, "visualEvidence"));
-  mkdirSync33(join135(projectRoot, featureDir(dirName)), { recursive: true });
+  mkdirSync32(join135(projectRoot, featureDir(dirName)), { recursive: true });
   const tmp = `${target}.tmp-${process.pid}`;
-  writeFileSync26(tmp, `${JSON.stringify(manifest, null, 2)}
+  writeFileSync25(tmp, `${JSON.stringify(manifest, null, 2)}
 `, "utf8");
   renameSync10(tmp, target);
   return { wrote: true, manifest, result: input.result, skips: input.skips };
@@ -44326,9 +44427,9 @@ function attachVisualEvidence(input) {
     const caption = input.label ?? basename9(file, extname4(file));
     const dir = `screenshots/${pad2(index)}-${uniqueSlug(slugifyCaption(caption), used)}`;
     const dirAbs = join136(bundleAbs, dir);
-    mkdirSync34(dirAbs, { recursive: true });
-    writeFileSync27(join136(dirAbs, "image.png"), bytes);
-    writeFileSync27(join136(dirAbs, "caption.txt"), `${caption}
+    mkdirSync33(dirAbs, { recursive: true });
+    writeFileSync26(join136(dirAbs, "image.png"), bytes);
+    writeFileSync26(join136(dirAbs, "caption.txt"), `${caption}
 `, "utf8");
     steps.push({
       index,
@@ -44474,7 +44575,7 @@ function resolveVisualEvidencePlan(projectRoot, changedFiles) {
 // src/visual-evidence/runner.ts
 init_esm_shims();
 import { createHash as createHash19 } from "crypto";
-import { existsSync as existsSync76, mkdirSync as mkdirSync35, renameSync as renameSync11, rmSync as rmSync12, writeFileSync as writeFileSync28 } from "fs";
+import { existsSync as existsSync76, mkdirSync as mkdirSync34, renameSync as renameSync11, rmSync as rmSync12, writeFileSync as writeFileSync27 } from "fs";
 import { join as join137 } from "path";
 import { pathToFileURL as pathToFileURL3 } from "url";
 
@@ -44899,7 +45000,7 @@ async function runVisualEvidence(input) {
   const tmpDir = `${featureScreenshotsDir(dirName)}.tmp-${process.pid}`;
   const tmpAbs = join137(projectRoot, tmpDir);
   rmSync12(tmpAbs, { recursive: true, force: true });
-  mkdirSync35(tmpAbs, { recursive: true });
+  mkdirSync34(tmpAbs, { recursive: true });
   copyAttachedStepDirs(projectRoot, dirName, attached, tmpAbs);
   const chromium = await loadChromium();
   const browser = await chromium.launch({ headless: true });
@@ -44925,7 +45026,7 @@ async function runVisualEvidence(input) {
     if (gifFrames.length > 0) {
       const gifBytes = await assembleOverviewGif(page2, gifFrames);
       if (gifBytes) {
-        writeFileSync28(join137(tmpAbs, "overview.gif"), gifBytes);
+        writeFileSync27(join137(tmpAbs, "overview.gif"), gifBytes);
         gif = {
           file: "screenshots/overview.gif",
           frames: Math.min(gifFrames.length, 12),
@@ -45039,11 +45140,11 @@ async function captureStep(page2, step, caption, baseUrl, env, position, ctx) {
   const slug = uniqueSlug(slugifyCaption(caption), ctx.usedSlugs);
   const dir = `${pad2(position)}-${slug}`;
   const dirAbs = join137(ctx.tmpAbs, dir);
-  mkdirSync35(dirAbs, { recursive: true });
+  mkdirSync34(dirAbs, { recursive: true });
   const png = await page2.screenshot({ fullPage: true });
   const imageAbs = join137(dirAbs, "image.png");
-  writeFileSync28(imageAbs, png);
-  writeFileSync28(join137(dirAbs, "caption.txt"), `${caption}
+  writeFileSync27(imageAbs, png);
+  writeFileSync27(join137(dirAbs, "caption.txt"), `${caption}
 `, "utf8");
   return {
     step: {
@@ -45398,6 +45499,8 @@ function createProgram() {
   program.addCommand(createLaneCommand());
   program.addCommand(createVisualEvidenceCommand());
   program.addCommand(createResumeCommand());
+  program.addCommand(createPruneCommand());
+  program.addCommand(createEstimateCommand());
   program.addCommand(createRouteCommand());
   program.addCommand(createDecisionCommand());
   program.addCommand(createConfigCommand());

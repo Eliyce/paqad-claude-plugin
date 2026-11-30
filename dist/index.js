@@ -110,6 +110,7 @@ import {
   OnboardingOrchestrator,
   PAQAD_AGENT_TOOL_MATCHER,
   PAQAD_ANY_SUBAGENT_MATCHER,
+  PAQAD_AUTO_RESUME_MATCHER,
   PAQAD_BASH_TOOL_MATCHER,
   PAQAD_HANDBACK_TOOL_MATCHER,
   PAQAD_HOOK_EVENT_ORDER,
@@ -122,6 +123,7 @@ import {
   PAQAD_STAGE_AGENT_MATCHER,
   PAQAD_STAGE_HELPER_MATCHER,
   PAQAD_SUBAGENT_START_MATCHER,
+  PAQAD_USAGE_LIMIT_MATCHER,
   PDF_PAGE_CAP,
   PENTEST_EFFORTS,
   PENTEST_FINDING_STATUSES,
@@ -379,6 +381,7 @@ import {
   hashRelevantInputs,
   hashSourceFiles,
   hookCommand,
+  hudEstimateOf,
   hudOnboarding,
   hudReview,
   hudSessionId,
@@ -505,11 +508,14 @@ import {
   writeSkillIndexFromArtifacts,
   writeVerdictAgreement,
   writeVerificationEvidence
-} from "./chunk-32Y4DQYF.js";
-import "./chunk-4JDMLTDP.js";
-import "./chunk-FSYVLYQD.js";
-import "./chunk-5W643NAP.js";
-import "./chunk-UJ27GXFS.js";
+} from "./chunk-GFXQ5J22.js";
+import "./chunk-G5SXL4G3.js";
+import "./chunk-ODKWI6SA.js";
+import "./chunk-2HACB5CT.js";
+import "./chunk-ATJWQGKX.js";
+import "./chunk-A7CMZ6NE.js";
+import "./chunk-2B4KZN22.js";
+import "./chunk-BXZY3FLW.js";
 import {
   EcosystemParserRegistry,
   StackIntrospector,
@@ -527,7 +533,7 @@ import {
   writeJsonPreservingTimestamp,
   writeOnboardingManifest,
   writeProjectProfile
-} from "./chunk-CRGIFEIQ.js";
+} from "./chunk-DMD5LQA4.js";
 import "./chunk-FQVAS2WV.js";
 import {
   AGENT_ROLES,
@@ -536,13 +542,13 @@ import {
   ROLE_TOKEN_BUDGETS,
   resolveContextBudgetForModel,
   resolveContextBudgetForModelTier
-} from "./chunk-7JQHXO3Y.js";
+} from "./chunk-HDELZLIY.js";
 import {
   ADAPTER_TYPES
 } from "./chunk-C3FH5AYD.js";
-import "./chunk-DNZDU2XN.js";
-import "./chunk-DKFOHIMU.js";
-import "./chunk-GOCJQ4YJ.js";
+import "./chunk-V4IBEXMG.js";
+import "./chunk-G53ONLCQ.js";
+import "./chunk-EBO4LTX4.js";
 import {
   HEURISTIC_TOKENIZER_VERSION,
   clearTokenizerCache,
@@ -612,8 +618,8 @@ import {
   writeCompiledRules,
   writeModuleHealth,
   writeModuleHealthProfile
-} from "./chunk-WTBZM3OM.js";
-import "./chunk-GZ6PWQZW.js";
+} from "./chunk-PHL5UOKX.js";
+import "./chunk-VY2IMX7F.js";
 import {
   AstChunker,
   CHUNKER_VERSION,
@@ -674,8 +680,9 @@ import {
   suggestPatternsForProject,
   toCrsCollectionId,
   validatePackAt
-} from "./chunk-NXKRAHM4.js";
-import "./chunk-7LAAYD3J.js";
+} from "./chunk-P3IYZIGS.js";
+import "./chunk-AU3OTF6H.js";
+import "./chunk-Q2UJ4277.js";
 import {
   FRAMEWORK_PACKAGE_MAP,
   buildDetectedStackProfile,
@@ -683,22 +690,21 @@ import {
   getLegacyCapabilities,
   getPrimaryStack,
   summarizeStack
-} from "./chunk-D2ZIQHGX.js";
-import "./chunk-K6MOAHMA.js";
+} from "./chunk-AREOSO4G.js";
+import "./chunk-FIC2T6U6.js";
 import "./chunk-HZXK65J2.js";
 import "./chunk-VAHAQVOV.js";
 import "./chunk-Y4BY35LG.js";
-import "./chunk-Z7JOX3NU.js";
-import "./chunk-32Z5SBJW.js";
+import "./chunk-QDA56HIM.js";
+import "./chunk-RI5WZHLT.js";
 import "./chunk-7GJRFLQ5.js";
-import "./chunk-PXOQZB2E.js";
+import "./chunk-4HB5RK5W.js";
 import "./chunk-HEJGITDA.js";
-import "./chunk-L6LK34XZ.js";
-import "./chunk-F6LIB6DF.js";
-import "./chunk-OF2CCSZ5.js";
-import "./chunk-5NXWRGXW.js";
-import "./chunk-5LVMQIKF.js";
-import "./chunk-IN25ASWK.js";
+import "./chunk-4O2YD4ZN.js";
+import "./chunk-RXWIVUJV.js";
+import "./chunk-EPWKWKGJ.js";
+import "./chunk-DK3ZAZNE.js";
+import "./chunk-VKWKLFET.js";
 import {
   ALWAYS_LABEL,
   DECISION_AUDIT_EVENTS,
@@ -775,9 +781,10 @@ import {
   titleCheckFor,
   toDecisionRecord,
   validateDecisionPacket
-} from "./chunk-OIPHVOJ7.js";
-import "./chunk-GFL3JZDI.js";
-import "./chunk-CJ4B24JG.js";
+} from "./chunk-H6HBLOWQ.js";
+import "./chunk-TL46Z4SF.js";
+import "./chunk-5EVRSGDG.js";
+import "./chunk-NF56FCLJ.js";
 import {
   ACTIVE_CAPABILITIES,
   CAPABILITIES,
@@ -787,25 +794,32 @@ import {
   STACK_CAPABILITIES_MAP,
   isStack,
   validateCapabilitiesForStack
-} from "./chunk-G7FM7AAT.js";
-import "./chunk-Y7R46KRJ.js";
+} from "./chunk-5ZGGAE7T.js";
+import "./chunk-74OT3B42.js";
 import {
   HUD_COST_CACHE_SUFFIX,
+  HUD_HEARTBEAT_SUFFIX,
   hudCostCachePath,
+  hudHeartbeatPath,
   hudLastBlockPath,
   hudReceiptPath,
   hudSnapshotPath,
+  hudUsageStopPath,
   hudVerdictAgreementPath,
   hudVerdictPath,
   safeSessionId,
   writeFileAtomic
-} from "./chunk-RLWC6XFR.js";
+} from "./chunk-6DBZVCAX.js";
 import "./chunk-DE72RWA7.js";
 import "./chunk-5KDVEW3I.js";
-import "./chunk-5E2RJC2L.js";
+import "./chunk-7NKZUGB2.js";
+import "./chunk-NGVOMMYL.js";
+import "./chunk-QA3JJM6G.js";
+import "./chunk-XYUE3COW.js";
 import "./chunk-DPRQWAIN.js";
 import "./chunk-IYZNK7Q2.js";
-import "./chunk-JTD4W5ZX.js";
+import "./chunk-CBGJVWVT.js";
+import "./chunk-3VPLM4VR.js";
 import {
   ANALYTICS_DECISION_PATH,
   ANALYTICS_PROVIDERS,
@@ -846,7 +860,7 @@ import {
   skillMetadataDeprecations,
   splitSkillFrontmatter,
   toLoadedSkill
-} from "./chunk-GKISS4LS.js";
+} from "./chunk-CDKUTS6I.js";
 import {
   CancelledError,
   DecisionPacketCorruptError,
@@ -883,7 +897,7 @@ import {
   setEngineLogger,
   toEngineError,
   writeProjectSecret
-} from "./chunk-LMM6ELYR.js";
+} from "./chunk-SRAW7L4N.js";
 import "./chunk-YPOHZLD5.js";
 import "./chunk-YI7GGGDM.js";
 import {
@@ -893,7 +907,7 @@ import {
   RISK_LEVELS,
   SchemaValidator,
   selectLane
-} from "./chunk-6KQ54RTC.js";
+} from "./chunk-E53FCJIC.js";
 import "./chunk-TZCIQC7B.js";
 import "./chunk-DZSC6KCZ.js";
 import {
@@ -902,16 +916,18 @@ import {
   getRuntimeRoot,
   getRuntimeTemplatesRoot
 } from "./chunk-NCABIBTI.js";
-import "./chunk-2XQX5CIB.js";
-import "./chunk-F6BUWMKO.js";
+import "./chunk-J4QODNJ7.js";
+import "./chunk-DXLUDYVF.js";
+import "./chunk-CXOSO3MD.js";
 import {
   deriveSlug,
   isSlugSafe
-} from "./chunk-4UM6CK6G.js";
+} from "./chunk-N5NGAL5F.js";
+import "./chunk-SDHAID2P.js";
 import {
   PATHS,
   REGISTRIES
-} from "./chunk-UMPIHMXN.js";
+} from "./chunk-OIZMTBKP.js";
 import "./chunk-G5ZPBAMA.js";
 export {
   ACTIVE_CAPABILITIES,
@@ -1062,6 +1078,7 @@ export {
   HOOK_EXIT_CODES,
   HOOK_TRIGGERS,
   HUD_COST_CACHE_SUFFIX,
+  HUD_HEARTBEAT_SUFFIX,
   HUD_REFRESH_VERBS,
   HUD_SNAPSHOT_SCHEMA,
   HUD_VERDICT_WORDS,
@@ -1098,6 +1115,7 @@ export {
   OpenAiEmbeddingProvider,
   PAQAD_AGENT_TOOL_MATCHER,
   PAQAD_ANY_SUBAGENT_MATCHER,
+  PAQAD_AUTO_RESUME_MATCHER,
   PAQAD_BASH_TOOL_MATCHER,
   PAQAD_HANDBACK_TOOL_MATCHER,
   PAQAD_HOOK_EVENT_ORDER,
@@ -1110,6 +1128,7 @@ export {
   PAQAD_STAGE_AGENT_MATCHER,
   PAQAD_STAGE_HELPER_MATCHER,
   PAQAD_SUBAGENT_START_MATCHER,
+  PAQAD_USAGE_LIMIT_MATCHER,
   PATHS,
   PDF_PAGE_CAP,
   PENTEST_EFFORTS,
@@ -1505,12 +1524,15 @@ export {
   hashSourceFiles,
   hookCommand,
   hudCostCachePath,
+  hudEstimateOf,
+  hudHeartbeatPath,
   hudLastBlockPath,
   hudOnboarding,
   hudReceiptPath,
   hudReview,
   hudSessionId,
   hudSnapshotPath,
+  hudUsageStopPath,
   hudVerdictAgreementPath,
   hudVerdictPath,
   indexAttachment,

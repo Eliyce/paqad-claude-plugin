@@ -2,8 +2,12 @@ import { createRequire as __paqadCreateRequire } from 'module'; const require = 
 import {
   appendFeatureStageRow,
   readFeatureDelivery,
-  readFeatureStageUnit
-} from "../chunk-5E2RJC2L.js";
+  readFeatureStageUnit,
+  removeChangeCheckpoints
+} from "../chunk-7NKZUGB2.js";
+import "../chunk-NGVOMMYL.js";
+import "../chunk-QA3JJM6G.js";
+import "../chunk-XYUE3COW.js";
 import "../chunk-DPRQWAIN.js";
 import "../chunk-IYZNK7Q2.js";
 import {
@@ -13,24 +17,30 @@ import {
   isFeatureFinished,
   listFeatureDirs,
   readFeatureRecord,
-  rowRecordedAt,
   runningStageOfOtherSession,
   updateFeatureRecord
-} from "../chunk-JTD4W5ZX.js";
-import "../chunk-GKISS4LS.js";
-import "../chunk-LMM6ELYR.js";
+} from "../chunk-CBGJVWVT.js";
+import {
+  rowRecordedAt
+} from "../chunk-3VPLM4VR.js";
+import "../chunk-CDKUTS6I.js";
+import "../chunk-SRAW7L4N.js";
 import {
   readHeadRef
 } from "../chunk-YPOHZLD5.js";
 import "../chunk-YI7GGGDM.js";
-import "../chunk-6KQ54RTC.js";
+import "../chunk-E53FCJIC.js";
 import "../chunk-TZCIQC7B.js";
 import "../chunk-DZSC6KCZ.js";
 import "../chunk-NCABIBTI.js";
-import "../chunk-2XQX5CIB.js";
-import "../chunk-F6BUWMKO.js";
-import "../chunk-4UM6CK6G.js";
-import "../chunk-UMPIHMXN.js";
+import "../chunk-J4QODNJ7.js";
+import "../chunk-DXLUDYVF.js";
+import "../chunk-CXOSO3MD.js";
+import {
+  featureChangeKey
+} from "../chunk-N5NGAL5F.js";
+import "../chunk-SDHAID2P.js";
+import "../chunk-OIZMTBKP.js";
 import {
   init_esm_shims
 } from "../chunk-G5ZPBAMA.js";
@@ -129,6 +139,7 @@ function closeBundle(projectRoot, dirName, note, status, now) {
     now
   );
   updateFeatureRecord(projectRoot, dirName, { status }, now);
+  removeChangeCheckpoints(projectRoot, featureChangeKey(dirName));
 }
 function closeAbandonedBundles(projectRoot, options = {}) {
   const now = options.now ?? (() => /* @__PURE__ */ new Date());
