@@ -6,18 +6,21 @@ import {
   STAGE_EVIDENCE_SCHEMA,
   STAGE_EVIDENCE_SCHEMA_V1,
   STAGE_EVIDENCE_SCHEMA_V2
-} from "../chunk-NGVOMMYL.js";
+} from "../chunk-I6DM6M2H.js";
 import "../chunk-XYUE3COW.js";
 import "../chunk-DPRQWAIN.js";
 import {
   COST_RECORD_SCHEMA,
   ESTIMATE_SCHEMA,
   FEATURE_SCHEMA
-} from "../chunk-3VPLM4VR.js";
-import "../chunk-YI7GGGDM.js";
-import "../chunk-E53FCJIC.js";
+} from "../chunk-KBI3NBN2.js";
+import "../chunk-XMAWMMAX.js";
+import "../chunk-Q5YP4CXZ.js";
+import "../chunk-3IRFLQKS.js";
 import "../chunk-TZCIQC7B.js";
 import "../chunk-DZSC6KCZ.js";
+import "../chunk-SIRXYFLU.js";
+import "../chunk-YQXCMPNU.js";
 import "../chunk-J4QODNJ7.js";
 import "../chunk-N5NGAL5F.js";
 import "../chunk-SDHAID2P.js";
@@ -978,6 +981,7 @@ var HUD_SNAPSHOT_JSON_SCHEMA = {
     "rule_overrides"
   ]),
   properties: {
+    display_name: { type: "string", nullable: true, maxLength: 40 },
     onboarding: maybeNull(onboarding),
     review: maybeNull(review),
     schema: { type: "string", const: HUD_SNAPSHOT_FORMAT },

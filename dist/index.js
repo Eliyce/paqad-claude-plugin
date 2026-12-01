@@ -43,6 +43,7 @@ import {
   ContradictionDetector,
   CursorAdapter,
   DECISION_ASK_THRESHOLDS,
+  DEFAULT_AGENT_NAMING,
   DEFAULT_ANALYTICS_STRICTNESS,
   DEFAULT_BOUNDARY_REPORT_PATH,
   DEFAULT_GATE_CODES,
@@ -290,6 +291,7 @@ import {
   cleanupLegacyMcpFiles,
   clearEphemeralCollection,
   closedChangeOf,
+  codexBundleHookOptions,
   collectObservedAcIds,
   collectScopeDriftPaths,
   collectionVectorPaths,
@@ -476,6 +478,7 @@ import {
   specIndexPath,
   specReportPath,
   specReviewPath,
+  stageAgentMatchers,
   summarizeCommandAvailability,
   syncAnalyticsDocs,
   toEphemeralCollectionId,
@@ -508,14 +511,14 @@ import {
   writeSkillIndexFromArtifacts,
   writeVerdictAgreement,
   writeVerificationEvidence
-} from "./chunk-GFXQ5J22.js";
-import "./chunk-G5SXL4G3.js";
-import "./chunk-ODKWI6SA.js";
-import "./chunk-2HACB5CT.js";
+} from "./chunk-RLNI3QVQ.js";
+import "./chunk-RNJYQXUB.js";
+import "./chunk-P5A6GOLX.js";
+import "./chunk-2BUKY3IM.js";
 import "./chunk-ATJWQGKX.js";
 import "./chunk-A7CMZ6NE.js";
-import "./chunk-2B4KZN22.js";
-import "./chunk-BXZY3FLW.js";
+import "./chunk-VF5UMAYR.js";
+import "./chunk-I6ZUZCDO.js";
 import {
   EcosystemParserRegistry,
   StackIntrospector,
@@ -533,7 +536,7 @@ import {
   writeJsonPreservingTimestamp,
   writeOnboardingManifest,
   writeProjectProfile
-} from "./chunk-DMD5LQA4.js";
+} from "./chunk-DUJJB6L3.js";
 import "./chunk-FQVAS2WV.js";
 import {
   AGENT_ROLES,
@@ -542,18 +545,18 @@ import {
   ROLE_TOKEN_BUDGETS,
   resolveContextBudgetForModel,
   resolveContextBudgetForModelTier
-} from "./chunk-HDELZLIY.js";
+} from "./chunk-Q4QQXZKI.js";
 import {
   ADAPTER_TYPES
 } from "./chunk-C3FH5AYD.js";
-import "./chunk-V4IBEXMG.js";
+import "./chunk-737HG7FX.js";
 import "./chunk-G53ONLCQ.js";
-import "./chunk-EBO4LTX4.js";
+import "./chunk-4REQDDGT.js";
 import {
   HEURISTIC_TOKENIZER_VERSION,
   clearTokenizerCache,
   getOrLoad
-} from "./chunk-BDNBTMZL.js";
+} from "./chunk-ZS4WHZRL.js";
 import {
   CRITERION_STATUSES,
   DEFECT_PATTERN_SCHEMA_VERSION,
@@ -618,8 +621,8 @@ import {
   writeCompiledRules,
   writeModuleHealth,
   writeModuleHealthProfile
-} from "./chunk-PHL5UOKX.js";
-import "./chunk-VY2IMX7F.js";
+} from "./chunk-XEYAHLV4.js";
+import "./chunk-KQPZG2PL.js";
 import {
   AstChunker,
   CHUNKER_VERSION,
@@ -680,8 +683,8 @@ import {
   suggestPatternsForProject,
   toCrsCollectionId,
   validatePackAt
-} from "./chunk-P3IYZIGS.js";
-import "./chunk-AU3OTF6H.js";
+} from "./chunk-PWFCVZ2G.js";
+import "./chunk-AZJKHGDU.js";
 import "./chunk-Q2UJ4277.js";
 import {
   FRAMEWORK_PACKAGE_MAP,
@@ -690,21 +693,21 @@ import {
   getLegacyCapabilities,
   getPrimaryStack,
   summarizeStack
-} from "./chunk-AREOSO4G.js";
+} from "./chunk-QH24XXMK.js";
 import "./chunk-FIC2T6U6.js";
-import "./chunk-HZXK65J2.js";
-import "./chunk-VAHAQVOV.js";
-import "./chunk-Y4BY35LG.js";
-import "./chunk-QDA56HIM.js";
-import "./chunk-RI5WZHLT.js";
+import "./chunk-4G4OZ2AS.js";
+import "./chunk-BB4FFWWN.js";
+import "./chunk-ATNP7GR3.js";
+import "./chunk-MGLADU3P.js";
+import "./chunk-67QXUKVB.js";
 import "./chunk-7GJRFLQ5.js";
-import "./chunk-4HB5RK5W.js";
+import "./chunk-NNVKQENX.js";
 import "./chunk-HEJGITDA.js";
-import "./chunk-4O2YD4ZN.js";
-import "./chunk-RXWIVUJV.js";
-import "./chunk-EPWKWKGJ.js";
-import "./chunk-DK3ZAZNE.js";
-import "./chunk-VKWKLFET.js";
+import "./chunk-G3AYNAEG.js";
+import "./chunk-V4GTQDGT.js";
+import "./chunk-ODIB57G2.js";
+import "./chunk-OJKPIK52.js";
+import "./chunk-2TD6SROM.js";
 import {
   ALWAYS_LABEL,
   DECISION_AUDIT_EVENTS,
@@ -781,9 +784,9 @@ import {
   titleCheckFor,
   toDecisionRecord,
   validateDecisionPacket
-} from "./chunk-H6HBLOWQ.js";
+} from "./chunk-LUO4KXM7.js";
 import "./chunk-TL46Z4SF.js";
-import "./chunk-5EVRSGDG.js";
+import "./chunk-JBSYQZSC.js";
 import "./chunk-NF56FCLJ.js";
 import {
   ACTIVE_CAPABILITIES,
@@ -794,7 +797,7 @@ import {
   STACK_CAPABILITIES_MAP,
   isStack,
   validateCapabilitiesForStack
-} from "./chunk-5ZGGAE7T.js";
+} from "./chunk-RHZ776L3.js";
 import "./chunk-74OT3B42.js";
 import {
   HUD_COST_CACHE_SUFFIX,
@@ -812,14 +815,14 @@ import {
 } from "./chunk-6DBZVCAX.js";
 import "./chunk-DE72RWA7.js";
 import "./chunk-5KDVEW3I.js";
-import "./chunk-7NKZUGB2.js";
-import "./chunk-NGVOMMYL.js";
+import "./chunk-OP22TLPJ.js";
+import "./chunk-I6DM6M2H.js";
 import "./chunk-QA3JJM6G.js";
 import "./chunk-XYUE3COW.js";
 import "./chunk-DPRQWAIN.js";
-import "./chunk-IYZNK7Q2.js";
-import "./chunk-CBGJVWVT.js";
-import "./chunk-3VPLM4VR.js";
+import "./chunk-T3CMC5BW.js";
+import "./chunk-W4FLPBQ7.js";
+import "./chunk-KBI3NBN2.js";
 import {
   ANALYTICS_DECISION_PATH,
   ANALYTICS_PROVIDERS,
@@ -860,7 +863,7 @@ import {
   skillMetadataDeprecations,
   splitSkillFrontmatter,
   toLoadedSkill
-} from "./chunk-CDKUTS6I.js";
+} from "./chunk-SBTHC7O3.js";
 import {
   CancelledError,
   DecisionPacketCorruptError,
@@ -897,9 +900,10 @@ import {
   setEngineLogger,
   toEngineError,
   writeProjectSecret
-} from "./chunk-SRAW7L4N.js";
+} from "./chunk-N6OZBLE3.js";
 import "./chunk-YPOHZLD5.js";
-import "./chunk-YI7GGGDM.js";
+import "./chunk-XMAWMMAX.js";
+import "./chunk-Q5YP4CXZ.js";
 import {
   COMPLEXITY_LEVELS,
   LANES,
@@ -907,7 +911,7 @@ import {
   RISK_LEVELS,
   SchemaValidator,
   selectLane
-} from "./chunk-E53FCJIC.js";
+} from "./chunk-3IRFLQKS.js";
 import "./chunk-TZCIQC7B.js";
 import "./chunk-DZSC6KCZ.js";
 import {
@@ -916,6 +920,8 @@ import {
   getRuntimeRoot,
   getRuntimeTemplatesRoot
 } from "./chunk-NCABIBTI.js";
+import "./chunk-SIRXYFLU.js";
+import "./chunk-YQXCMPNU.js";
 import "./chunk-J4QODNJ7.js";
 import "./chunk-DXLUDYVF.js";
 import "./chunk-CXOSO3MD.js";
@@ -1007,6 +1013,7 @@ export {
   DECISION_INTENTS,
   DECISION_PAUSE_EVENT_TYPES,
   DECISION_STATUSES,
+  DEFAULT_AGENT_NAMING,
   DEFAULT_ANALYTICS_STRICTNESS,
   DEFAULT_BOUNDARY_REPORT_PATH,
   DEFAULT_CONTEXT_BUDGET,
@@ -1370,6 +1377,7 @@ export {
   clearSkillMetadataDeprecations,
   clearTokenizerCache,
   closedChangeOf,
+  codexBundleHookOptions,
   collectObservedAcIds,
   collectScopeDriftPaths,
   collectionVectorPaths,
@@ -1717,6 +1725,7 @@ export {
   specReportPath,
   specReviewPath,
   splitSkillFrontmatter,
+  stageAgentMatchers,
   suggestEarlierAnswer,
   suggestPatternsForProject,
   summarizeCommandAvailability,

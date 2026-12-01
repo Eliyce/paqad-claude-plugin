@@ -8,7 +8,7 @@ import {
   shouldDebounce,
   touchMarker,
   triggerRefresh
-} from "../chunk-XZO3FAE2.js";
+} from "../chunk-KINJD3MR.js";
 import {
   buildStageBrief,
   candidatesNeedingDecision,
@@ -16,18 +16,18 @@ import {
   recordRecipeInjected,
   resolveBriefSession,
   stageCommandLines
-} from "../chunk-ET647SPO.js";
-import "../chunk-UU2AJGOT.js";
+} from "../chunk-V2VUFQU7.js";
+import "../chunk-2HUQT32X.js";
 import {
   stageSettingsReport,
   writeStageSettings
-} from "../chunk-WMB7MAG5.js";
+} from "../chunk-ORCTOAD5.js";
 import {
   buildStageReport,
   stageReportOptions,
   stageStartRefusal,
   unknownAgentReport
-} from "../chunk-44SVXMNH.js";
+} from "../chunk-J77G72UX.js";
 import {
   allChangedFiles,
   readLastUpdateRecord,
@@ -41,7 +41,7 @@ import {
   cleanRuleText,
   editRuleText,
   removeRuleBullet
-} from "../chunk-VG4XRFPD.js";
+} from "../chunk-F7UK6TLL.js";
 import {
   AGENT_MEMORY_MAX_BYTES,
   AGENT_PERMISSION_ALLOW,
@@ -152,6 +152,7 @@ import {
   buildSpecChangePacket,
   buildStatusOf,
   builtinSecretScan,
+  bundleMode,
   candidateText,
   canonicalAppMapPath,
   carriesManagedMarker,
@@ -423,6 +424,7 @@ import {
   runClaudePluginUninstall,
   runDuplicationScan,
   runRepositoryVerification,
+  runningCopyFromEnv,
   saveBoundaryReport,
   saveObligationIndex,
   saveSpecReviewReport,
@@ -506,7 +508,7 @@ import {
   writeView,
   writeWorktreeInclude,
   writeYamlAtomic
-} from "../chunk-GFXQ5J22.js";
+} from "../chunk-RLNI3QVQ.js";
 import {
   decodeReceiptStatement,
   latestFeatureReceipt,
@@ -517,18 +519,18 @@ import {
   readReceiptEvidenceRows,
   verifyEvidenceSeal,
   verifyReceiptSeal
-} from "../chunk-G5SXL4G3.js";
-import "../chunk-ODKWI6SA.js";
+} from "../chunk-RNJYQXUB.js";
+import "../chunk-P5A6GOLX.js";
 import {
   CONTINUE_PROMPT,
   continueLane,
   readUsageStopFile,
   stageWords,
   usageStopSentence
-} from "../chunk-2HACB5CT.js";
+} from "../chunk-2BUKY3IM.js";
 import "../chunk-ATJWQGKX.js";
 import "../chunk-A7CMZ6NE.js";
-import "../chunk-2B4KZN22.js";
+import "../chunk-VF5UMAYR.js";
 import {
   SKIP_NEEDS_REASON_LINE,
   SKIP_NOT_ALLOWED_LINE,
@@ -551,7 +553,7 @@ import {
   stillWaitingLine,
   writeHld,
   writeHldMarkdown
-} from "../chunk-BXZY3FLW.js";
+} from "../chunk-I6ZUZCDO.js";
 import {
   PROJECT_RULES_DIR,
   RULES_ROOT,
@@ -580,7 +582,7 @@ import {
   writeDetectionReport,
   writeFrameworkVersionPreservingTimestamp,
   writeStackInventory
-} from "../chunk-DMD5LQA4.js";
+} from "../chunk-DUJJB6L3.js";
 import {
   estimateTokens
 } from "../chunk-FQVAS2WV.js";
@@ -591,17 +593,17 @@ import {
   recordSeatedRows,
   recordWritingRow,
   scanTranscriptLines
-} from "../chunk-HDELZLIY.js";
+} from "../chunk-Q4QQXZKI.js";
 import {
   ADAPTER_TYPES,
   stageLedgerEra
 } from "../chunk-C3FH5AYD.js";
-import "../chunk-V4IBEXMG.js";
+import "../chunk-737HG7FX.js";
 import "../chunk-G53ONLCQ.js";
 import {
   legacyAfterWindowLines
-} from "../chunk-EBO4LTX4.js";
-import "../chunk-BDNBTMZL.js";
+} from "../chunk-4REQDDGT.js";
+import "../chunk-ZS4WHZRL.js";
 import {
   compileRules,
   createEvidence,
@@ -610,11 +612,11 @@ import {
   queryPatterns,
   syncModuleHealth,
   writeCompiledRules
-} from "../chunk-PHL5UOKX.js";
+} from "../chunk-XEYAHLV4.js";
 import {
   appendRouteTurn,
   readRouteTurns
-} from "../chunk-VY2IMX7F.js";
+} from "../chunk-KQPZG2PL.js";
 import {
   CONTAINER_PROCESS_CAP,
   CONTAINER_WRAPPERS,
@@ -653,7 +655,7 @@ import {
   runCommandChain,
   tokenizeCommand,
   validatePackAt
-} from "../chunk-P3IYZIGS.js";
+} from "../chunk-PWFCVZ2G.js";
 import {
   MODULE_REGISTRIES_UNIT,
   ONBOARDING_STAGES,
@@ -667,7 +669,7 @@ import {
   stagesBefore,
   statusLine,
   unitRowsForStage
-} from "../chunk-AU3OTF6H.js";
+} from "../chunk-AZJKHGDU.js";
 import {
   appendHooksLog
 } from "../chunk-Q2UJ4277.js";
@@ -675,7 +677,7 @@ import {
   FRAMEWORK_PACKAGE_MAP,
   getLegacyCapabilities,
   getPrimaryStack
-} from "../chunk-AREOSO4G.js";
+} from "../chunk-QH24XXMK.js";
 import {
   CHECKS_RUNNING_CEILING_MS,
   clearAgentRunRecord,
@@ -687,11 +689,11 @@ import {
 } from "../chunk-FIC2T6U6.js";
 import {
   PAQAD_STATUS_GLYPH
-} from "../chunk-HZXK65J2.js";
+} from "../chunk-4G4OZ2AS.js";
 import {
   describeOptionalEngine
-} from "../chunk-VAHAQVOV.js";
-import "../chunk-Y4BY35LG.js";
+} from "../chunk-BB4FFWWN.js";
+import "../chunk-ATNP7GR3.js";
 import {
   addRuleEntry,
   applyRuleScriptMap,
@@ -704,49 +706,49 @@ import {
   runFixtures,
   setRuleText,
   upsertScriptEntry
-} from "../chunk-QDA56HIM.js";
+} from "../chunk-MGLADU3P.js";
 import {
   isOnPath,
   loadRuleScriptMap,
   missingBinaries,
   parseScriptHeader,
   runPool
-} from "../chunk-RI5WZHLT.js";
+} from "../chunk-67QXUKVB.js";
 import {
   scanWorkingTree
 } from "../chunk-7GJRFLQ5.js";
 import {
   CHANGE_METRICS_RUN_DOC_TYPE,
   RULE_RUN_DOC_TYPE
-} from "../chunk-4HB5RK5W.js";
+} from "../chunk-NNVKQENX.js";
 import "../chunk-HEJGITDA.js";
 import {
   activeChangeFiles,
   isTestFile,
   loadChangeEvidence,
   readGitChangedFiles
-} from "../chunk-4O2YD4ZN.js";
+} from "../chunk-G3AYNAEG.js";
 import {
   markerNarrationLine
-} from "../chunk-RXWIVUJV.js";
+} from "../chunk-V4GTQDGT.js";
 import {
   bundleArtifactFile,
   checkBundleArtifacts,
   classifyBundlePath,
   laneRunsSpecPipeline,
   normalizeArtifactPath
-} from "../chunk-EPWKWKGJ.js";
+} from "../chunk-ODIB57G2.js";
 import {
   compositionForRoute,
   readSessionRoute,
   writeSessionRoute
-} from "../chunk-DK3ZAZNE.js";
+} from "../chunk-OJKPIK52.js";
 import {
   ROUTED_WORKFLOWS,
   isFeatureDevelopmentRoute,
   readWorkflowState,
   writeWorkflowState
-} from "../chunk-VKWKLFET.js";
+} from "../chunk-2TD6SROM.js";
 import {
   AUTO_RESPONDER,
   DECISION_CATEGORIES,
@@ -805,7 +807,7 @@ import {
   slicesView,
   suggestEarlierAnswer,
   titleActiveFeature
-} from "../chunk-H6HBLOWQ.js";
+} from "../chunk-LUO4KXM7.js";
 import {
   moneyText
 } from "../chunk-TL46Z4SF.js";
@@ -826,7 +828,7 @@ import {
   readRawModuleMap,
   reconcileModuleMap,
   writeDecision
-} from "../chunk-5EVRSGDG.js";
+} from "../chunk-JBSYQZSC.js";
 import {
   appendEvent,
   createRun,
@@ -850,7 +852,7 @@ import {
   syncProjectProfile,
   validateCapabilitiesForStack,
   writeProjectProfile
-} from "../chunk-5ZGGAE7T.js";
+} from "../chunk-RHZ776L3.js";
 import "../chunk-74OT3B42.js";
 import {
   hudCostCachePath,
@@ -892,8 +894,8 @@ import {
   settleTicketAction,
   stampFeatureDocument,
   stampMergeCommit
-} from "../chunk-7NKZUGB2.js";
-import "../chunk-NGVOMMYL.js";
+} from "../chunk-OP22TLPJ.js";
+import "../chunk-I6DM6M2H.js";
 import {
   execa,
   parseCommandString
@@ -909,7 +911,7 @@ import {
 } from "../chunk-DPRQWAIN.js";
 import {
   describeEarlierWork
-} from "../chunk-IYZNK7Q2.js";
+} from "../chunk-T3CMC5BW.js";
 import {
   ORCHESTRATOR_AGENT,
   laneRank,
@@ -918,7 +920,7 @@ import {
   readChangeConstants,
   readFeatureRecord,
   resolveAgentIdentity
-} from "../chunk-CBGJVWVT.js";
+} from "../chunk-W4FLPBQ7.js";
 import {
   AGENT_ATTACHED_JOURNEY,
   HEAVY_RUN_RECLAIM_KIND,
@@ -937,7 +939,7 @@ import {
   sha256Hex,
   stampBundleRow,
   validateVisualEvidenceRecord
-} from "../chunk-3VPLM4VR.js";
+} from "../chunk-KBI3NBN2.js";
 import {
   AGENT_HOST_TARGETS,
   CHIEF_ARCHITECT_AGENT_NAME,
@@ -959,7 +961,7 @@ import {
   splitSkillFrontmatter,
   stageForAgentName,
   stripPluginAgentNamespace
-} from "../chunk-CDKUTS6I.js";
+} from "../chunk-SBTHC7O3.js";
 import {
   DecisionPacketCorruptError,
   FrameworkError,
@@ -967,14 +969,17 @@ import {
   SchemaVersionError,
   engineLog,
   getProjectSecret
-} from "../chunk-SRAW7L4N.js";
+} from "../chunk-N6OZBLE3.js";
 import {
   readGitState
 } from "../chunk-YPOHZLD5.js";
 import {
   detectTicketLinks,
   detectTicketRefs
-} from "../chunk-YI7GGGDM.js";
+} from "../chunk-XMAWMMAX.js";
+import {
+  currentDisplayName
+} from "../chunk-Q5YP4CXZ.js";
 import {
   DEFAULT_EXISTING_SURFACE_TOKENS,
   DEFAULT_LOCAL_EMBEDDING_MODEL,
@@ -996,7 +1001,6 @@ import {
   readGitWorkflowContents,
   readTextIfExistsSync,
   removeKey,
-  require_dist,
   resolveFrameworkConfig,
   resolveGitWorkflow,
   resolveStageAgentSettings,
@@ -1007,7 +1011,7 @@ import {
   stripRuleMarker,
   syncFrameworkConfig,
   versionAtLeast
-} from "../chunk-E53FCJIC.js";
+} from "../chunk-3IRFLQKS.js";
 import {
   DEFAULT_BASE_BRANCH,
   DEFAULT_TRACKER_PATTERNS,
@@ -1023,6 +1027,12 @@ import {
   getPackageRoot,
   getRuntimeRoot
 } from "../chunk-NCABIBTI.js";
+import {
+  displayName
+} from "../chunk-SIRXYFLU.js";
+import {
+  require_dist
+} from "../chunk-YQXCMPNU.js";
 import {
   appendStampedRowToUnit,
   foldByOrdinal,
@@ -3427,7 +3437,7 @@ function createChecksCommand() {
       );
       return;
     }
-    console.log("**\u25B8 paqad** \xB7 checks plan");
+    console.log(`**\u25B8 ${currentDisplayName()}** \xB7 checks plan`);
     console.log(`> stage 1 (serial): ${stage1.join(", ") || "\u2014"}`);
     console.log(`> stage 2 (concurrent): ${stage2.join(", ") || "\u2014"}`);
     console.log(`> test: ${describeTestMode(plan.mode, plan.processes, plan.reason)}`);
@@ -3502,7 +3512,7 @@ async function runAndRecordChecks(options, sessionId, startedOn) {
   for (const warning of result2.warnings) console.error(`\u26A0\uFE0F  ${warning}`);
   if (result2.testing_recorded) console.error(TESTING_RECORDED_NOTE);
   if (!result2.ran) {
-    console.log("**\u25B8 paqad** \xB7 no checks mapped: Inconclusive");
+    console.log(`**\u25B8 ${currentDisplayName()}** \xB7 no checks mapped: Inconclusive`);
     console.log("> \u26AA No format/test/build command is mapped in the project profile.");
     if (!options.silent) console.log(JSON.stringify({ ran: false, passed: null }));
     return;
@@ -3541,7 +3551,7 @@ function commandName(logical, command) {
 }
 function renderReceipt(result2, flakyMode) {
   const lines3 = [];
-  const header = !result2.passed ? `**\u25B8 paqad** \xB7 checks failed: Needs your attention (${fmtSecs(result2.duration_ms)})` : testUnreadable(result2) ? `**\u25B8 paqad** \xB7 checks ran, but no test results could be read: Inconclusive (${fmtSecs(result2.duration_ms)})` : `**\u25B8 paqad** \xB7 checks green (${fmtSecs(result2.duration_ms)})`;
+  const header = !result2.passed ? `**\u25B8 ${currentDisplayName()}** \xB7 checks failed: Needs your attention (${fmtSecs(result2.duration_ms)})` : testUnreadable(result2) ? `**\u25B8 ${currentDisplayName()}** \xB7 checks ran, but no test results could be read: Inconclusive (${fmtSecs(result2.duration_ms)})` : `**\u25B8 ${currentDisplayName()}** \xB7 checks green (${fmtSecs(result2.duration_ms)})`;
   lines3.push(header);
   for (const command of result2.commands) {
     if (command.outcome === "reused") {
@@ -3696,7 +3706,7 @@ function createComplianceCommand() {
       relativeSpec = normalizeArtifactPath(options.projectRoot, specFile);
     } catch {
       console.error(
-        `**\u25B8 paqad** \xB7 a spec has to live inside the project for its review to be portable, and ${specFile} resolves outside it.`
+        `**\u25B8 ${currentDisplayName()}** \xB7 a spec has to live inside the project for its review to be portable, and ${specFile} resolves outside it.`
       );
       process.exitCode = 1;
       return;
@@ -4052,12 +4062,14 @@ function createDuplicationCommand() {
 }
 function printSummary(findings, blocking) {
   if (findings.length === 0) {
-    console.log("**\u25B8 paqad** \xB7 duplication: \u{1F7E2} no new near-copies of existing code");
+    console.log(
+      `**\u25B8 ${currentDisplayName()}** \xB7 duplication: \u{1F7E2} no new near-copies of existing code`
+    );
     return;
   }
   const verb = blocking ? "Needs your attention" : "Heads up";
   const glyph = blocking ? "\u{1F534}" : "\u{1F7E1}";
-  console.log(`**\u25B8 paqad** \xB7 ${verb}`);
+  console.log(`**\u25B8 ${currentDisplayName()}** \xB7 ${verb}`);
   console.log(
     blocking ? "> I caught new code that near-copies existing helpers before it could ship:" : "> New code near-copies existing helpers (not blocking):"
   );
@@ -12713,7 +12725,11 @@ var NO_PLACEHOLDER_MESSAGE = "This team's PR template has no placeholders, so fi
 function stopped(message, lines3 = []) {
   return {
     exitCode: 1,
-    output: [`**\u25B8 paqad** \xB7 delivery stopped`, ...lines3, `> - \u{1F534} ${message}`].join("\n")
+    output: [
+      `**\u25B8 ${currentDisplayName()}** \xB7 delivery stopped`,
+      ...lines3,
+      `> - \u{1F534} ${message}`
+    ].join("\n")
   };
 }
 async function prepare(projectRoot, shell, inputs, type) {
@@ -12798,7 +12814,7 @@ async function runDeliver(deps) {
     return {
       exitCode: 0,
       output: [
-        `**\u25B8 paqad** \xB7 delivery dry run \u2014 nothing pushed`,
+        `**\u25B8 ${currentDisplayName()}** \xB7 delivery dry run \u2014 nothing pushed`,
         `> type:    ${typeName}`,
         `> base:    ${base.value}`,
         `> branch:  ${rendered.branch}`,
@@ -12842,15 +12858,19 @@ async function runDeliver(deps) {
   if (decision.choice === "no") {
     return {
       exitCode: 0,
-      output: [`**\u25B8 paqad** \xB7 committed (no PR requested)`, ...stepLines].join("\n")
+      output: [`**\u25B8 ${currentDisplayName()}** \xB7 committed (no PR requested)`, ...stepLines].join(
+        "\n"
+      )
     };
   }
   if (!plan.push) {
     return {
       exitCode: 0,
-      output: [`**\u25B8 paqad** \xB7 committed (push and PR skipped)`, ...stepLines, ...planned].join(
-        "\n"
-      )
+      output: [
+        `**\u25B8 ${currentDisplayName()}** \xB7 committed (push and PR skipped)`,
+        ...stepLines,
+        ...planned
+      ].join("\n")
     };
   }
   const pushed = await deps.shell.run("git", ["push", "--set-upstream", "origin", branch]);
@@ -12917,7 +12937,7 @@ async function runDeliver(deps) {
   return {
     exitCode: green ? 0 : 1,
     output: [
-      `**\u25B8 paqad** \xB7 delivery \u2014 ${verdict}`,
+      `**\u25B8 ${currentDisplayName()}** \xB7 delivery \u2014 ${verdict}`,
       ...stepLines,
       `> - ${glyph} ${gate.message}`,
       ...moves,
@@ -12996,7 +13016,7 @@ function runTicketDone(deps) {
   return {
     exitCode: 0,
     output: [
-      `**\u25B8 paqad** \xB7 ticket move recorded`,
+      `**\u25B8 ${currentDisplayName()}** \xB7 ticket move recorded`,
       `> - ${glyph} ${settled.action.ticket} to "${settled.action.to}": ${state}${tail3}`
     ].join("\n")
   };
@@ -13027,7 +13047,7 @@ async function runDeliverCommit(deps) {
   return {
     exitCode: 0,
     output: [
-      `**\u25B8 paqad** \xB7 committed`,
+      `**\u25B8 ${currentDisplayName()}** \xB7 committed`,
       ...committed.value.warnings.map((warning) => `> - \u{1F7E1} ${warning}`),
       `> - \u{1F7E2} ${message.split("\n")[0]}`
     ].join("\n")
@@ -13145,7 +13165,7 @@ function resolveOpenPrDecision(projectRoot, defaultChoice, dirName) {
   return { status: "paused", message: pauseMessage() };
 }
 function pauseMessage() {
-  return `**\u25B8 paqad** \xB7 I hit a real choice that's yours to make, so I stopped to ask
+  return `**\u25B8 ${currentDisplayName()}** \xB7 I hit a real choice that's yours to make, so I stopped to ask
 > Opening a PR pushes your branch to the remote. I wrote a \`delivery.open_pr\` decision packet \u2014 answer it (yes / draft / no), then re-run \`paqad-ai deliver\`.`;
 }
 function normalizeChoice(raw) {
@@ -14278,7 +14298,7 @@ function hookReport(findings, block, what) {
   if (findings.length === 0) return NONE;
   const glyph = block ? "\u{1F534}" : "\u{1F7E1}";
   const lines3 = [
-    `**\u25B8 paqad** \xB7 this ${what} doesn't follow the team's git workflow`,
+    `**\u25B8 ${currentDisplayName()}** \xB7 this ${what} doesn't follow the team's git workflow`,
     ...findings.map((finding) => `> - ${glyph} ${finding.message}`),
     block ? `> The ${what} was stopped. Fix it, or skip this check once with --no-verify.` : `> The ${what} went through. Please fix it before the PR.`
   ];
@@ -14636,7 +14656,7 @@ function createDeliveryLinkCommand(deps = {}) {
       return;
     }
     console.log(
-      `**\u25B8 paqad** \xB7 git linkage hooks ready (${result2.installed.join(", ") || "up to date"})`
+      `**\u25B8 ${currentDisplayName()}** \xB7 git linkage hooks ready (${result2.installed.join(", ") || "up to date"})`
     );
     console.log(JSON.stringify({ installed: result2.installed, skipped: result2.skipped }));
   });
@@ -15335,7 +15355,7 @@ function foreignRunMessage(root, dirName) {
   return owner === null ? `run ${dirName} has no readable owner (run.json missing) \u2014 cannot write to it` : `run ${dirName} is owned by another session (${owner}); only its owner may write to it`;
 }
 function fail(message) {
-  console.error(`**\u25B8 paqad** \xB7 ${message}`);
+  console.error(`**\u25B8 ${currentDisplayName()}** \xB7 ${message}`);
   process.exitCode = 1;
 }
 function activateDiscoveryRun(root, sessionId, dirName) {
@@ -15377,7 +15397,9 @@ function createDiscoveryCommand() {
       adapter: opts.adapter
     });
     activateDiscoveryRun(root, sessionId, dirName);
-    console.log(`**\u25B8 paqad** \xB7 opened Discovery run ${dirName} (status ${record2.status})`);
+    console.log(
+      `**\u25B8 ${currentDisplayName()}** \xB7 opened Discovery run ${dirName} (status ${record2.status})`
+    );
     console.log(JSON.stringify({ started: true, run: dirName }));
   });
   projectRootOption(
@@ -15433,7 +15455,7 @@ function createDiscoveryCommand() {
     const run2 = readDiscoveryRun(root, dirName);
     const folded = foldDiscoveryRun(readDiscoveryStageRows(root, dirName));
     console.log(
-      `**\u25B8 paqad** \xB7 Discovery run ${dirName} \u2014 status ${run2?.status ?? "?"}, verdict ${folded.verdict}`
+      `**\u25B8 ${currentDisplayName()}** \xB7 Discovery run ${dirName} \u2014 status ${run2?.status ?? "?"}, verdict ${folded.verdict}`
     );
     console.log(
       JSON.stringify({
@@ -15455,7 +15477,7 @@ function createDiscoveryCommand() {
       return fail(`no Discovery run matches "${ref}"`);
     }
     activateDiscoveryRun(root, sessionId, dirName);
-    console.log(`**\u25B8 paqad** \xB7 resumed Discovery run ${dirName}`);
+    console.log(`**\u25B8 ${currentDisplayName()}** \xB7 resumed Discovery run ${dirName}`);
     console.log(JSON.stringify({ resumed: true, run: dirName }));
   });
   projectRootOption(
@@ -15503,7 +15525,7 @@ function createDiscoveryCommand() {
       return fail("no Discovery run to report");
     }
     const path2 = writeDiscoveryReport(root, dirName);
-    console.log(`**\u25B8 paqad** \xB7 wrote ${path2}`);
+    console.log(`**\u25B8 ${currentDisplayName()}** \xB7 wrote ${path2}`);
     console.log(JSON.stringify({ report: path2 }));
   });
   return discovery;
@@ -15760,7 +15782,7 @@ function createFeatureCommand() {
     if (bundle.strays.length > 0) {
       const one = bundle.strays.length === 1;
       console.error(
-        `**\u25B8 paqad** \xB7 \u{1F7E1} this bundle carries ${bundle.strays.length} ${one ? "file that does" : "files that do"} not belong in it: ${bundle.strays.join(", ")}`
+        `**\u25B8 ${currentDisplayName()}** \xB7 \u{1F7E1} this bundle carries ${bundle.strays.length} ${one ? "file that does" : "files that do"} not belong in it: ${bundle.strays.join(", ")}`
       );
     }
     const json2 = `${JSON.stringify(bundle, null, 2)}
@@ -15805,7 +15827,7 @@ function createFeatureCommand() {
         const url = pathToFileURL(result2.path).href;
         const ESC = String.fromCharCode(27);
         const link = `${ESC}]8;;${url}${ESC}\\report.html${ESC}]8;;${ESC}\\`;
-        console.log(`**\u25B8 paqad** \xB7 report: ${link}`);
+        console.log(`**\u25B8 ${currentDisplayName()}** \xB7 report: ${link}`);
         console.log(result2.path);
       }
       console.log(JSON.stringify({ rendered: true, feature: dirName, path: result2.path }));
@@ -15830,7 +15852,7 @@ function createFeatureCommand() {
       process.exitCode = 1;
       return;
     }
-    console.log(`**\u25B8 paqad** \xB7 titled this change: ${titled}`);
+    console.log(`**\u25B8 ${currentDisplayName()}** \xB7 titled this change: ${titled}`);
     console.log(JSON.stringify({ titled: true, feature: titled }));
   });
   command.command("prune").description("Retention: keep the N most-recent bundles, remove older non-live ones").option("--project-root <path>", "Project root", process.cwd()).option("--session <id>", "Ignored (accepted for a uniform CLI interface)").option("--keep <n>", "How many non-live bundles to keep", "50").action((options) => {
@@ -15842,7 +15864,7 @@ function createFeatureCommand() {
     }
     const result2 = pruneFeatureBundles(options.projectRoot, keep);
     console.log(
-      `**\u25B8 paqad** \xB7 pruned ${result2.removed.length} old feature bundle${result2.removed.length === 1 ? "" : "s"}`
+      `**\u25B8 ${currentDisplayName()}** \xB7 pruned ${result2.removed.length} old feature bundle${result2.removed.length === 1 ? "" : "s"}`
     );
     console.log(JSON.stringify({ removed: result2.removed.length, kept: result2.kept.length }));
   });
@@ -16298,7 +16320,7 @@ function createFixCommand() {
       command: options.command,
       timeoutMs: limit
     });
-    console.log(`**\u25B8 paqad** \xB7 fix proof ${phase}`);
+    console.log(`**\u25B8 ${currentDisplayName()}** \xB7 fix proof ${phase}`);
     console.log(`> ${OUTCOME_LINE[row2.outcome]}`);
     console.log(`> ${row2.reason}`);
     if (row2.outcome === "error") process.exitCode = 1;
@@ -16681,7 +16703,7 @@ function resolveDesignDestination(text3, config2) {
 // src/hld/verbs.ts
 var SKILL_DIR = "runtime/base/skills/high-level-design";
 var TEMPLATE_PATH = `${SKILL_DIR}/assets/hld.template.md`;
-var HEAD = "**\u25B8 paqad** \xB7";
+var HEAD = `**\u25B8 ${currentDisplayName()}** \xB7`;
 function ok(lines3) {
   return { exitCode: 0, output: lines3.join("\n") };
 }
@@ -17678,7 +17700,7 @@ function runAudit(projectRoot, kind, options = {}) {
   mkdirSync14(dirname15(abs), { recursive: true });
   writeFileSync13(abs, formatLintJson(report4), "utf8");
   const personas = kind === "agent" ? `, ${plural(report4.personas.length, "persona")} listed apart` : "";
-  const summary = `**\u25B8 paqad** \xB7 ${kind} lint --all: ${plural(report4.items_count, kind)}${personas}, ${plural(report4.blocking, "blocking finding")}, ${plural(report4.warnings, "warning")}. Report: ${reportPath}`;
+  const summary = `**\u25B8 ${currentDisplayName()}** \xB7 ${kind} lint --all: ${plural(report4.items_count, kind)}${personas}, ${plural(report4.blocking, "blocking finding")}, ${plural(report4.warnings, "warning")}. Report: ${reportPath}`;
   return { report: report4, reportPath, summary };
 }
 
@@ -21880,7 +21902,7 @@ function printLint(result2) {
     );
   }
   console.log(
-    result2.blocking === 0 ? `**\u25B8 paqad** \xB7 ${result2.skill}: no blocking findings (${result2.warnings} warning${result2.warnings === 1 ? "" : "s"}).` : `**\u25B8 paqad** \xB7 ${result2.skill}: ${result2.blocking} blocking finding${result2.blocking === 1 ? "" : "s"}, ${result2.warnings} warning${result2.warnings === 1 ? "" : "s"}.`
+    result2.blocking === 0 ? `**\u25B8 ${currentDisplayName()}** \xB7 ${result2.skill}: no blocking findings (${result2.warnings} warning${result2.warnings === 1 ? "" : "s"}).` : `**\u25B8 ${currentDisplayName()}** \xB7 ${result2.skill}: ${result2.blocking} blocking finding${result2.blocking === 1 ? "" : "s"}, ${result2.warnings} warning${result2.warnings === 1 ? "" : "s"}.`
   );
 }
 function workspaceDraftLintsAsRuntime(projectRoot, folder) {
@@ -22202,7 +22224,9 @@ function createSkillCommand() {
         section: options.section,
         agentSources: STAGE_AGENT_AUDIT_SOURCES
       });
-      console.log(`**\u25B8 paqad** \xB7 wrote the ${written.section} audit to ${written.path}.`);
+      console.log(
+        `**\u25B8 ${currentDisplayName()}** \xB7 wrote the ${written.section} audit to ${written.path}.`
+      );
     } catch (error) {
       if (error instanceof AuditUsageError || error instanceof NeverWriteListError) {
         console.error(`skill audit: ${error.message}`);
@@ -25692,7 +25716,7 @@ function printLint2(result2) {
     );
   }
   console.log(
-    result2.blocking === 0 ? `**\u25B8 paqad** \xB7 ${result2.agent}: no blocking findings (${plural2(result2.warnings, "warning")}).` : `**\u25B8 paqad** \xB7 ${result2.agent}: ${plural2(result2.blocking, "blocking finding")}, ${plural2(result2.warnings, "warning")}.`
+    result2.blocking === 0 ? `**\u25B8 ${currentDisplayName()}** \xB7 ${result2.agent}: no blocking findings (${plural2(result2.warnings, "warning")}).` : `**\u25B8 ${currentDisplayName()}** \xB7 ${result2.agent}: ${plural2(result2.blocking, "blocking finding")}, ${plural2(result2.warnings, "warning")}.`
   );
 }
 function runLintAll2(projectRoot, options) {
@@ -27136,10 +27160,12 @@ function createHealthCommand() {
         offline: options.offline
       });
       if (result2.finding_count === 0) {
-        console.log("**\u25B8 paqad** \xB7 codebase health \u2014 nothing to clean up. Safe to merge.");
+        console.log(
+          `**\u25B8 ${currentDisplayName()}** \xB7 codebase health \u2014 nothing to clean up. Safe to merge.`
+        );
       } else {
         console.log(
-          `**\u25B8 paqad** \xB7 codebase health \u2014 found ${result2.finding_count} thing(s) worth a look. Needs your attention.`
+          `**\u25B8 ${currentDisplayName()}** \xB7 codebase health \u2014 found ${result2.finding_count} thing(s) worth a look. Needs your attention.`
         );
       }
       console.log(`> Report: ${result2.report_path}`);
@@ -27163,7 +27189,9 @@ function createHealthCommand() {
         );
       }
     } catch (error) {
-      console.error(`**\u25B8 paqad** \xB7 health run failed: ${error.message}`);
+      console.error(
+        `**\u25B8 ${currentDisplayName()}** \xB7 health run failed: ${error.message}`
+      );
       process.exitCode = 2;
     }
   });
@@ -27175,12 +27203,12 @@ function createHealthCommand() {
         sidecar: options.sidecar ?? null
       });
       if (!result2.ok) {
-        console.error(`**\u25B8 paqad** \xB7 ${result2.reason}`);
+        console.error(`**\u25B8 ${currentDisplayName()}** \xB7 ${result2.reason}`);
         process.exitCode = 2;
         return;
       }
       console.log(
-        `**\u25B8 paqad** \xB7 health retest \u2014 ${result2.fixed} fixed, ${result2.still_open} still open, ${result2.needs_manual_verification} need a manual check.`
+        `**\u25B8 ${currentDisplayName()}** \xB7 health retest \u2014 ${result2.fixed} fixed, ${result2.still_open} still open, ${result2.needs_manual_verification} need a manual check.`
       );
       console.log(`> Report: ${result2.report_path}`);
       process.exitCode = result2.exit_code;
@@ -27197,7 +27225,9 @@ function createHealthCommand() {
         );
       }
     } catch (error) {
-      console.error(`**\u25B8 paqad** \xB7 health retest failed: ${error.message}`);
+      console.error(
+        `**\u25B8 ${currentDisplayName()}** \xB7 health retest failed: ${error.message}`
+      );
       process.exitCode = 2;
     }
   });
@@ -29034,7 +29064,7 @@ function createIndexCommand() {
     const validation = validateCodeKnowledgeIndex(index);
     if (!validation.valid) {
       console.error(
-        "**\u25B8 paqad** \xB7 the code-knowledge index failed schema validation \u2014 not written"
+        `**\u25B8 ${currentDisplayName()}** \xB7 the code-knowledge index failed schema validation \u2014 not written`
       );
       for (const error of validation.errors.slice(0, 10)) {
         console.error(`  - ${error}`);
@@ -29048,7 +29078,7 @@ function createIndexCommand() {
     const orphans = index.files.filter((file) => file.orphan).length;
     const unusedDeps = index.dependencies.filter((dependency) => !dependency.imported).length;
     console.log(
-      `**\u25B8 paqad** \xB7 built the code-knowledge index for you \u2014 ${index.symbols.length} symbols across ${index.files.length} files (${orphans} with no callers, ${unusedDeps} unused deps). Reuse catalog + module-map evidence refreshed.`
+      `**\u25B8 ${currentDisplayName()}** \xB7 built the code-knowledge index for you \u2014 ${index.symbols.length} symbols across ${index.files.length} files (${orphans} with no callers, ${unusedDeps} unused deps). Reuse catalog + module-map evidence refreshed.`
     );
     if (!options.quiet) {
       process.stdout.write(
@@ -29070,14 +29100,16 @@ function createIndexCommand() {
     const index = readCodeKnowledgeIndex(options.projectRoot);
     if (index === null) {
       console.error(
-        "**\u25B8 paqad** \xB7 no code-knowledge index yet \u2014 run `paqad-ai index build` first"
+        `**\u25B8 ${currentDisplayName()}** \xB7 no code-knowledge index yet \u2014 run \`paqad-ai index build\` first`
       );
       process.exitCode = 2;
       return;
     }
     const result2 = queryCodeKnowledge(index, term);
     if (result2.matches.length === 0) {
-      console.log(`**\u25B8 paqad** \xB7 nothing named "${term}" in the code-knowledge index.`);
+      console.log(
+        `**\u25B8 ${currentDisplayName()}** \xB7 nothing named "${term}" in the code-knowledge index.`
+      );
       process.exitCode = 1;
     } else {
       for (const card of result2.matches) {
@@ -29106,7 +29138,7 @@ function createFrameworkApiCommand() {
     const validation = validateFrameworkApiIndex(index);
     if (!validation.valid) {
       console.error(
-        "**\u25B8 paqad** \xB7 the framework-API index failed schema validation \u2014 not written"
+        `**\u25B8 ${currentDisplayName()}** \xB7 the framework-API index failed schema validation \u2014 not written`
       );
       for (const error of validation.errors.slice(0, 10)) {
         console.error(`  - ${error}`);
@@ -29121,7 +29153,7 @@ function createFrameworkApiCommand() {
       0
     );
     console.log(
-      `**\u25B8 paqad** \xB7 checked your installed frameworks for you \u2014 ${symbols} symbols across ${index.packages.length} package(s), ${deprecated} marked deprecated (${cacheHits} reused from cache).` + (index.blocked.length > 0 ? ` \u26AA ${index.blocked.length} package(s) skipped.` : "")
+      `**\u25B8 ${currentDisplayName()}** \xB7 checked your installed frameworks for you \u2014 ${symbols} symbols across ${index.packages.length} package(s), ${deprecated} marked deprecated (${cacheHits} reused from cache).` + (index.blocked.length > 0 ? ` \u26AA ${index.blocked.length} package(s) skipped.` : "")
     );
     if (backstop.applied) {
       console.log(
@@ -29150,7 +29182,7 @@ function createFrameworkApiCommand() {
     const index = readFrameworkApiIndex(options.projectRoot);
     if (index === null) {
       console.error(
-        "**\u25B8 paqad** \xB7 no framework-API index yet \u2014 run `paqad-ai index framework-api build` first"
+        `**\u25B8 ${currentDisplayName()}** \xB7 no framework-API index yet \u2014 run \`paqad-ai index framework-api build\` first`
       );
       process.exitCode = 2;
       return;
@@ -29171,28 +29203,28 @@ function formatFrameworkCard(result2) {
   const at2 = result2.version === null ? result2.package : `${result2.package}@${result2.version}`;
   switch (result2.verdict) {
     case "live":
-      return `**\u25B8 paqad** \xB7 \u{1F7E2} ${result2.symbol} exists in ${at2} and carries no deprecation marker.`;
+      return `**\u25B8 ${currentDisplayName()}** \xB7 \u{1F7E2} ${result2.symbol} exists in ${at2} and carries no deprecation marker.`;
     case "deprecated": {
       const since = result2.record?.since === null ? "" : ` since ${result2.record?.since}`;
       const removal = result2.record?.for_removal === true ? " It is slated for removal." : "";
       return [
-        `**\u25B8 paqad** \xB7 \u{1F534} ${result2.symbol} is deprecated in ${at2}${since}.`,
+        `**\u25B8 ${currentDisplayName()}** \xB7 \u{1F534} ${result2.symbol} is deprecated in ${at2}${since}.`,
         `> ${result2.record?.message ?? "no reason given"}${removal}`
       ].join("\n");
     }
     case "absent":
       return [
-        `**\u25B8 paqad** \xB7 \u{1F534} ${result2.symbol} does not exist in ${at2}.`,
+        `**\u25B8 ${currentDisplayName()}** \xB7 \u{1F534} ${result2.symbol} does not exist in ${at2}.`,
         result2.nearest === null ? "> No close match \u2014 check the name against the package docs." : `> Did you mean "${result2.nearest}"?`
       ].join("\n");
     case "unknown-dynamic":
       return [
-        `**\u25B8 paqad** \xB7 \u{1F7E1} ${result2.symbol} is provided dynamically by ${at2}.`,
+        `**\u25B8 ${currentDisplayName()}** \xB7 \u{1F7E1} ${result2.symbol} is provided dynamically by ${at2}.`,
         "> I could not verify it statically, so I am not claiming it is missing."
       ].join("\n");
     default:
       return [
-        `**\u25B8 paqad** \xB7 \u{1F7E1} ${result2.package} is not in the framework-API index.`,
+        `**\u25B8 ${currentDisplayName()}** \xB7 \u{1F7E1} ${result2.package} is not in the framework-API index.`,
         "> Run `paqad-ai index framework-api build`, or check the index's blocked list for why it was skipped."
       ].join("\n");
   }
@@ -29201,7 +29233,7 @@ function formatCard(card) {
   if (card.kind === "symbol") {
     const callers = card.top_callers.length > 0 ? card.top_callers.join(", ") : "(none in production code)";
     return [
-      `**\u25B8 paqad** \xB7 ${card.name} \u2014 \`${card.signature}\``,
+      `**\u25B8 ${currentDisplayName()}** \xB7 ${card.name} \u2014 \`${card.signature}\``,
       `> ${card.file}:${card.line}${card.module_slug ? ` \xB7 module ${card.module_slug}` : ""}`,
       `> called by ${card.caller_count} file(s)${card.orphan ? " \xB7 \u{1F7E1} no callers (possible dead code)" : ""}`,
       `> top callers: ${callers}`
@@ -29209,7 +29241,7 @@ function formatCard(card) {
   }
   const importers = card.importers.length > 0 ? card.importers.join(", ") : "(none)";
   return [
-    `**\u25B8 paqad** \xB7 ${card.path}${card.entry_point ? " \xB7 entry point" : ""}`,
+    `**\u25B8 ${currentDisplayName()}** \xB7 ${card.path}${card.entry_point ? " \xB7 entry point" : ""}`,
     `> imported by ${card.caller_count} file(s)${card.orphan ? " \xB7 \u{1F7E1} no importers (possible dead code)" : ""}`,
     `> importers: ${importers}`,
     `> defines: ${card.symbols.map((symbol) => symbol.name).join(", ") || "(no exported symbols)"}`
@@ -29318,7 +29350,7 @@ function classifyRef(ref) {
 function renderTicket(ticket) {
   const ac = ticket.acceptance_criteria.length > 0 ? "\n" + ticket.acceptance_criteria.map((c) => `  - ${c}`).join("\n") : " (none detected)";
   return [
-    `**\u25B8 paqad** \xB7 fetched ${ticket.id} \u2014 building what it actually says`,
+    `**\u25B8 ${currentDisplayName()}** \xB7 fetched ${ticket.id} \u2014 building what it actually says`,
     `> **${ticket.title}** [${ticket.status}] (${ticket.type})`,
     `> ${ticket.url}`,
     ``,
@@ -29332,14 +29364,14 @@ async function runIntakeFetch(ref, deps) {
   if (kind === "jira") {
     return {
       exitCode: 0,
-      output: `**\u25B8 paqad** \xB7 ${ref} looks like a Jira ticket
+      output: `**\u25B8 ${currentDisplayName()}** \xB7 ${ref} looks like a Jira ticket
 > Jira intake runs through the Atlassian MCP in your session \u2014 fetch ${ref} via the MCP and ground the spec in it. (The CLI drives GitHub issues directly; Jira is MCP-only.)`
     };
   }
   if (kind === "unknown") {
     return {
       exitCode: 1,
-      output: `**\u25B8 paqad** \xB7 could not recognise "${ref}" as a ticket reference
+      output: `**\u25B8 ${currentDisplayName()}** \xB7 could not recognise "${ref}" as a ticket reference
 > Use a GitHub issue (\`#<number>\`) or a Jira key (\`PROJ-<number>\`).`
     };
   }
@@ -29349,7 +29381,7 @@ async function runIntakeFetch(ref, deps) {
   } catch (error) {
     return {
       exitCode: 1,
-      output: `**\u25B8 paqad** \xB7 couldn't fetch ${ref} from GitHub
+      output: `**\u25B8 ${currentDisplayName()}** \xB7 couldn't fetch ${ref} from GitHub
 > ${error instanceof Error ? error.message : String(error)}
 > Is \`gh\` installed and authenticated (\`gh auth status\`)?`
     };
@@ -31252,7 +31284,7 @@ function appendRouteOverride(projectRoot, sessionId, input) {
 
 // src/pipeline/route-switch.ts
 var FEATURE_ROUTE = "feature-development";
-var ROUTE_SWITCHED_LINE = "**\u25B8 paqad** \xB7 route set to feature-development: a change was opened in this session.";
+var ROUTE_SWITCHED_LINE = `**\u25B8 ${currentDisplayName()}** \xB7 route set to feature-development: a change was opened in this session.`;
 function correctedState(state, target) {
   const pausedIndex = state.paused.map((entry) => entry.workflow).lastIndexOf(target);
   if (pausedIndex === -1) {
@@ -31323,7 +31355,7 @@ function announceRouteSwitch(root, sessionId, source2) {
   }
 }
 var LEDGER_SESSION_RECENT_MS = 60 * 60 * 1e3;
-var NO_SESSION_LINE = "**\u25B8 paqad** \xB7 no session was identified, so the route stays as it is. Set SE_SESSION to this session id to move it.";
+var NO_SESSION_LINE = `**\u25B8 ${currentDisplayName()}** \xB7 no session was identified, so the route stays as it is. Set SE_SESSION to this session id to move it.`;
 function routeSwitchSession(root, sessionHint3, now2 = Date.now) {
   const hinted = sessionHint3?.trim();
   if (hinted) return hinted;
@@ -31377,13 +31409,15 @@ function createLaneCommand() {
     const changed = after !== before;
     const refusedDowngrade = !changed && laneRank(requested) < laneRank(before);
     if (changed) {
-      console.log(`**\u25B8 paqad** \xB7 lane raised to ${after} \u2014 the isolation check reads this now.`);
+      console.log(
+        `**\u25B8 ${currentDisplayName()}** \xB7 lane raised to ${after} \u2014 the isolation check reads this now.`
+      );
     } else if (refusedDowngrade) {
       console.log(
-        `**\u25B8 paqad** \xB7 kept the lane at ${before} \u2014 a change's lane only ever rises, so it won't be downgraded to ${requested}.`
+        `**\u25B8 ${currentDisplayName()}** \xB7 kept the lane at ${before} \u2014 a change's lane only ever rises, so it won't be downgraded to ${requested}.`
       );
     } else {
-      console.log(`**\u25B8 paqad** \xB7 lane already ${after} \u2014 nothing to change.`);
+      console.log(`**\u25B8 ${currentDisplayName()}** \xB7 lane already ${after} \u2014 nothing to change.`);
     }
     announceRouteSwitchFor(root, sessionId, routeSession, "lane-set");
     console.log(
@@ -31470,7 +31504,7 @@ function createManagedSettingsCommand() {
       process.exitCode = 1;
       return;
     }
-    console.log(`**\u25B8 paqad** \xB7 wrote the managed settings to ${target}`);
+    console.log(`**\u25B8 ${currentDisplayName()}** \xB7 wrote the managed settings to ${target}`);
   });
 }
 
@@ -31520,7 +31554,7 @@ function trendOf(values) {
 }
 function printReport(rows) {
   if (rows.length === 0) {
-    console.log("**\u25B8 paqad** \xB7 change shape: no changes measured yet.");
+    console.log(`**\u25B8 ${currentDisplayName()}** \xB7 change shape: no changes measured yet.`);
     return;
   }
   const dupSeries = rows.map((row2) => numberOrNull2(row2.dup_new_pct));
@@ -31529,7 +31563,7 @@ function printReport(rows) {
   const avgReuse = mean(reuseSeries);
   const dupText = avgDup === null ? "n/a" : `${Math.round(avgDup)}%`;
   const reuseText = avgReuse === null ? "n/a" : avgReuse.toFixed(1);
-  console.log(`**\u25B8 paqad** \xB7 change shape (last ${rows.length} changes)`);
+  console.log(`**\u25B8 ${currentDisplayName()}** \xB7 change shape (last ${rows.length} changes)`);
   console.log(
     `> Over your last ${rows.length} changes, ${dupText} of new code duplicated existing code (industry drift: rising; your trend: ${trendOf(dupSeries)}).`
   );
@@ -34905,7 +34939,7 @@ async function runVerb2(projectRoot, work) {
     writeView(projectRoot, { now });
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
-    console.error(`**\u25B8 paqad** \xB7 ${message}`);
+    console.error(`**\u25B8 ${currentDisplayName()}** \xB7 ${message}`);
     process.exitCode = 1;
     try {
       writeView(projectRoot, { now, refusal: message });
@@ -34938,7 +34972,7 @@ async function startVerb(options) {
     emit3(
       options,
       { attached: true, ...resumed },
-      `**\u25B8 paqad** \xB7 An onboarding journey is already open here; resumed it at ${resumed.stage ?? "the end"}.`
+      `**\u25B8 ${currentDisplayName()}** \xB7 An onboarding journey is already open here; resumed it at ${resumed.stage ?? "the end"}.`
     );
     return;
   }
@@ -34968,7 +35002,11 @@ async function startVerb(options) {
       details: { added: result2.added, ignore_line_added: result2.ignore_line_added }
     });
   }
-  emit3(options, run2, `**\u25B8 paqad** \xB7 Onboarding started for ${run2.providers.join(", ")}.`);
+  emit3(
+    options,
+    run2,
+    `**\u25B8 ${currentDisplayName()}** \xB7 Onboarding started for ${run2.providers.join(", ")}.`
+  );
 }
 function addStart(command) {
   rootOption(
@@ -34991,7 +35029,7 @@ function addDetect(command) {
       emit3(
         options,
         outcome,
-        outcome.needs_ai_choice ? '**\u25B8 paqad** \xB7 The stack is unclear. Pick one with `paqad-ai onboarding choose-stack <stack> --reason "<why>"`.' : `**\u25B8 paqad** \xB7 Detected ${detection?.stack}.`
+        outcome.needs_ai_choice ? `**\u25B8 ${currentDisplayName()}** \xB7 The stack is unclear. Pick one with \`paqad-ai onboarding choose-stack <stack> --reason "<why>"\`.` : `**\u25B8 ${currentDisplayName()}** \xB7 Detected ${detection?.stack}.`
       );
     })
   );
@@ -35022,7 +35060,11 @@ function addChooseStack(command) {
         by: "paqad-onboarding",
         details: { capabilities: detection.capabilities }
       });
-      emit3(options, detection, `**\u25B8 paqad** \xB7 Stack set to ${detection.stack}.`);
+      emit3(
+        options,
+        detection,
+        `**\u25B8 ${currentDisplayName()}** \xB7 Stack set to ${detection.stack}.`
+      );
     })
   );
 }
@@ -35037,7 +35079,7 @@ function addSetup(command) {
       emit3(
         options,
         setup,
-        `**\u25B8 paqad** \xB7 Set up paqad: ${setup.generated_files.length} files, ${setup.step_failures.length} failed step(s).`
+        `**\u25B8 ${currentDisplayName()}** \xB7 Set up ${currentDisplayName()}: ${setup.generated_files.length} files, ${setup.step_failures.length} failed step(s).`
       );
     })
   );
@@ -35048,13 +35090,17 @@ function addStage(command) {
     (step, options) => runVerb2(options.projectRoot, () => {
       const planned = options.planned === void 0 ? void 0 : Number(options.planned);
       const run2 = startStage(options.projectRoot, stageArg(step), { planned }, now);
-      emit3(options, run2.stages[stageArg(step)], `**\u25B8 paqad** \xB7 Started ${step}.`);
+      emit3(
+        options,
+        run2.stages[stageArg(step)],
+        `**\u25B8 ${currentDisplayName()}** \xB7 Started ${step}.`
+      );
     })
   );
   rootOption(stage.command("end").argument("<step>")).option("--degraded <codes>", "Comma-separated gap codes allowed for this step").action(
     (step, options) => runVerb2(options.projectRoot, () => {
       const run2 = endStage(options.projectRoot, stageArg(step), list3(options.degraded), now);
-      emit3(options, run2.stages[stageArg(step)], `**\u25B8 paqad** \xB7 Ended ${step}.`);
+      emit3(options, run2.stages[stageArg(step)], `**\u25B8 ${currentDisplayName()}** \xB7 Ended ${step}.`);
     })
   );
   rootOption(stage.command("fail").argument("<step>")).option("--reason <text>", "Why the step failed", "").action(
@@ -35063,7 +35109,7 @@ function addStage(command) {
       emit3(
         options,
         { failed: step },
-        `**\u25B8 paqad** \xB7 Step ${step} stopped. Run \`paqad-ai onboarding resume\` to continue.`
+        `**\u25B8 ${currentDisplayName()}** \xB7 Step ${step} stopped. Run \`paqad-ai onboarding resume\` to continue.`
       );
     })
   );
@@ -35090,7 +35136,7 @@ function installCheckVerb(step, ruleId, options) {
   emit3(
     options,
     result2,
-    result2.installed ? `**\u25B8 paqad** \xB7 Installed ${result2.path} for ${ruleId}.` : `**\u25B8 paqad** \xB7 Not installed: the check for ${ruleId} ${result2.deferred ? "needs a tool that is missing" : "failed its header or fixtures"}.`
+    result2.installed ? `**\u25B8 ${currentDisplayName()}** \xB7 Installed ${result2.path} for ${ruleId}.` : `**\u25B8 ${currentDisplayName()}** \xB7 Not installed: the check for ${ruleId} ${result2.deferred ? "needs a tool that is missing" : "failed its header or fixtures"}.`
   );
 }
 function addUnit(command) {
@@ -35110,7 +35156,11 @@ function addUnit(command) {
       }
       if (options.claim) {
         claimUnit(options.projectRoot, stageArg(step), unit, options.claim, now);
-        emit3(options, { step, unit }, `**\u25B8 paqad** \xB7 ${options.claim} starts ${unit}.`);
+        emit3(
+          options,
+          { step, unit },
+          `**\u25B8 ${currentDisplayName()}** \xB7 ${options.claim} starts ${unit}.`
+        );
         return;
       }
       recordUnit(
@@ -35124,7 +35174,7 @@ function addUnit(command) {
         },
         now
       );
-      emit3(options, { step, unit }, `**\u25B8 paqad** \xB7 Recorded ${unit}.`);
+      emit3(options, { step, unit }, `**\u25B8 ${currentDisplayName()}** \xB7 Recorded ${unit}.`);
     })
   );
 }
@@ -35137,7 +35187,7 @@ function addProgress(command) {
       emit3(
         options,
         { step, done: Number(done), total: Number(total) },
-        `**\u25B8 paqad** \xB7 ${done} of ${total}.`
+        `**\u25B8 ${currentDisplayName()}** \xB7 ${done} of ${total}.`
       );
     })
   );
@@ -35160,7 +35210,7 @@ function addDecide(command) {
       emit3(
         options,
         decided,
-        `**\u25B8 paqad** \xB7 ${id} answered with ${decided.chosen_option_key} (recorded as ${decided.choice.id}).`
+        `**\u25B8 ${currentDisplayName()}** \xB7 ${id} answered with ${decided.chosen_option_key} (recorded as ${decided.choice.id}).`
       );
     })
   );
@@ -35182,7 +35232,11 @@ function addChoices(command) {
       if (options.review !== void 0) {
         const ids = options.review === true || options.review === "all" ? "all" : list3(String(options.review));
         const marked = reviewChoices(root, ids, now);
-        emit3(options, marked, `**\u25B8 paqad** \xB7 Marked ${marked.length} choice(s) reviewed.`);
+        emit3(
+          options,
+          marked,
+          `**\u25B8 ${currentDisplayName()}** \xB7 Marked ${marked.length} choice(s) reviewed.`
+        );
         return;
       }
       const rows = readChoices(root);
@@ -35205,7 +35259,7 @@ function addFinish(command) {
       emit3(
         options,
         report4,
-        `**\u25B8 paqad** \xB7 Onboarding finished. Report: .paqad/onboarding/report.md. Ask: "Commit these changes on a new branch?"`
+        `**\u25B8 ${currentDisplayName()}** \xB7 Onboarding finished. Report: .paqad/onboarding/report.md. Ask: "Commit these changes on a new branch?"`
       );
     })
   );
@@ -35242,9 +35296,9 @@ function addCommit(command) {
         options,
         record2,
         record2.answer === "branch" ? [
-          `**\u25B8 paqad** \xB7 Committed ${record2.committed?.length ?? 0} files on ${record2.branch}. Nothing was pushed.`,
+          `**\u25B8 ${currentDisplayName()}** \xB7 Committed ${record2.committed?.length ?? 0} files on ${record2.branch}. Nothing was pushed.`,
           ...left
-        ].join("\n") : "**\u25B8 paqad** \xB7 Changes left uncommitted. Commit them later with `paqad-ai onboarding commit --branch`."
+        ].join("\n") : `**\u25B8 ${currentDisplayName()}** \xB7 Changes left uncommitted. Commit them later with \`paqad-ai onboarding commit --branch\`.`
       );
     })
   );
@@ -35259,7 +35313,7 @@ function addResume(command) {
       emit3(
         options,
         outcome,
-        `**\u25B8 paqad** \xB7 Resumed at ${outcome.stage ?? "the end"}${outcome.units_todo[0] ? `, starting with ${outcome.units_todo[0]}` : ""}.`
+        `**\u25B8 ${currentDisplayName()}** \xB7 Resumed at ${outcome.stage ?? "the end"}${outcome.units_todo[0] ? `, starting with ${outcome.units_todo[0]}` : ""}.`
       );
     })
   );
@@ -35274,7 +35328,7 @@ function addAbandon(command) {
         options,
         outcome,
         [
-          `**\u25B8 paqad** \xB7 Onboarding paused. Everything written so far stays; review it:`,
+          `**\u25B8 ${currentDisplayName()}** \xB7 Onboarding paused. Everything written so far stays; review it:`,
           ...outcome.kept.map((path2) => `  ${path2}`)
         ].join("\n")
       );
@@ -35813,10 +35867,12 @@ var NOTHING = () => {
 };
 function recipeNotes(run2) {
   if (run2.unchecked !== void 0) {
-    return [`**\u25B8 paqad** \xB7 the ${run2.recipe} check could not check this: ${run2.unchecked}`];
+    return [
+      `**\u25B8 ${currentDisplayName()}** \xB7 the ${run2.recipe} check could not check this: ${run2.unchecked}`
+    ];
   }
   return run2.scope === "all-tests" ? [
-    `**\u25B8 paqad** \xB7 the ${run2.recipe} check could not read this change's diff, so it counted every test in the project`
+    `**\u25B8 ${currentDisplayName()}** \xB7 the ${run2.recipe} check could not read this change's diff, so it counted every test in the project`
   ] : [];
 }
 function runningAgentId(rows, stage) {
@@ -35837,7 +35893,7 @@ function checkRecipe(input) {
     return {
       verdict: "warn",
       run: run2,
-      lines: run2.errors.map((line) => `**\u25B8 paqad** \xB7 ${line}`),
+      lines: run2.errors.map((line) => `**\u25B8 ${currentDisplayName()}** \xB7 ${line}`),
       record: NOTHING
     };
   }
@@ -35848,12 +35904,18 @@ function checkRecipe(input) {
     return heldToRecipe ? {
       verdict: "refuse",
       run: run2,
-      lines: [`**\u25B8 paqad** \xB7 the ${run2.recipe} check found problems:`, ...lines3],
+      lines: [
+        `**\u25B8 ${currentDisplayName()}** \xB7 the ${run2.recipe} check found problems:`,
+        ...lines3
+      ],
       record: NOTHING
     } : {
       verdict: "warn",
       run: run2,
-      lines: [`**\u25B8 paqad** \xB7 the ${run2.recipe} check found problems (noted only):`, ...lines3],
+      lines: [
+        `**\u25B8 ${currentDisplayName()}** \xB7 the ${run2.recipe} check found problems (noted only):`,
+        ...lines3
+      ],
       record: NOTHING
     };
   }
@@ -35951,9 +36013,9 @@ function raiseFixProofMethodDecision(projectRoot, dirName) {
 }
 function fixProofMethodLine(id, options = {}) {
   if (options.deferred) {
-    return `**\u25B8 paqad** \xB7 This is a fix, so I need to know how to prove it. I raised ${id} and will ask it with the rest of this change's questions at the spec questions step. Nothing to answer yet.`;
+    return `**\u25B8 ${currentDisplayName()}** \xB7 This is a fix, so I need to know how to prove it. I raised ${id} and will ask it with the rest of this change's questions at the spec questions step. Nothing to answer yet.`;
   }
-  return `**\u25B8 paqad** \xB7 This is a fix, so I need to know how to prove it. Answer ${id} (\`paqad-ai decision resolve ${id} failing-test\` is my pick), then I'll continue.`;
+  return `**\u25B8 ${currentDisplayName()}** \xB7 This is a fix, so I need to know how to prove it. Answer ${id} (\`paqad-ai decision resolve ${id} failing-test\` is my pick), then I'll continue.`;
 }
 
 // src/spec-pipeline/round.ts
@@ -36024,15 +36086,15 @@ function fastLaneFixProofMethod(root, sessionId) {
 }
 function readinessLine(id, deferred) {
   if (deferred) {
-    return `**\u25B8 paqad** \xB7 Visual evidence is on, but I can't capture screenshots here yet. I raised ${id} and will ask it with the rest of this change's questions at the spec questions step. Keep going.`;
+    return `**\u25B8 ${currentDisplayName()}** \xB7 Visual evidence is on, but I can't capture screenshots here yet. I raised ${id} and will ask it with the rest of this change's questions at the spec questions step. Keep going.`;
   }
-  return `**\u25B8 paqad** \xB7 Visual evidence is on, but I can't capture screenshots here yet. Answer ${id} (\`paqad-ai decision resolve ${id} setup|attach|waive\`), then I'll continue.`;
+  return `**\u25B8 ${currentDisplayName()}** \xB7 Visual evidence is on, but I can't capture screenshots here yet. Answer ${id} (\`paqad-ai decision resolve ${id} setup|attach|waive\`), then I'll continue.`;
 }
 function laneResizedLine(move) {
-  return `**\u25B8 paqad** \xB7 lane set to ${move.to} from ${move.from}: ${move.reason}`;
+  return `**\u25B8 ${currentDisplayName()}** \xB7 lane set to ${move.to} from ${move.from}: ${move.reason}`;
 }
 function laneRaisedLine(move) {
-  return `**\u25B8 paqad** \xB7 lane raised to ${move.to} from ${move.from}: ${move.reason}`;
+  return `**\u25B8 ${currentDisplayName()}** \xB7 lane raised to ${move.to} from ${move.from}: ${move.reason}`;
 }
 function createPlanCommand() {
   const command = new Command("plan").description(
@@ -36096,11 +36158,11 @@ function createPlanCommand() {
     }
     recipeCheck.record();
     for (const warning of result2.warnings ?? []) {
-      console.warn(`**\u25B8 paqad** \xB7 ${warning}`);
+      console.warn(`**\u25B8 ${currentDisplayName()}** \xB7 ${warning}`);
     }
     for (const decisionId of result2.armedDecisions ?? []) {
       console.warn(
-        `**\u25B8 paqad** \xB7 I hit a reuse-or-create choice that's yours to make \u2014 answer ${decisionId} (\`paqad-ai decision resolve ${decisionId} <option>\`), then I'll continue.`
+        `**\u25B8 ${currentDisplayName()}** \xB7 I hit a reuse-or-create choice that's yours to make \u2014 answer ${decisionId} (\`paqad-ai decision resolve ${decisionId} <option>\`), then I'll continue.`
       );
     }
     const proofMethod = fastLaneFixProofMethod(root, sessionId);
@@ -36127,7 +36189,7 @@ function createPlanCommand() {
     if (result2.laneRaised) {
       console.log(laneRaisedLine(result2.laneRaised));
     }
-    console.log(`**\u25B8 paqad** \xB7 compiled ${result2.path}`);
+    console.log(`**\u25B8 ${currentDisplayName()}** \xB7 compiled ${result2.path}`);
     console.log(
       JSON.stringify({
         compiled: true,
@@ -36310,11 +36372,11 @@ function createPreflightCommand() {
       const result2 = await runPreflight2(options.projectRoot, workflow);
       if (result2.ok) {
         console.log(
-          `**\u25B8 paqad** \xB7 preflight \u2014 everything ${workflow} needs is ready. Nothing to ask.`
+          `**\u25B8 ${currentDisplayName()}** \xB7 preflight \u2014 everything ${workflow} needs is ready. Nothing to ask.`
         );
       } else {
         console.log(
-          `**\u25B8 paqad** \xB7 preflight \u2014 ${result2.questions.length} thing(s) to settle before ${workflow} can run:`
+          `**\u25B8 ${currentDisplayName()}** \xB7 preflight \u2014 ${result2.questions.length} thing(s) to settle before ${workflow} can run:`
         );
         for (const question of result2.questions) {
           const glyph = question.outcome === "unavailable" ? "\u{1F534}" : "\u{1F7E1}";
@@ -36336,7 +36398,9 @@ function createPreflightCommand() {
       }
       process.exitCode = result2.ok ? 0 : 1;
     } catch (error) {
-      console.error(`**\u25B8 paqad** \xB7 preflight failed: ${error.message}`);
+      console.error(
+        `**\u25B8 ${currentDisplayName()}** \xB7 preflight failed: ${error.message}`
+      );
       process.exitCode = 2;
     }
   });
@@ -37346,7 +37410,7 @@ function judgmentOnlyRefusal(root, sessionId, template) {
       (row2) => row2.file !== null && (finding.file === row2.file || finding.description?.includes(row2.file)) || finding.description?.includes(row2.source)
     )
   );
-  return cited ? null : "**\u25B8 paqad** \xB7 every finding is judgment, but the digest has machine rows. Confirm or contest them: cite a row by its file or source.";
+  return cited ? null : `**\u25B8 ${currentDisplayName()}** \xB7 every finding is judgment, but the digest has machine rows. Confirm or contest them: cite a row by its file or source.`;
 }
 function createReviewCommand() {
   const command = new Command("review").description(
@@ -37369,7 +37433,7 @@ function createReviewCommand() {
       return;
     }
     console.log(
-      `**\u25B8 paqad** \xB7 ${result2.path} \u2014 ${result2.findings} machine finding(s) for the review to confirm or contest`
+      `**\u25B8 ${currentDisplayName()}** \xB7 ${result2.path} \u2014 ${result2.findings} machine finding(s) for the review to confirm or contest`
     );
     console.log(JSON.stringify({ written: true, path: result2.path, findings: result2.findings }));
   });
@@ -37439,7 +37503,7 @@ function createReviewCommand() {
       }
     }
     recipeCheck.record();
-    console.log(`**\u25B8 paqad** \xB7 recorded ${result2.path}`);
+    console.log(`**\u25B8 ${currentDisplayName()}** \xB7 recorded ${result2.path}`);
     console.log(JSON.stringify({ recorded: true, path: result2.path }));
   });
   return command;
@@ -37589,7 +37653,7 @@ function createDebtCommand() {
         existing: `${result2.id} already records this finding; nothing written`,
         reopened: `reopened ${result2.id}; the same finding came back`
       }[result2.outcome];
-      console.log(`**\u25B8 paqad** \xB7 ${said}.`);
+      console.log(`**\u25B8 ${currentDisplayName()}** \xB7 ${said}.`);
       console.log(
         JSON.stringify({ id: result2.id, outcome: result2.outcome, path: itemPath(result2.item) })
       );
@@ -37639,7 +37703,7 @@ function createDebtCommand() {
   ).action((id, options) => {
     guarded(() => {
       const item2 = promoteTechDebt(options.projectRoot, id, options.issue, activeBundle(options));
-      console.log(`**\u25B8 paqad** \xB7 ${item2.id} promoted to ${item2.issue}.`);
+      console.log(`**\u25B8 ${currentDisplayName()}** \xB7 ${item2.id} promoted to ${item2.issue}.`);
       console.log(JSON.stringify({ id: item2.id, status: item2.status, issue: item2.issue }));
     });
   });
@@ -37648,7 +37712,7 @@ function createDebtCommand() {
   ).action((id, options) => {
     guarded(() => {
       const item2 = closeTechDebt(options.projectRoot, id, options.reason, activeBundle(options));
-      console.log(`**\u25B8 paqad** \xB7 ${item2.id} closed.`);
+      console.log(`**\u25B8 ${currentDisplayName()}** \xB7 ${item2.id} closed.`);
       console.log(
         JSON.stringify({ id: item2.id, status: item2.status, closed_reason: item2.closed_reason })
       );
@@ -37916,7 +37980,7 @@ function renderSummary(fold) {
   const usedRate = coverage.prompts_total === 0 ? "n/a" : `${Math.round(coverage.prompts_with_rag / coverage.prompts_total * 100)}%`;
   const reasons = Object.entries(coverage.fallback_reasons).map(([reason2, count3]) => `${reason2}\xD7${count3}`).join(", ");
   const lines3 = [
-    `**\u25B8 paqad** \xB7 RAG evidence for session ${fold.session_id}`,
+    `**\u25B8 ${currentDisplayName()}** \xB7 RAG evidence for session ${fold.session_id}`,
     `> What the RAG layer actually did this session (recorded by script, not claimed by the model).`,
     `> - prompts: ${coverage.prompts_total} (${coverage.prompts_with_rag} used RAG, ${coverage.prompts_fallback} fell back to grep) \u2014 use rate ${usedRate}`,
     `> - refreshes: ${totals.refresh_count} \xB7 retrieval calls: ${totals.called_count} \xB7 injected: ${totals.used_count} \xB7 fallbacks: ${totals.fallback_count}`
@@ -38162,7 +38226,7 @@ function createResumeCommand() {
       process.exitCode = 1;
       return;
     }
-    console.log(`**\u25B8 paqad** \xB7 resumed ${resumed}`);
+    console.log(`**\u25B8 ${currentDisplayName()}** \xB7 resumed ${resumed}`);
     console.log(JSON.stringify({ resumed: true, feature: resumed }));
   });
 }
@@ -38217,7 +38281,7 @@ function createRouteCommand() {
     const hookLabel = writeRouteCorrection(root, sessionId, target, {
       ...reasons.length === 0 ? {} : { reason: reasons.join("; ") }
     });
-    console.log(`**\u25B8 paqad** \xB7 route set to ${target}`);
+    console.log(`**\u25B8 ${currentDisplayName()}** \xB7 route set to ${target}`);
     console.log(JSON.stringify({ routed: target, was: hookLabel, source: "agent-override" }));
   });
   return command;
@@ -39001,10 +39065,10 @@ function guarded2(work) {
   }
 }
 function say(line) {
-  console.log(`**\u25B8 paqad** \xB7 rules discovery \xB7 ${line}`);
+  console.log(`**\u25B8 ${currentDisplayName()}** \xB7 rules discovery \xB7 ${line}`);
 }
 function refuse2(line) {
-  console.error(`**\u25B8 paqad** \xB7 rules discovery \xB7 ${line}`);
+  console.error(`**\u25B8 ${currentDisplayName()}** \xB7 rules discovery \xB7 ${line}`);
   process.exitCode = 1;
 }
 function validRunOption(run2) {
@@ -39232,7 +39296,7 @@ function createRulesCommand() {
   command.command("compile").description("Generate or refresh rule-script-map.yml from the rule tree (arms the gate)").option("--project-root <path>", "Project root", process.cwd()).option("--silent", "Suppress the machine-readable summary line", false).action((options) => {
     const result2 = compileRuleScripts(options.projectRoot);
     console.log(
-      `**\u25B8 paqad** \xB7 compiled the rule-script map \u2014 ${result2.ruleCount} rule${result2.ruleCount === 1 ? "" : "s"} listed, ${result2.scriptedCount} script-enforced. The deterministic gate is armed.`
+      `**\u25B8 ${currentDisplayName()}** \xB7 compiled the rule-script map \u2014 ${result2.ruleCount} rule${result2.ruleCount === 1 ? "" : "s"} listed, ${result2.scriptedCount} script-enforced. The deterministic gate is armed.`
     );
     if (!options.silent) {
       console.log(
@@ -39263,7 +39327,7 @@ function createRulesCommand() {
     );
     if (!applicability.hasStore) {
       console.log(
-        "**\u25B8 paqad** \xB7 no compiled rules for this project \u2014 nothing to load. Run `paqad-ai rules compile` if you expected rules here."
+        `**\u25B8 ${currentDisplayName()}** \xB7 no compiled rules for this project \u2014 nothing to load. Run \`paqad-ai rules compile\` if you expected rules here.`
       );
       if (!options.silent) {
         console.log(JSON.stringify({ loaded: false, reason: "no-compiled-rules" }));
@@ -39284,7 +39348,7 @@ ${applicability.loadedRuleText}
     });
     if (!record2) {
       console.log(
-        "**\u25B8 paqad** \xB7 loaded the applicable rules, but no feature is active so nothing was recorded \u2014 run `paqad-ai stage start planning` to open the change first."
+        `**\u25B8 ${currentDisplayName()}** \xB7 loaded the applicable rules, but no feature is active so nothing was recorded \u2014 run \`paqad-ai stage start planning\` to open the change first.`
       );
       if (!options.silent) {
         console.log(
@@ -39295,7 +39359,7 @@ ${applicability.loadedRuleText}
     }
     const dirName = currentFeature(options.projectRoot, sessionId);
     console.log(
-      `**\u25B8 paqad** \xB7 loaded and recorded ${record2.applicable_rules.length} applicable rule${record2.applicable_rules.length === 1 ? "" : "s"} for this change.`
+      `**\u25B8 ${currentDisplayName()}** \xB7 loaded and recorded ${record2.applicable_rules.length} applicable rule${record2.applicable_rules.length === 1 ? "" : "s"} for this change.`
     );
     if (!options.silent) {
       console.log(
@@ -39326,12 +39390,14 @@ ${applicability.loadedRuleText}
         outcome: options.outcome
       });
       if (!recorded.ok) {
-        console.error(`**\u25B8 paqad** \xB7 outcome not recorded: ${recorded.reason}.`);
+        console.error(
+          `**\u25B8 ${currentDisplayName()}** \xB7 outcome not recorded: ${recorded.reason}.`
+        );
         process.exitCode = 1;
         return;
       }
       console.log(
-        `**\u25B8 paqad** \xB7 recorded that the allowed-once edit of ${recorded.row.file} ${OUTCOME_WORDS[recorded.row.outcome]}.`
+        `**\u25B8 ${currentDisplayName()}** \xB7 recorded that the allowed-once edit of ${recorded.row.file} ${OUTCOME_WORDS[recorded.row.outcome]}.`
       );
       console.log(
         JSON.stringify({ outcome_recorded: true, ...recorded.row, bundle: recorded.dirName })
@@ -39348,12 +39414,12 @@ ${applicability.loadedRuleText}
       reason: options.reason
     });
     if (!outcome.ok) {
-      console.error(`**\u25B8 paqad** \xB7 override refused: ${outcome.reason}.`);
+      console.error(`**\u25B8 ${currentDisplayName()}** \xB7 override refused: ${outcome.reason}.`);
       process.exitCode = 1;
       return;
     }
     console.log(
-      `**\u25B8 paqad** \xB7 recorded a one-time override of ${outcome.row.rule} on ${outcome.row.file} by a person. It shows on the receipt.`
+      `**\u25B8 ${currentDisplayName()}** \xB7 recorded a one-time override of ${outcome.row.rule} on ${outcome.row.file} by a person. It shows on the receipt.`
     );
     console.log(JSON.stringify({ overridden: true, ...outcome.row, bundle: outcome.dirName }));
   });
@@ -40030,9 +40096,9 @@ function createSitemapCommand() {
         gatherer: createSiteMapGatherer(options.projectRoot)
       });
       const verdictLine = {
-        safe: "**\u25B8 paqad** \xB7 site map \u2014 the map matches the code. Safe to merge.",
-        attention: `**\u25B8 paqad** \xB7 site map \u2014 found ${result2.finding_count} thing(s) worth a look. Needs your attention.`,
-        inconclusive: "**\u25B8 paqad** \xB7 site map \u2014 could not confirm the map against the code. Inconclusive."
+        safe: `**\u25B8 ${currentDisplayName()}** \xB7 site map \u2014 the map matches the code. Safe to merge.`,
+        attention: `**\u25B8 ${currentDisplayName()}** \xB7 site map \u2014 found ${result2.finding_count} thing(s) worth a look. Needs your attention.`,
+        inconclusive: `**\u25B8 ${currentDisplayName()}** \xB7 site map \u2014 could not confirm the map against the code. Inconclusive.`
       };
       console.log(verdictLine[result2.verdict]);
       const linkNoun = result2.transition_count === 1 ? "link" : "links";
@@ -40060,7 +40126,9 @@ function createSitemapCommand() {
         );
       }
     } catch (error) {
-      console.error(`**\u25B8 paqad** \xB7 sitemap run failed: ${error.message}`);
+      console.error(
+        `**\u25B8 ${currentDisplayName()}** \xB7 sitemap run failed: ${error.message}`
+      );
       process.exitCode = 2;
     }
   });
@@ -40070,7 +40138,7 @@ function createSitemapCommand() {
       const existing = readCanonicalSiteMap(root);
       if (existing === null && existsSync70(canonicalAppMapPath(root))) {
         console.error(
-          "**\u25B8 paqad** \xB7 sitemap draft refused: docs/site-map/app-map.yaml exists but is not a readable, schema-valid map, and drafting over it would destroy authored content. Fix or remove the file, then re-run."
+          `**\u25B8 ${currentDisplayName()}** \xB7 sitemap draft refused: docs/site-map/app-map.yaml exists but is not a readable, schema-valid map, and drafting over it would destroy authored content. Fix or remove the file, then re-run.`
         );
         process.exitCode = 2;
         return;
@@ -40137,20 +40205,24 @@ function createSitemapCommand() {
       const kept = existing === null ? 0 : existing.surfaces.length;
       if (mapPath === null) {
         console.log(
-          `**\u25B8 paqad** \xB7 site map \u2014 nothing to redraw: ${skipped.length} unchanged group(s), the map at ${canonicalAppMapPath(root)} is already up to date (kept ${kept} existing surface(s)).`
+          `**\u25B8 ${currentDisplayName()}** \xB7 site map \u2014 nothing to redraw: ${skipped.length} unchanged group(s), the map at ${canonicalAppMapPath(root)} is already up to date (kept ${kept} existing surface(s)).`
         );
       } else {
         console.log(
-          `**\u25B8 paqad** \xB7 site map \u2014 drafted ${appended} new surface(s) into ${mapPath} (kept ${kept} existing, skipped ${skipped.length} unchanged group(s)). Add the meaning the code does not carry, then run \`sitemap run\` to prove it.`
+          `**\u25B8 ${currentDisplayName()}** \xB7 site map \u2014 drafted ${appended} new surface(s) into ${mapPath} (kept ${kept} existing, skipped ${skipped.length} unchanged group(s)). Add the meaning the code does not carry, then run \`sitemap run\` to prove it.`
         );
       }
       const unresolved = buildUnresolvedLinksCheck(resolution.dropped);
       if (unresolved !== null) {
-        console.log(`**\u25B8 paqad** \xB7 site map \u2014 ${unresolved.reason} ${unresolved.install_hint}`);
+        console.log(
+          `**\u25B8 ${currentDisplayName()}** \xB7 site map \u2014 ${unresolved.reason} ${unresolved.install_hint}`
+        );
       }
       process.exitCode = 0;
     } catch (error) {
-      console.error(`**\u25B8 paqad** \xB7 sitemap draft failed: ${error.message}`);
+      console.error(
+        `**\u25B8 ${currentDisplayName()}** \xB7 sitemap draft failed: ${error.message}`
+      );
       process.exitCode = 2;
     }
   });
@@ -40165,13 +40237,17 @@ function createSitemapCommand() {
         now: /* @__PURE__ */ new Date()
       });
       const inventory = deriveSiteMapInventory(gathered.extraction);
-      console.log(`**\u25B8 paqad** \xB7 site map \u2014 ${describeSiteMapInventory(inventory)}`);
+      console.log(
+        `**\u25B8 ${currentDisplayName()}** \xB7 site map \u2014 ${describeSiteMapInventory(inventory)}`
+      );
       process.exitCode = 0;
       if (!options.quiet) {
         console.log(JSON.stringify(inventory));
       }
     } catch (error) {
-      console.error(`**\u25B8 paqad** \xB7 sitemap inventory failed: ${error.message}`);
+      console.error(
+        `**\u25B8 ${currentDisplayName()}** \xB7 sitemap inventory failed: ${error.message}`
+      );
       process.exitCode = 2;
     }
   });
@@ -40179,7 +40255,7 @@ function createSitemapCommand() {
     const progress = await readProgress(options.projectRoot);
     if (progress === null) {
       console.log(
-        "**\u25B8 paqad** \xB7 site map \u2014 no progress recorded yet, so a run would start from the beginning."
+        `**\u25B8 ${currentDisplayName()}** \xB7 site map \u2014 no progress recorded yet, so a run would start from the beginning.`
       );
       console.log(JSON.stringify({ status: "none" }));
       process.exitCode = 0;
@@ -40188,7 +40264,7 @@ function createSitemapCommand() {
     const summary = summarizeProgress(progress);
     const nextLine = summary.next === null ? "Nothing left to do." : `Next up: ${summary.next.id} (${summary.next.label}).`;
     console.log(
-      `**\u25B8 paqad** \xB7 site map \u2014 ${summary.done} of ${summary.total} done, ${summary.writing} writing, ${summary.failed} failed, ${summary.remaining} to go. ${nextLine}`
+      `**\u25B8 ${currentDisplayName()}** \xB7 site map \u2014 ${summary.done} of ${summary.total} done, ${summary.writing} writing, ${summary.failed} failed, ${summary.remaining} to go. ${nextLine}`
     );
     console.log(JSON.stringify({ status: "ready", ...summary }));
     process.exitCode = 0;
@@ -40198,24 +40274,28 @@ function createSitemapCommand() {
       const result2 = deriveCreationQuestions(options.projectRoot);
       if (result2.status === "no-map") {
         console.log(
-          "**\u25B8 paqad** \xB7 site map \u2014 no authored map yet, so there is nothing to ask. Write docs/site-map/app-map.yaml first."
+          `**\u25B8 ${currentDisplayName()}** \xB7 site map \u2014 no authored map yet, so there is nothing to ask. Write docs/site-map/app-map.yaml first.`
         );
         console.log(JSON.stringify({ status: "no-map", to_ask: [] }));
         return;
       }
       const { to_ask, reused, reopened } = result2.reconciliation;
       if (to_ask.length === 0) {
-        console.log("**\u25B8 paqad** \xB7 site map \u2014 the map is fully decided. Nothing left to ask.");
+        console.log(
+          `**\u25B8 ${currentDisplayName()}** \xB7 site map \u2014 the map is fully decided. Nothing left to ask.`
+        );
       } else {
         console.log(
-          `**\u25B8 paqad** \xB7 site map \u2014 ${to_ask.length} question(s) need your call before the map is settled.`
+          `**\u25B8 ${currentDisplayName()}** \xB7 site map \u2014 ${to_ask.length} question(s) need your call before the map is settled.`
         );
       }
       console.log(
         JSON.stringify({ status: "ready", to_ask, reused_count: reused.length, reopened })
       );
     } catch (error) {
-      console.error(`**\u25B8 paqad** \xB7 sitemap questions failed: ${error.message}`);
+      console.error(
+        `**\u25B8 ${currentDisplayName()}** \xB7 sitemap questions failed: ${error.message}`
+      );
       process.exitCode = 2;
     }
   });
@@ -40226,13 +40306,13 @@ function createSitemapCommand() {
       const result2 = recordCreationAnswers(options.projectRoot, decisions);
       if (result2.status === "no-map") {
         console.error(
-          "**\u25B8 paqad** \xB7 site map \u2014 no authored map to record answers against. Write docs/site-map/app-map.yaml first."
+          `**\u25B8 ${currentDisplayName()}** \xB7 site map \u2014 no authored map to record answers against. Write docs/site-map/app-map.yaml first.`
         );
         process.exitCode = 1;
         return;
       }
       console.log(
-        `**\u25B8 paqad** \xB7 site map \u2014 recorded ${result2.recorded} answer(s) to the map's creation questions.`
+        `**\u25B8 ${currentDisplayName()}** \xB7 site map \u2014 recorded ${result2.recorded} answer(s) to the map's creation questions.`
       );
       if (result2.unknown.length > 0) {
         console.log(
@@ -40244,7 +40324,9 @@ function createSitemapCommand() {
       }
       process.exitCode = 0;
     } catch (error) {
-      console.error(`**\u25B8 paqad** \xB7 sitemap answer failed: ${error.message}`);
+      console.error(
+        `**\u25B8 ${currentDisplayName()}** \xB7 sitemap answer failed: ${error.message}`
+      );
       process.exitCode = 2;
     }
   });
@@ -40256,17 +40338,19 @@ function createSitemapCommand() {
       try {
         const result2 = runJourneyCuration({ projectRoot: options.projectRoot, id, action });
         if (!result2.ok) {
-          console.error(`**\u25B8 paqad** \xB7 sitemap journey ${action}: ${result2.reason}`);
+          console.error(
+            `**\u25B8 ${currentDisplayName()}** \xB7 sitemap journey ${action}: ${result2.reason}`
+          );
           process.exitCode = 1;
           return;
         }
         console.log(
-          result2.status === "confirmed" ? `**\u25B8 paqad** \xB7 journey "${id}" confirmed \u2014 it is now part of the map.` : `**\u25B8 paqad** \xB7 journey "${id}" rejected \u2014 removed from the map.`
+          result2.status === "confirmed" ? `**\u25B8 ${currentDisplayName()}** \xB7 journey "${id}" confirmed \u2014 it is now part of the map.` : `**\u25B8 ${currentDisplayName()}** \xB7 journey "${id}" rejected \u2014 removed from the map.`
         );
         process.exitCode = 0;
       } catch (error) {
         console.error(
-          `**\u25B8 paqad** \xB7 sitemap journey ${action} failed: ${error.message}`
+          `**\u25B8 ${currentDisplayName()}** \xB7 sitemap journey ${action} failed: ${error.message}`
         );
         process.exitCode = 2;
       }
@@ -42579,7 +42663,7 @@ function createExpertsCommand() {
       recordStep(options.projectRoot, resolved.dirName, "experts", "skipped", resolved.store);
       if (!standingSits) {
         console.log(
-          `**\u25B8 paqad** \xB7 skipped the High Table: no on-call expert is needed on the ${lane} lane`
+          `**\u25B8 ${currentDisplayName()}** \xB7 skipped the High Table: no on-call expert is needed on the ${lane} lane`
         );
       }
     }
@@ -42845,14 +42929,14 @@ function createSpecCommand() {
         relSpec = normalizeArtifactPath(options.projectRoot, specFile);
       } catch {
         console.error(
-          `**\u25B8 paqad** \xB7 a spec has to live inside the project so its record stays portable, and ${specFile} resolves outside it. Author it in the repo and freeze it from there.`
+          `**\u25B8 ${currentDisplayName()}** \xB7 a spec has to live inside the project so its record stays portable, and ${specFile} resolves outside it. Author it in the repo and freeze it from there.`
         );
         process.exitCode = 1;
         return;
       }
       if (classifyBundlePath(relSpec) !== null) {
         console.error(
-          `**\u25B8 paqad** \xB7 a feature bundle holds only its rigid artifacts, so a spec can't live at ${relSpec}. Author it outside \`.paqad/ledger/feature-evidence/\` \u2014 the freeze writes specification.json into the bundle for you.`
+          `**\u25B8 ${currentDisplayName()}** \xB7 a feature bundle holds only its rigid artifacts, so a spec can't live at ${relSpec}. Author it outside \`.paqad/ledger/feature-evidence/\` \u2014 the freeze writes specification.json into the bundle for you.`
         );
         process.exitCode = 1;
         return;
@@ -42953,7 +43037,7 @@ function createSpecCommand() {
       );
       if (!evaluation.can_freeze) {
         console.error(
-          `**\u25B8 paqad** \xB7 can't freeze this spec yet \u2014 ${evaluation.blockers.length} blocker${evaluation.blockers.length === 1 ? "" : "s"} to resolve:`
+          `**\u25B8 ${currentDisplayName()}** \xB7 can't freeze this spec yet \u2014 ${evaluation.blockers.length} blocker${evaluation.blockers.length === 1 ? "" : "s"} to resolve:`
         );
         for (const blocker of evaluation.blockers) {
           console.error(`  \u{1F534} ${blocker}`);
@@ -42968,7 +43052,9 @@ function createSpecCommand() {
         ...sections ? { sections } : {}
       });
       if (frozenWithoutPipeline) {
-        console.log("**\u25B8 paqad** \xB7 frozen without the pipeline; the record says so");
+        console.log(
+          `**\u25B8 ${currentDisplayName()}** \xB7 frozen without the pipeline; the record says so`
+        );
       }
       let bundlePath = null;
       let bundleDir = null;
@@ -43000,7 +43086,9 @@ function createSpecCommand() {
         clearFrozenRun(options.projectRoot, bundleDir, options.keepInput ? [relSpec] : []);
       }
       recipeCheck.record();
-      console.log(`**\u25B8 paqad** \xB7 spec ${specId} frozen and signed off \u2014 sign-off recorded`);
+      console.log(
+        `**\u25B8 ${currentDisplayName()}** \xB7 spec ${specId} frozen and signed off \u2014 sign-off recorded`
+      );
       const nudge = bundleDir === null ? null : freezeNudge(options.projectRoot, sessionId, bundleDir);
       if (nudge !== null) console.log(nudge);
       console.log(
@@ -43410,8 +43498,8 @@ function defaultSliceGateSteps(options) {
   const rules = async (files) => {
     if (files.length === 0) return [];
     const [{ enforceRuleScripts }, { resolveRuleComplianceMode }] = await Promise.all([
-      import("../enforce-WYHZCXTK.js"),
-      import("../capability-WAA56Y5W.js")
+      import("../enforce-FFCALDEK.js"),
+      import("../capability-WUQOXUV3.js")
     ]);
     const result2 = await enforceRuleScripts({
       projectRoot,
@@ -43668,7 +43756,7 @@ function briefRecipeSection(root, sessionId, stage, agentId) {
   try {
     recipe = resolveRecipe(stage);
   } catch (error) {
-    return `**\u25B8 paqad** \xB7 ${error.message}`;
+    return `**\u25B8 ${currentDisplayName()}** \xB7 ${error.message}`;
   }
   const text3 = `${RECIPE_HEADING}
 
@@ -43824,7 +43912,7 @@ function runStageRepair(rowArg, options) {
   const root = options.projectRoot;
   const refusal = stageAgentRepairRefusal(process.env.SE_AGENT_ID);
   if (refusal !== null) {
-    console.error(`**\u25B8 paqad** \xB7 ${refusal}`);
+    console.error(`**\u25B8 ${currentDisplayName()}** \xB7 ${refusal}`);
     process.exitCode = 1;
     return;
   }
@@ -43839,12 +43927,14 @@ function runStageRepair(rowArg, options) {
   const sessionId = resolveSessionId(root, hint);
   const dirName = currentFeature(root, sessionId);
   if (dirName === null) {
-    console.error("**\u25B8 paqad** \xB7 no change is active, so there is no ledger to repair");
+    console.error(
+      `**\u25B8 ${currentDisplayName()}** \xB7 no change is active, so there is no ledger to repair`
+    );
     process.exitCode = 1;
     return;
   }
   const result2 = repairChainBreak(root, sessionId, dirName, rowNumber, reason2, repairActor());
-  console[result2.ok ? "log" : "error"](`**\u25B8 paqad** \xB7 ${result2.message}`);
+  console[result2.ok ? "log" : "error"](`**\u25B8 ${currentDisplayName()}** \xB7 ${result2.message}`);
   if (!result2.ok) process.exitCode = 1;
 }
 function runStageReport(agentId, options) {
@@ -43928,9 +44018,11 @@ function createStageCommand() {
           agentId: process.env.SE_AGENT_ID?.trim() || null
         });
         if (result2.ok) console.log(result2.message);
-        else console.error(`**\u25B8 paqad** \xB7 ${result2.message}`);
+        else console.error(`**\u25B8 ${currentDisplayName()}** \xB7 ${result2.message}`);
         if (result2.packet)
-          console.error(`**\u25B8 paqad** \xB7 raised ${result2.packet} for slice ${target}`);
+          console.error(
+            `**\u25B8 ${currentDisplayName()}** \xB7 raised ${result2.packet} for slice ${target}`
+          );
         if (!result2.ok) process.exitCode = 1;
         return;
       }
@@ -43985,11 +44077,11 @@ function createStageCommand() {
         if (check.rigid && check.accepted.length === 0 && check.rejected.length > 0) {
           const target2 = check.expected ?? `the bundle's ${bundleArtifactFile(stage)}.json`;
           console.error(
-            `**\u25B8 paqad** \xB7 that file isn't ${stage}'s bundle artifact \u2014 run \`npx ${check.verb} \u2026\` first, then end ${stage} against ${target2}. Recording ${stage} as inconclusive.`
+            `**\u25B8 ${currentDisplayName()}** \xB7 that file isn't ${stage}'s bundle artifact \u2014 run \`npx ${check.verb} \u2026\` first, then end ${stage} against ${target2}. Recording ${stage} as inconclusive.`
           );
         } else if (!check.rigid && check.rejected.length > 0) {
           console.error(
-            `**\u25B8 paqad** \xB7 a feature bundle holds only its rigid artifacts, so ${check.rejected.join(", ")} can't prove ${stage} \u2014 keep the artifact outside \`.paqad/ledger/feature-evidence/\` and end ${stage} against that path.`
+            `**\u25B8 ${currentDisplayName()}** \xB7 a feature bundle holds only its rigid artifacts, so ${check.rejected.join(", ")} can't prove ${stage} \u2014 keep the artifact outside \`.paqad/ledger/feature-evidence/\` and end ${stage} against that path.`
           );
         }
         artifactPaths = check.accepted.length > 0 ? check.accepted : void 0;
@@ -43997,7 +44089,7 @@ function createStageCommand() {
       if (phase === "start" && !options.title) {
         const refusal = startRefusalMessage(root, sessionId, stage);
         if (refusal !== null) {
-          console.error(`**\u25B8 paqad** \xB7 ${refusal}`);
+          console.error(`**\u25B8 ${currentDisplayName()}** \xB7 ${refusal}`);
           process.exitCode = 1;
           return;
         }
@@ -44011,7 +44103,7 @@ function createStageCommand() {
           process.env.SE_WORKSTREAM?.trim() || null
         );
         if (refusal !== null) {
-          console.error(`**\u25B8 paqad** \xB7 ${refusal}`);
+          console.error(`**\u25B8 ${currentDisplayName()}** \xB7 ${refusal}`);
           process.exitCode = 1;
           return;
         }
@@ -44035,7 +44127,7 @@ function createStageCommand() {
       });
       if (!recorded.ok) {
         console.error(
-          recorded.reason === "unknown-stage" ? `could not record "${stage} ${phase}" \u2014 unknown stage "${stage}". Stages, in order: ${STAGE_ORDER.join(", ")}` : `**\u25B8 paqad** \xB7 could not record "${stage} ${phase}" \u2014 ${recorded.message}`
+          recorded.reason === "unknown-stage" ? `could not record "${stage} ${phase}" \u2014 unknown stage "${stage}". Stages, in order: ${STAGE_ORDER.join(", ")}` : `**\u25B8 ${currentDisplayName()}** \xB7 could not record "${stage} ${phase}" \u2014 ${recorded.message}`
         );
         process.exitCode = 1;
         return;
@@ -45212,7 +45304,7 @@ function createVisualEvidenceCommand() {
     });
     const captured = result2.manifest?.steps.filter((s) => s.status === "captured").length ?? 0;
     const glyph = result2.result === "captured" ? "\u{1F7E2}" : result2.result === "partial" ? "\u{1F7E1}" : "\u26AA";
-    console.log(`**\u25B8 paqad** \xB7 visual evidence ${result2.result}`);
+    console.log(`**\u25B8 ${currentDisplayName()}** \xB7 visual evidence ${result2.result}`);
     console.log(`> ${glyph} ${captured} step(s) captured; ${result2.skips.length} skip(s).`);
     for (const skip of result2.skips) {
       console.log(`> \u26AA ${skip.reason}: ${skip.detail}`);
@@ -45245,7 +45337,7 @@ function createVisualEvidenceCommand() {
       );
       return;
     }
-    console.log("**\u25B8 paqad** \xB7 visual-evidence plan");
+    console.log(`**\u25B8 ${currentDisplayName()}** \xB7 visual-evidence plan`);
     console.log(`> ${trigger.triggered ? "\u{1F7E2}" : "\u26AA"} frontend-triggering: ${trigger.triggered}`);
     for (const entry of plan.entries) {
       console.log(
@@ -45265,7 +45357,9 @@ function createVisualEvidenceCommand() {
     (files, options) => {
       const { projectRoot } = options;
       const refuse3 = (reason2) => {
-        console.error(`**\u25B8 paqad** \xB7 visual evidence attach refused: ${reason2}`);
+        console.error(
+          `**\u25B8 ${currentDisplayName()}** \xB7 visual evidence attach refused: ${reason2}`
+        );
         process.exitCode = 1;
       };
       if (!visualEvidenceFlagOn(projectRoot)) {
@@ -45291,11 +45385,13 @@ function createVisualEvidenceCommand() {
           ...options.label ? { label: options.label } : {}
         });
         if (result2.acWarning) {
-          console.error(`**\u25B8 paqad** \xB7 visual evidence attach: ${result2.acWarning}`);
+          console.error(
+            `**\u25B8 ${currentDisplayName()}** \xB7 visual evidence attach: ${result2.acWarning}`
+          );
         }
         const attached = result2.manifest?.steps.filter((step) => step.journey_id === AGENT_ATTACHED_JOURNEY).length ?? 0;
         console.log(
-          `**\u25B8 paqad** \xB7 visual evidence: attached ${files.length} screenshot(s); ${attached} agent-attached step(s) in the bundle (source: ${result2.manifest?.source ?? "agent-attached"}).`
+          `**\u25B8 ${currentDisplayName()}** \xB7 visual evidence: attached ${files.length} screenshot(s); ${attached} agent-attached step(s) in the bundle (source: ${result2.manifest?.source ?? "agent-attached"}).`
         );
       } catch (error) {
         if (!(error instanceof VisualEvidenceAttachError)) throw error;
@@ -45340,7 +45436,7 @@ async function triggerOrInstallFault(projectRoot, json2) {
   }
 }
 function report3(json2, status, message) {
-  console.log(`**\u25B8 paqad** \xB7 visual evidence: ${message}`);
+  console.log(`**\u25B8 ${currentDisplayName()}** \xB7 visual evidence: ${message}`);
   if (json2) {
     console.log(JSON.stringify({ status }));
   }
@@ -45405,10 +45501,20 @@ function printLastUpdate(projectRoot, json2) {
     console.log(line);
   }
 }
+function bundledUpdateMessage(projectRoot, running = runningCopyFromEnv()) {
+  if (bundleMode(projectRoot, running) !== "bundled") return null;
+  const name = displayName(projectRoot);
+  return `Updates come with the ${name} plugin. Update the ${name} plugin to change this version; nothing was downloaded or changed.`;
+}
 function createUpdateCommand() {
   return new Command("update").description("Update framework-managed artifacts").option("--project-root <path>", "Project root", process.cwd()).option("--silent", "Suppress output; write results to audit log only").option("--json", "Print the full report as JSON instead of the summary").option("--last", "Show what the last background update did, without updating").addOption(
     new Option("--codex-plugin", "Leave .codex/hooks.json to the OpenAI plugin").hideHelp()
   ).action(async (options) => {
+    const bundled = bundledUpdateMessage(options.projectRoot);
+    if (bundled !== null) {
+      console.log(bundled);
+      return;
+    }
     if (options.last) {
       printLastUpdate(options.projectRoot, options.json === true);
       return;
