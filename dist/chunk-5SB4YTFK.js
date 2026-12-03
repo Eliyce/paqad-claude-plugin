@@ -1,0 +1,115 @@
+import { createRequire as __paqadCreateRequire } from 'module'; const require = __paqadCreateRequire(import.meta.url);
+import {
+  init_esm_shims
+} from "./chunk-ALT4ZLQ4.js";
+
+// src/cost/prices.ts
+init_esm_shims();
+var PRICE_TABLE_DATE = "2026-10-19";
+var PRICE_TABLE_SOURCE = "https://platform.claude.com/docs/en/about-claude/pricing";
+var COST_BASIS = "API-equivalent estimate";
+var COST_LABEL = "estimate at API prices (API-equivalent on a Pro or Max plan)";
+var COST_PLAN_NOTE = "On a Pro or Max plan you pay a flat fee, not these prices. The figure is what the same tokens would cost on the API.";
+var NOT_COUNTED = [
+  "The fast mode premium",
+  "The 1.1 times multiplier for US-only inference",
+  "Batch discounts",
+  "Tool fees charged on their own, such as web search",
+  "Subagents that are not paqad agents, since paqad never sees their transcripts",
+  "Tokens spent before the change's first record or after its seal"
+];
+function price(input, cacheWrite5m, cacheWrite1h, cacheRead, output) {
+  return {
+    input,
+    cache_write_5m: cacheWrite5m,
+    cache_write_1h: cacheWrite1h,
+    cache_read: cacheRead,
+    output
+  };
+}
+var FABLE_5_1 = price(10, 12.5, 20, 0.25, 50);
+var FABLE_5 = price(10, 12.5, 20, 1, 50);
+var OPUS_4_5_TO_5 = price(5, 6.25, 10, 0.5, 25);
+var OPUS_4_AND_4_1 = price(15, 18.75, 30, 1.5, 75);
+var SONNET_4_TO_4_6 = price(3, 3.75, 6, 0.3, 15);
+var PRICE_TABLE = [
+  { model: "claude-fable-5-1", prices: FABLE_5_1 },
+  { model: "claude-fable-5", prices: FABLE_5 },
+  { model: "claude-mythos-5-1", prices: FABLE_5_1 },
+  { model: "claude-mythos-5", prices: FABLE_5 },
+  { model: "claude-opus-5-5", prices: price(4, 5, 8, 0.2, 20) },
+  { model: "claude-opus-5", prices: OPUS_4_5_TO_5 },
+  { model: "claude-opus-4-8", prices: OPUS_4_5_TO_5 },
+  { model: "claude-opus-4-7", prices: OPUS_4_5_TO_5 },
+  { model: "claude-opus-4-6", prices: OPUS_4_5_TO_5 },
+  { model: "claude-opus-4-5", prices: OPUS_4_5_TO_5 },
+  { model: "claude-opus-4-1", prices: OPUS_4_AND_4_1 },
+  { model: "claude-opus-4", prices: OPUS_4_AND_4_1 },
+  { model: "claude-sonnet-5-5", prices: price(2, 2.5, 4, 0.1, 10) },
+  { model: "claude-sonnet-5", prices: price(2, 2.5, 4, 0.2, 10) },
+  { model: "claude-sonnet-4-6", prices: SONNET_4_TO_4_6 },
+  { model: "claude-sonnet-4-5", prices: SONNET_4_TO_4_6 },
+  { model: "claude-sonnet-4", prices: SONNET_4_TO_4_6 },
+  {
+    model: "claude-haiku-5-5",
+    prices: price(0.1, 0.125, 0.2, 0.01, 0.5),
+    above: { tokens: 1e5, prices: price(0.5, 0.625, 1, 0.05, 2.5) }
+  },
+  { model: "claude-haiku-4-5", prices: price(1, 1.25, 2, 0.1, 5) },
+  { model: "claude-haiku-3-5", prices: price(0.8, 1, 1.6, 0.08, 4) }
+];
+var ALIASES = {
+  "claude-3-5-haiku": "claude-haiku-3-5",
+  "claude-sonnet-4-0": "claude-sonnet-4",
+  "claude-opus-4-0": "claude-opus-4"
+};
+var BY_MODEL = new Map(
+  PRICE_TABLE.map((entry) => [entry.model, entry])
+);
+function normalizeModelId(model) {
+  let id = model.trim().toLowerCase();
+  const at = id.indexOf("claude-");
+  if (at > 0) id = id.slice(at);
+  id = id.replace(/\[[^\]]*\]$/, "");
+  id = id.replace(/-v\d+(?::\d+)?$/, "");
+  id = id.replace(/(?:-|@)\d{8}$/, "");
+  id = id.replace(/-latest$/, "");
+  return ALIASES[id] ?? id;
+}
+function priceFor(model) {
+  if (typeof model !== "string" || model.trim() === "") return null;
+  return BY_MODEL.get(normalizeModelId(model)) ?? null;
+}
+function messageUsd(usage, model) {
+  const entry = priceFor(model);
+  if (!entry) return null;
+  const prompt = usage.input + usage.cache_read + usage.cache_write;
+  const prices = entry.above && prompt > entry.above.tokens ? entry.above.prices : entry.prices;
+  const write1h = usage.cache_write_1h;
+  const write5m = Math.max(0, usage.cache_write - write1h);
+  const dollars = usage.input * prices.input + write5m * prices.cache_write_5m + write1h * prices.cache_write_1h + usage.cache_read * prices.cache_read + usage.output * prices.output;
+  return dollars / 1e6;
+}
+function roundUsd(usd) {
+  return Math.round(usd * 1e4) / 1e4;
+}
+function formatUsd(usd) {
+  if (usd > 0 && usd < 5e-3) return "under $0.01";
+  return `$${usd.toFixed(2)}`;
+}
+function moneyText(usd, priceDate = PRICE_TABLE_DATE) {
+  return `~${formatUsd(usd)}, ${COST_LABEL}, prices of ${priceDate}`;
+}
+
+export {
+  PRICE_TABLE_DATE,
+  PRICE_TABLE_SOURCE,
+  COST_BASIS,
+  COST_LABEL,
+  COST_PLAN_NOTE,
+  NOT_COUNTED,
+  priceFor,
+  messageUsd,
+  roundUsd,
+  moneyText
+};

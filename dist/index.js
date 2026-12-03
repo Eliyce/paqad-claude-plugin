@@ -511,14 +511,14 @@ import {
   writeSkillIndexFromArtifacts,
   writeVerdictAgreement,
   writeVerificationEvidence
-} from "./chunk-RLNI3QVQ.js";
-import "./chunk-RNJYQXUB.js";
-import "./chunk-P5A6GOLX.js";
-import "./chunk-2BUKY3IM.js";
-import "./chunk-ATJWQGKX.js";
-import "./chunk-A7CMZ6NE.js";
-import "./chunk-VF5UMAYR.js";
-import "./chunk-I6ZUZCDO.js";
+} from "./chunk-7VRJA3OD.js";
+import "./chunk-3FA4SIPY.js";
+import "./chunk-PPBAB36L.js";
+import "./chunk-DC3JBALR.js";
+import "./chunk-WDEA43GE.js";
+import "./chunk-MTQ7EYVG.js";
+import "./chunk-IN6PKTL2.js";
+import "./chunk-LEUBHO4E.js";
 import {
   EcosystemParserRegistry,
   StackIntrospector,
@@ -536,8 +536,8 @@ import {
   writeJsonPreservingTimestamp,
   writeOnboardingManifest,
   writeProjectProfile
-} from "./chunk-DUJJB6L3.js";
-import "./chunk-FQVAS2WV.js";
+} from "./chunk-ZG762MJB.js";
+import "./chunk-SPJWHSGG.js";
 import {
   AGENT_ROLES,
   CONTEXT_LEVEL_BUDGETS,
@@ -545,18 +545,18 @@ import {
   ROLE_TOKEN_BUDGETS,
   resolveContextBudgetForModel,
   resolveContextBudgetForModelTier
-} from "./chunk-Q4QQXZKI.js";
+} from "./chunk-DSJKLIVS.js";
 import {
   ADAPTER_TYPES
-} from "./chunk-C3FH5AYD.js";
-import "./chunk-737HG7FX.js";
-import "./chunk-G53ONLCQ.js";
-import "./chunk-4REQDDGT.js";
+} from "./chunk-ERHYWP35.js";
+import "./chunk-6ZPBMH5N.js";
+import "./chunk-4KLVWY26.js";
+import "./chunk-IEHK2B6X.js";
 import {
   HEURISTIC_TOKENIZER_VERSION,
   clearTokenizerCache,
   getOrLoad
-} from "./chunk-ZS4WHZRL.js";
+} from "./chunk-DTKAHMBE.js";
 import {
   CRITERION_STATUSES,
   DEFECT_PATTERN_SCHEMA_VERSION,
@@ -621,8 +621,8 @@ import {
   writeCompiledRules,
   writeModuleHealth,
   writeModuleHealthProfile
-} from "./chunk-XEYAHLV4.js";
-import "./chunk-KQPZG2PL.js";
+} from "./chunk-IN3PFUC2.js";
+import "./chunk-ULIZYJXB.js";
 import {
   AstChunker,
   CHUNKER_VERSION,
@@ -683,9 +683,9 @@ import {
   suggestPatternsForProject,
   toCrsCollectionId,
   validatePackAt
-} from "./chunk-PWFCVZ2G.js";
-import "./chunk-AZJKHGDU.js";
-import "./chunk-Q2UJ4277.js";
+} from "./chunk-4CBDTUPF.js";
+import "./chunk-FGCHG6JK.js";
+import "./chunk-OJEFCP53.js";
 import {
   FRAMEWORK_PACKAGE_MAP,
   buildDetectedStackProfile,
@@ -693,21 +693,21 @@ import {
   getLegacyCapabilities,
   getPrimaryStack,
   summarizeStack
-} from "./chunk-QH24XXMK.js";
-import "./chunk-FIC2T6U6.js";
-import "./chunk-4G4OZ2AS.js";
-import "./chunk-BB4FFWWN.js";
-import "./chunk-ATNP7GR3.js";
-import "./chunk-MGLADU3P.js";
-import "./chunk-67QXUKVB.js";
-import "./chunk-7GJRFLQ5.js";
-import "./chunk-NNVKQENX.js";
-import "./chunk-HEJGITDA.js";
-import "./chunk-G3AYNAEG.js";
-import "./chunk-V4GTQDGT.js";
-import "./chunk-ODIB57G2.js";
-import "./chunk-OJKPIK52.js";
-import "./chunk-2TD6SROM.js";
+} from "./chunk-4COHVRS5.js";
+import "./chunk-QJOPAZSX.js";
+import "./chunk-OUF7NPND.js";
+import "./chunk-ELCNLRJF.js";
+import "./chunk-ZAFS47DS.js";
+import "./chunk-TUPNVSPY.js";
+import "./chunk-IRS2OOAX.js";
+import "./chunk-CMK42U6O.js";
+import "./chunk-XQXU3AYE.js";
+import "./chunk-6ZPCZ2MN.js";
+import "./chunk-ZYLOJX5U.js";
+import "./chunk-6QBYLATC.js";
+import "./chunk-BFYZ42EP.js";
+import "./chunk-J3ES2APV.js";
+import "./chunk-IOZTJFNQ.js";
 import {
   ALWAYS_LABEL,
   DECISION_AUDIT_EVENTS,
@@ -784,10 +784,10 @@ import {
   titleCheckFor,
   toDecisionRecord,
   validateDecisionPacket
-} from "./chunk-LUO4KXM7.js";
-import "./chunk-TL46Z4SF.js";
-import "./chunk-JBSYQZSC.js";
-import "./chunk-NF56FCLJ.js";
+} from "./chunk-O4KNFUW7.js";
+import "./chunk-5SB4YTFK.js";
+import "./chunk-7QSLW3AK.js";
+import "./chunk-U6YQ4XBT.js";
 import {
   ACTIVE_CAPABILITIES,
   CAPABILITIES,
@@ -797,8 +797,8 @@ import {
   STACK_CAPABILITIES_MAP,
   isStack,
   validateCapabilitiesForStack
-} from "./chunk-RHZ776L3.js";
-import "./chunk-74OT3B42.js";
+} from "./chunk-FFG6Z43K.js";
+import "./chunk-PYDVHE4G.js";
 import {
   HUD_COST_CACHE_SUFFIX,
   HUD_HEARTBEAT_SUFFIX,
@@ -812,17 +812,17 @@ import {
   hudVerdictPath,
   safeSessionId,
   writeFileAtomic
-} from "./chunk-6DBZVCAX.js";
-import "./chunk-DE72RWA7.js";
-import "./chunk-5KDVEW3I.js";
-import "./chunk-OP22TLPJ.js";
-import "./chunk-I6DM6M2H.js";
-import "./chunk-QA3JJM6G.js";
-import "./chunk-XYUE3COW.js";
-import "./chunk-DPRQWAIN.js";
-import "./chunk-T3CMC5BW.js";
-import "./chunk-W4FLPBQ7.js";
-import "./chunk-KBI3NBN2.js";
+} from "./chunk-DG47UECF.js";
+import "./chunk-YK6D5OG5.js";
+import "./chunk-LBIFE7TH.js";
+import "./chunk-TZLSNJGY.js";
+import "./chunk-AGW4OHSE.js";
+import "./chunk-X4FRGXZ2.js";
+import "./chunk-EWSUQW5Z.js";
+import "./chunk-JRBUHAMV.js";
+import "./chunk-DJHCSAW2.js";
+import "./chunk-S3YJRHDW.js";
+import "./chunk-RQG4XZAH.js";
 import {
   ANALYTICS_DECISION_PATH,
   ANALYTICS_PROVIDERS,
@@ -863,7 +863,7 @@ import {
   skillMetadataDeprecations,
   splitSkillFrontmatter,
   toLoadedSkill
-} from "./chunk-SBTHC7O3.js";
+} from "./chunk-IM4SPZYJ.js";
 import {
   CancelledError,
   DecisionPacketCorruptError,
@@ -900,10 +900,10 @@ import {
   setEngineLogger,
   toEngineError,
   writeProjectSecret
-} from "./chunk-N6OZBLE3.js";
-import "./chunk-YPOHZLD5.js";
-import "./chunk-XMAWMMAX.js";
-import "./chunk-Q5YP4CXZ.js";
+} from "./chunk-INY4H52L.js";
+import "./chunk-IIA7LV3W.js";
+import "./chunk-AQVUQC5D.js";
+import "./chunk-A4RG3MZP.js";
 import {
   COMPLEXITY_LEVELS,
   LANES,
@@ -911,30 +911,30 @@ import {
   RISK_LEVELS,
   SchemaValidator,
   selectLane
-} from "./chunk-3IRFLQKS.js";
-import "./chunk-TZCIQC7B.js";
-import "./chunk-DZSC6KCZ.js";
+} from "./chunk-N33SWINQ.js";
+import "./chunk-PNIKFPIG.js";
+import "./chunk-W4STXZAS.js";
 import {
   findPackageRoot,
   getPackageRoot,
   getRuntimeRoot,
   getRuntimeTemplatesRoot
-} from "./chunk-NCABIBTI.js";
-import "./chunk-SIRXYFLU.js";
-import "./chunk-YQXCMPNU.js";
-import "./chunk-J4QODNJ7.js";
-import "./chunk-DXLUDYVF.js";
-import "./chunk-CXOSO3MD.js";
+} from "./chunk-MQ3NCZLR.js";
+import "./chunk-JCKVCJWN.js";
+import "./chunk-DCXI54PW.js";
+import "./chunk-QUAFYZKS.js";
+import "./chunk-DBYPXUR6.js";
+import "./chunk-RI6GLZML.js";
 import {
   deriveSlug,
   isSlugSafe
-} from "./chunk-N5NGAL5F.js";
-import "./chunk-SDHAID2P.js";
+} from "./chunk-67Y3GIWC.js";
+import "./chunk-CHKUF7O2.js";
 import {
   PATHS,
   REGISTRIES
-} from "./chunk-OIZMTBKP.js";
-import "./chunk-G5ZPBAMA.js";
+} from "./chunk-7Q6EAGLN.js";
+import "./chunk-ALT4ZLQ4.js";
 export {
   ACTIVE_CAPABILITIES,
   ACTIVE_CAPABILITY_ORDER,

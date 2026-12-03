@@ -2,13 +2,13 @@
 import { createRequire as __paqadCreateRequire } from 'module'; const require = __paqadCreateRequire(import.meta.url);
 import {
   holdRefreshContextLock
-} from "../chunk-N6NQRN2O.js";
+} from "../chunk-2C2O2BAI.js";
 import {
   runPrune,
   shouldDebounce,
   touchMarker,
   triggerRefresh
-} from "../chunk-KINJD3MR.js";
+} from "../chunk-HSPJTQSR.js";
 import {
   buildStageBrief,
   candidatesNeedingDecision,
@@ -16,32 +16,32 @@ import {
   recordRecipeInjected,
   resolveBriefSession,
   stageCommandLines
-} from "../chunk-V2VUFQU7.js";
-import "../chunk-2HUQT32X.js";
+} from "../chunk-FZ5VWJGY.js";
+import "../chunk-OQ4OAMWF.js";
 import {
   stageSettingsReport,
   writeStageSettings
-} from "../chunk-ORCTOAD5.js";
+} from "../chunk-EY2IQF7V.js";
 import {
   buildStageReport,
   stageReportOptions,
   stageStartRefusal,
   unknownAgentReport
-} from "../chunk-J77G72UX.js";
+} from "../chunk-V7O3THP5.js";
 import {
   allChangedFiles,
   readLastUpdateRecord,
   writeLastUpdateRecord
-} from "../chunk-53M3TVUZ.js";
+} from "../chunk-V3MBNSJB.js";
 import {
   DISABLED_SESSION_DOC_TYPE
-} from "../chunk-IUHQ5ZOK.js";
+} from "../chunk-I7PRQ34Y.js";
 import {
   addRule,
   cleanRuleText,
   editRuleText,
   removeRuleBullet
-} from "../chunk-F7UK6TLL.js";
+} from "../chunk-QBK2WO6P.js";
 import {
   AGENT_MEMORY_MAX_BYTES,
   AGENT_PERMISSION_ALLOW,
@@ -508,7 +508,7 @@ import {
   writeView,
   writeWorktreeInclude,
   writeYamlAtomic
-} from "../chunk-RLNI3QVQ.js";
+} from "../chunk-7VRJA3OD.js";
 import {
   decodeReceiptStatement,
   latestFeatureReceipt,
@@ -519,18 +519,18 @@ import {
   readReceiptEvidenceRows,
   verifyEvidenceSeal,
   verifyReceiptSeal
-} from "../chunk-RNJYQXUB.js";
-import "../chunk-P5A6GOLX.js";
+} from "../chunk-3FA4SIPY.js";
+import "../chunk-PPBAB36L.js";
 import {
   CONTINUE_PROMPT,
   continueLane,
   readUsageStopFile,
   stageWords,
   usageStopSentence
-} from "../chunk-2BUKY3IM.js";
-import "../chunk-ATJWQGKX.js";
-import "../chunk-A7CMZ6NE.js";
-import "../chunk-VF5UMAYR.js";
+} from "../chunk-DC3JBALR.js";
+import "../chunk-WDEA43GE.js";
+import "../chunk-MTQ7EYVG.js";
+import "../chunk-IN6PKTL2.js";
 import {
   SKIP_NEEDS_REASON_LINE,
   SKIP_NOT_ALLOWED_LINE,
@@ -553,7 +553,7 @@ import {
   stillWaitingLine,
   writeHld,
   writeHldMarkdown
-} from "../chunk-I6ZUZCDO.js";
+} from "../chunk-LEUBHO4E.js";
 import {
   PROJECT_RULES_DIR,
   RULES_ROOT,
@@ -582,10 +582,10 @@ import {
   writeDetectionReport,
   writeFrameworkVersionPreservingTimestamp,
   writeStackInventory
-} from "../chunk-DUJJB6L3.js";
+} from "../chunk-ZG762MJB.js";
 import {
   estimateTokens
-} from "../chunk-FQVAS2WV.js";
+} from "../chunk-SPJWHSGG.js";
 import {
   CHIEF_ROLE,
   EXPERT_OWNS,
@@ -593,17 +593,17 @@ import {
   recordSeatedRows,
   recordWritingRow,
   scanTranscriptLines
-} from "../chunk-Q4QQXZKI.js";
+} from "../chunk-DSJKLIVS.js";
 import {
   ADAPTER_TYPES,
   stageLedgerEra
-} from "../chunk-C3FH5AYD.js";
-import "../chunk-737HG7FX.js";
-import "../chunk-G53ONLCQ.js";
+} from "../chunk-ERHYWP35.js";
+import "../chunk-6ZPBMH5N.js";
+import "../chunk-4KLVWY26.js";
 import {
   legacyAfterWindowLines
-} from "../chunk-4REQDDGT.js";
-import "../chunk-ZS4WHZRL.js";
+} from "../chunk-IEHK2B6X.js";
+import "../chunk-DTKAHMBE.js";
 import {
   compileRules,
   createEvidence,
@@ -612,11 +612,11 @@ import {
   queryPatterns,
   syncModuleHealth,
   writeCompiledRules
-} from "../chunk-XEYAHLV4.js";
+} from "../chunk-IN3PFUC2.js";
 import {
   appendRouteTurn,
   readRouteTurns
-} from "../chunk-KQPZG2PL.js";
+} from "../chunk-ULIZYJXB.js";
 import {
   CONTAINER_PROCESS_CAP,
   CONTAINER_WRAPPERS,
@@ -655,7 +655,7 @@ import {
   runCommandChain,
   tokenizeCommand,
   validatePackAt
-} from "../chunk-PWFCVZ2G.js";
+} from "../chunk-4CBDTUPF.js";
 import {
   MODULE_REGISTRIES_UNIT,
   ONBOARDING_STAGES,
@@ -669,15 +669,15 @@ import {
   stagesBefore,
   statusLine,
   unitRowsForStage
-} from "../chunk-AZJKHGDU.js";
+} from "../chunk-FGCHG6JK.js";
 import {
   appendHooksLog
-} from "../chunk-Q2UJ4277.js";
+} from "../chunk-OJEFCP53.js";
 import {
   FRAMEWORK_PACKAGE_MAP,
   getLegacyCapabilities,
   getPrimaryStack
-} from "../chunk-QH24XXMK.js";
+} from "../chunk-4COHVRS5.js";
 import {
   CHECKS_RUNNING_CEILING_MS,
   clearAgentRunRecord,
@@ -686,14 +686,14 @@ import {
   processStartTime,
   writeAgentRunRecord,
   writeChecksRunningMarker
-} from "../chunk-FIC2T6U6.js";
+} from "../chunk-QJOPAZSX.js";
 import {
   PAQAD_STATUS_GLYPH
-} from "../chunk-4G4OZ2AS.js";
+} from "../chunk-OUF7NPND.js";
 import {
   describeOptionalEngine
-} from "../chunk-BB4FFWWN.js";
-import "../chunk-ATNP7GR3.js";
+} from "../chunk-ELCNLRJF.js";
+import "../chunk-ZAFS47DS.js";
 import {
   addRuleEntry,
   applyRuleScriptMap,
@@ -706,49 +706,49 @@ import {
   runFixtures,
   setRuleText,
   upsertScriptEntry
-} from "../chunk-MGLADU3P.js";
+} from "../chunk-TUPNVSPY.js";
 import {
   isOnPath,
   loadRuleScriptMap,
   missingBinaries,
   parseScriptHeader,
   runPool
-} from "../chunk-67QXUKVB.js";
+} from "../chunk-IRS2OOAX.js";
 import {
   scanWorkingTree
-} from "../chunk-7GJRFLQ5.js";
+} from "../chunk-CMK42U6O.js";
 import {
   CHANGE_METRICS_RUN_DOC_TYPE,
   RULE_RUN_DOC_TYPE
-} from "../chunk-NNVKQENX.js";
-import "../chunk-HEJGITDA.js";
+} from "../chunk-XQXU3AYE.js";
+import "../chunk-6ZPCZ2MN.js";
 import {
   activeChangeFiles,
   isTestFile,
   loadChangeEvidence,
   readGitChangedFiles
-} from "../chunk-G3AYNAEG.js";
+} from "../chunk-ZYLOJX5U.js";
 import {
   markerNarrationLine
-} from "../chunk-V4GTQDGT.js";
+} from "../chunk-6QBYLATC.js";
 import {
   bundleArtifactFile,
   checkBundleArtifacts,
   classifyBundlePath,
   laneRunsSpecPipeline,
   normalizeArtifactPath
-} from "../chunk-ODIB57G2.js";
+} from "../chunk-BFYZ42EP.js";
 import {
   compositionForRoute,
   readSessionRoute,
   writeSessionRoute
-} from "../chunk-OJKPIK52.js";
+} from "../chunk-J3ES2APV.js";
 import {
   ROUTED_WORKFLOWS,
   isFeatureDevelopmentRoute,
   readWorkflowState,
   writeWorkflowState
-} from "../chunk-2TD6SROM.js";
+} from "../chunk-IOZTJFNQ.js";
 import {
   AUTO_RESPONDER,
   DECISION_CATEGORIES,
@@ -807,10 +807,10 @@ import {
   slicesView,
   suggestEarlierAnswer,
   titleActiveFeature
-} from "../chunk-LUO4KXM7.js";
+} from "../chunk-O4KNFUW7.js";
 import {
   moneyText
-} from "../chunk-TL46Z4SF.js";
+} from "../chunk-5SB4YTFK.js";
 import {
   appendModuleMapEvent,
   canTransition,
@@ -828,7 +828,7 @@ import {
   readRawModuleMap,
   reconcileModuleMap,
   writeDecision
-} from "../chunk-JBSYQZSC.js";
+} from "../chunk-7QSLW3AK.js";
 import {
   appendEvent,
   createRun,
@@ -839,7 +839,7 @@ import {
   readTextOrNull,
   requireRun,
   updateRun
-} from "../chunk-NF56FCLJ.js";
+} from "../chunk-U6YQ4XBT.js";
 import {
   ACTIVE_CAPABILITIES,
   DOMAIN_STACK_MAP,
@@ -852,20 +852,20 @@ import {
   syncProjectProfile,
   validateCapabilitiesForStack,
   writeProjectProfile
-} from "../chunk-RHZ776L3.js";
-import "../chunk-74OT3B42.js";
+} from "../chunk-FFG6Z43K.js";
+import "../chunk-PYDVHE4G.js";
 import {
   hudCostCachePath,
   writeFileAtomic
-} from "../chunk-6DBZVCAX.js";
+} from "../chunk-DG47UECF.js";
 import {
   toPosixPath,
   toProjectRelativePath,
   toSlashPath
-} from "../chunk-DE72RWA7.js";
+} from "../chunk-YK6D5OG5.js";
 import {
   require_out
-} from "../chunk-5KDVEW3I.js";
+} from "../chunk-LBIFE7TH.js";
 import {
   GIT_CHECKPOINT_REFS,
   TICKET_ACTION_IDS,
@@ -894,24 +894,24 @@ import {
   settleTicketAction,
   stampFeatureDocument,
   stampMergeCommit
-} from "../chunk-OP22TLPJ.js";
-import "../chunk-I6DM6M2H.js";
+} from "../chunk-TZLSNJGY.js";
+import "../chunk-AGW4OHSE.js";
 import {
   execa,
   parseCommandString
-} from "../chunk-QA3JJM6G.js";
+} from "../chunk-X4FRGXZ2.js";
 import {
   withFileLockSync
-} from "../chunk-XYUE3COW.js";
+} from "../chunk-EWSUQW5Z.js";
 import {
   releaseFileLock,
   releaseLock,
   tryAcquireFileLock,
   tryAcquireLock
-} from "../chunk-DPRQWAIN.js";
+} from "../chunk-JRBUHAMV.js";
 import {
   describeEarlierWork
-} from "../chunk-T3CMC5BW.js";
+} from "../chunk-DJHCSAW2.js";
 import {
   ORCHESTRATOR_AGENT,
   laneRank,
@@ -920,7 +920,7 @@ import {
   readChangeConstants,
   readFeatureRecord,
   resolveAgentIdentity
-} from "../chunk-W4FLPBQ7.js";
+} from "../chunk-S3YJRHDW.js";
 import {
   AGENT_ATTACHED_JOURNEY,
   HEAVY_RUN_RECLAIM_KIND,
@@ -939,7 +939,7 @@ import {
   sha256Hex,
   stampBundleRow,
   validateVisualEvidenceRecord
-} from "../chunk-KBI3NBN2.js";
+} from "../chunk-RQG4XZAH.js";
 import {
   AGENT_HOST_TARGETS,
   CHIEF_ARCHITECT_AGENT_NAME,
@@ -961,7 +961,7 @@ import {
   splitSkillFrontmatter,
   stageForAgentName,
   stripPluginAgentNamespace
-} from "../chunk-SBTHC7O3.js";
+} from "../chunk-IM4SPZYJ.js";
 import {
   DecisionPacketCorruptError,
   FrameworkError,
@@ -969,17 +969,17 @@ import {
   SchemaVersionError,
   engineLog,
   getProjectSecret
-} from "../chunk-N6OZBLE3.js";
+} from "../chunk-INY4H52L.js";
 import {
   readGitState
-} from "../chunk-YPOHZLD5.js";
+} from "../chunk-IIA7LV3W.js";
 import {
   detectTicketLinks,
   detectTicketRefs
-} from "../chunk-XMAWMMAX.js";
+} from "../chunk-AQVUQC5D.js";
 import {
   currentDisplayName
-} from "../chunk-Q5YP4CXZ.js";
+} from "../chunk-A4RG3MZP.js";
 import {
   DEFAULT_EXISTING_SURFACE_TOKENS,
   DEFAULT_LOCAL_EMBEDDING_MODEL,
@@ -1011,28 +1011,28 @@ import {
   stripRuleMarker,
   syncFrameworkConfig,
   versionAtLeast
-} from "../chunk-3IRFLQKS.js";
+} from "../chunk-N33SWINQ.js";
 import {
   DEFAULT_BASE_BRANCH,
   DEFAULT_TRACKER_PATTERNS,
   isNewerTeamFile,
   newerTeamFileLine,
   renderDefaultGitWorkflowFile
-} from "../chunk-TZCIQC7B.js";
+} from "../chunk-PNIKFPIG.js";
 import {
   renameWithRetry,
   renameWithRetrySync
-} from "../chunk-DZSC6KCZ.js";
+} from "../chunk-W4STXZAS.js";
 import {
   getPackageRoot,
   getRuntimeRoot
-} from "../chunk-NCABIBTI.js";
+} from "../chunk-MQ3NCZLR.js";
 import {
   displayName
-} from "../chunk-SIRXYFLU.js";
+} from "../chunk-JCKVCJWN.js";
 import {
   require_dist
-} from "../chunk-YQXCMPNU.js";
+} from "../chunk-DCXI54PW.js";
 import {
   appendStampedRowToUnit,
   foldByOrdinal,
@@ -1041,14 +1041,14 @@ import {
   readUnitFile,
   sessionLedgerDir,
   stampSessionRow
-} from "../chunk-J4QODNJ7.js";
+} from "../chunk-QUAFYZKS.js";
 import {
   explicitSessionHint,
   keepingLedgerSessionCache,
   readLedgerSessionId,
   resolveSessionId
-} from "../chunk-DXLUDYVF.js";
-import "../chunk-CXOSO3MD.js";
+} from "../chunk-DBYPXUR6.js";
+import "../chunk-RI6GLZML.js";
 import {
   ULID_BODY,
   chatRagPath,
@@ -1060,17 +1060,17 @@ import {
   isSlugSafe,
   parseFeatureDirName,
   ulid
-} from "../chunk-N5NGAL5F.js";
+} from "../chunk-67Y3GIWC.js";
 import {
   join
-} from "../chunk-SDHAID2P.js";
+} from "../chunk-CHKUF7O2.js";
 import {
   PATHS
-} from "../chunk-OIZMTBKP.js";
+} from "../chunk-7Q6EAGLN.js";
 import {
   __toESM,
   init_esm_shims
-} from "../chunk-G5ZPBAMA.js";
+} from "../chunk-ALT4ZLQ4.js";
 
 // src/cli/index.ts
 init_esm_shims();
@@ -43498,8 +43498,8 @@ function defaultSliceGateSteps(options) {
   const rules = async (files) => {
     if (files.length === 0) return [];
     const [{ enforceRuleScripts }, { resolveRuleComplianceMode }] = await Promise.all([
-      import("../enforce-FFCALDEK.js"),
-      import("../capability-WUQOXUV3.js")
+      import("../enforce-UZODWX64.js"),
+      import("../capability-C7IZFWCY.js")
     ]);
     const result2 = await enforceRuleScripts({
       projectRoot,

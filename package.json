@@ -1,6 +1,6 @@
 {
   "name": "paqad-ai",
-  "version": "1.135.0",
+  "version": "1.136.0",
   "description": "Spec-driven development framework — AI agents that think before they type",
   "type": "module",
   "license": "MIT",
@@ -18,6 +18,6 @@
   },
   "paqadEngines": {
     "@huggingface/transformers": "4.3.2",
-    "openai": "7.62.0"
+    "openai": "7.65.0"
   }
 }

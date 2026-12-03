@@ -2,7 +2,7 @@
   "name": "paqad",
   "displayName": "paqad",
   "description": "Your team's rules, enforced at edit time, with evidence for every change.",
-  "version": "1.135.0",
+  "version": "1.136.0",
   "author": {
     "name": "Eliyce",
     "email": "hello@eliyce.com",
@@ -55,6 +55,13 @@
       "title": "Cohere API key",
       "description": "Only needed if you turn on reranking with the cohere backend. Stored in your system credential store.",
       "sensitive": true,
+      "required": false
+    },
+    "systems": {
+      "type": "string",
+      "title": "Systems",
+      "description": "Paste your systems JSON: each system name with the list of its Jira, Confluence, SharePoint, Google Drive and GitHub links.",
+      "sensitive": false,
       "required": false
     }
   }
