@@ -511,14 +511,14 @@ import {
   writeSkillIndexFromArtifacts,
   writeVerdictAgreement,
   writeVerificationEvidence
-} from "./chunk-OEYSOFRW.js";
-import "./chunk-X67XDT6N.js";
-import "./chunk-YHNLLU3N.js";
-import "./chunk-2GBRWNRP.js";
+} from "./chunk-RBQOAB6R.js";
+import "./chunk-7TY7HRY2.js";
+import "./chunk-DAZAYWXV.js";
+import "./chunk-REEHPLY7.js";
 import "./chunk-WDEA43GE.js";
 import "./chunk-MTQ7EYVG.js";
-import "./chunk-XLJKUDYC.js";
-import "./chunk-ZMMNILFL.js";
+import "./chunk-B3P6V3EN.js";
+import "./chunk-IWACPIOF.js";
 import {
   EcosystemParserRegistry,
   StackIntrospector,
@@ -536,7 +536,7 @@ import {
   writeJsonPreservingTimestamp,
   writeOnboardingManifest,
   writeProjectProfile
-} from "./chunk-FMDVT3BE.js";
+} from "./chunk-HN2LMFCU.js";
 import "./chunk-SPJWHSGG.js";
 import {
   AGENT_ROLES,
@@ -545,13 +545,13 @@ import {
   ROLE_TOKEN_BUDGETS,
   resolveContextBudgetForModel,
   resolveContextBudgetForModelTier
-} from "./chunk-W4R4AEJF.js";
+} from "./chunk-6FZG5FIS.js";
 import {
   ADAPTER_TYPES
 } from "./chunk-ERHYWP35.js";
-import "./chunk-QPHI3THW.js";
+import "./chunk-MCHBWFXR.js";
 import "./chunk-4KLVWY26.js";
-import "./chunk-4HGIZWAQ.js";
+import "./chunk-IKB6FQ5T.js";
 import {
   HEURISTIC_TOKENIZER_VERSION,
   clearTokenizerCache,
@@ -621,8 +621,8 @@ import {
   writeCompiledRules,
   writeModuleHealth,
   writeModuleHealthProfile
-} from "./chunk-NYMFW75X.js";
-import "./chunk-TB37IHU7.js";
+} from "./chunk-S6UQBCVE.js";
+import "./chunk-KDBAZYCQ.js";
 import {
   AstChunker,
   CHUNKER_VERSION,
@@ -683,8 +683,8 @@ import {
   suggestPatternsForProject,
   toCrsCollectionId,
   validatePackAt
-} from "./chunk-D5DOMFE7.js";
-import "./chunk-XJRPUOOE.js";
+} from "./chunk-QP76X6VX.js";
+import "./chunk-JO2IPAU2.js";
 import "./chunk-OJEFCP53.js";
 import {
   FRAMEWORK_PACKAGE_MAP,
@@ -693,21 +693,21 @@ import {
   getLegacyCapabilities,
   getPrimaryStack,
   summarizeStack
-} from "./chunk-Q7HH6PSO.js";
+} from "./chunk-Y72M5GYY.js";
 import "./chunk-QJOPAZSX.js";
 import "./chunk-OUF7NPND.js";
 import "./chunk-ELCNLRJF.js";
 import "./chunk-ZAFS47DS.js";
-import "./chunk-5JE3J3NN.js";
-import "./chunk-LBHKEN6Q.js";
+import "./chunk-5P3J3ND5.js";
+import "./chunk-XMYMD4LA.js";
 import "./chunk-CMK42U6O.js";
-import "./chunk-VZ3JOROV.js";
+import "./chunk-6LORUWAT.js";
 import "./chunk-6ZPCZ2MN.js";
-import "./chunk-SSC72LO3.js";
-import "./chunk-K5K72JZJ.js";
-import "./chunk-JLB73YZV.js";
-import "./chunk-C7QXLRAF.js";
-import "./chunk-VW2B3TBJ.js";
+import "./chunk-3ZEPLBKD.js";
+import "./chunk-RMHKQXUK.js";
+import "./chunk-QH3IMCUP.js";
+import "./chunk-S55HOWV4.js";
+import "./chunk-TAMEF6BU.js";
 import {
   ALWAYS_LABEL,
   DECISION_AUDIT_EVENTS,
@@ -784,7 +784,7 @@ import {
   titleCheckFor,
   toDecisionRecord,
   validateDecisionPacket
-} from "./chunk-DV7NKTNQ.js";
+} from "./chunk-YYQJIUGJ.js";
 import "./chunk-5SB4YTFK.js";
 import "./chunk-7QSLW3AK.js";
 import "./chunk-U6YQ4XBT.js";
@@ -797,7 +797,7 @@ import {
   STACK_CAPABILITIES_MAP,
   isStack,
   validateCapabilitiesForStack
-} from "./chunk-YRZ6GKBU.js";
+} from "./chunk-HDUU4EDE.js";
 import "./chunk-PYDVHE4G.js";
 import {
   HUD_COST_CACHE_SUFFIX,
@@ -815,14 +815,14 @@ import {
 } from "./chunk-DG47UECF.js";
 import "./chunk-YK6D5OG5.js";
 import "./chunk-LBIFE7TH.js";
-import "./chunk-ZCZ4FE34.js";
-import "./chunk-74M6HLO2.js";
+import "./chunk-TC6DHTMT.js";
+import "./chunk-VAP3AZPY.js";
 import "./chunk-X4FRGXZ2.js";
 import "./chunk-EWSUQW5Z.js";
 import "./chunk-JRBUHAMV.js";
 import "./chunk-DJHCSAW2.js";
-import "./chunk-RZDCS56V.js";
-import "./chunk-LVBP7V3I.js";
+import "./chunk-U3BSQOHM.js";
+import "./chunk-EYAL66CU.js";
 import {
   ANALYTICS_DECISION_PATH,
   ANALYTICS_PROVIDERS,
@@ -863,7 +863,7 @@ import {
   skillMetadataDeprecations,
   splitSkillFrontmatter,
   toLoadedSkill
-} from "./chunk-YGC4WN22.js";
+} from "./chunk-WMWFHFRW.js";
 import {
   CancelledError,
   DecisionPacketCorruptError,
@@ -900,7 +900,7 @@ import {
   setEngineLogger,
   toEngineError,
   writeProjectSecret
-} from "./chunk-TEPEFUJ6.js";
+} from "./chunk-6AOFIYRV.js";
 import "./chunk-IIA7LV3W.js";
 import "./chunk-AQVUQC5D.js";
 import "./chunk-A4RG3MZP.js";
@@ -911,7 +911,7 @@ import {
   RISK_LEVELS,
   SchemaValidator,
   selectLane
-} from "./chunk-42573RTV.js";
+} from "./chunk-IUO3DG75.js";
 import "./chunk-PNIKFPIG.js";
 import "./chunk-W4STXZAS.js";
 import {

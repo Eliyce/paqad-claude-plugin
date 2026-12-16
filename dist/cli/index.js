@@ -8,7 +8,7 @@ import {
   shouldDebounce,
   touchMarker,
   triggerRefresh
-} from "../chunk-BIBSKCA7.js";
+} from "../chunk-76B6RKQI.js";
 import {
   buildStageBrief,
   candidatesNeedingDecision,
@@ -16,18 +16,18 @@ import {
   recordRecipeInjected,
   resolveBriefSession,
   stageCommandLines
-} from "../chunk-UA332Y6U.js";
-import "../chunk-2SSK5XCD.js";
+} from "../chunk-D6WC7K6T.js";
+import "../chunk-7DXENEAA.js";
 import {
   stageSettingsReport,
   writeStageSettings
-} from "../chunk-YDQOPPVL.js";
+} from "../chunk-WSVCFY65.js";
 import {
   buildStageReport,
   stageReportOptions,
   stageStartRefusal,
   unknownAgentReport
-} from "../chunk-KDHR4F63.js";
+} from "../chunk-7IG7VWFG.js";
 import {
   allChangedFiles,
   readLastUpdateRecord,
@@ -41,7 +41,7 @@ import {
   cleanRuleText,
   editRuleText,
   removeRuleBullet
-} from "../chunk-44PZXWJ4.js";
+} from "../chunk-IQPDYCS6.js";
 import {
   AGENT_MEMORY_MAX_BYTES,
   AGENT_PERMISSION_ALLOW,
@@ -508,7 +508,7 @@ import {
   writeView,
   writeWorktreeInclude,
   writeYamlAtomic
-} from "../chunk-OEYSOFRW.js";
+} from "../chunk-RBQOAB6R.js";
 import {
   decodeReceiptStatement,
   latestFeatureReceipt,
@@ -519,18 +519,18 @@ import {
   readReceiptEvidenceRows,
   verifyEvidenceSeal,
   verifyReceiptSeal
-} from "../chunk-X67XDT6N.js";
-import "../chunk-YHNLLU3N.js";
+} from "../chunk-7TY7HRY2.js";
+import "../chunk-DAZAYWXV.js";
 import {
   CONTINUE_PROMPT,
   continueLane,
   readUsageStopFile,
   stageWords,
   usageStopSentence
-} from "../chunk-2GBRWNRP.js";
+} from "../chunk-REEHPLY7.js";
 import "../chunk-WDEA43GE.js";
 import "../chunk-MTQ7EYVG.js";
-import "../chunk-XLJKUDYC.js";
+import "../chunk-B3P6V3EN.js";
 import {
   SKIP_NEEDS_REASON_LINE,
   SKIP_NOT_ALLOWED_LINE,
@@ -553,7 +553,7 @@ import {
   stillWaitingLine,
   writeHld,
   writeHldMarkdown
-} from "../chunk-ZMMNILFL.js";
+} from "../chunk-IWACPIOF.js";
 import {
   PROJECT_RULES_DIR,
   RULES_ROOT,
@@ -582,7 +582,7 @@ import {
   writeDetectionReport,
   writeFrameworkVersionPreservingTimestamp,
   writeStackInventory
-} from "../chunk-FMDVT3BE.js";
+} from "../chunk-HN2LMFCU.js";
 import {
   estimateTokens
 } from "../chunk-SPJWHSGG.js";
@@ -593,16 +593,16 @@ import {
   recordSeatedRows,
   recordWritingRow,
   scanTranscriptLines
-} from "../chunk-W4R4AEJF.js";
+} from "../chunk-6FZG5FIS.js";
 import {
   ADAPTER_TYPES,
   stageLedgerEra
 } from "../chunk-ERHYWP35.js";
-import "../chunk-QPHI3THW.js";
+import "../chunk-MCHBWFXR.js";
 import "../chunk-4KLVWY26.js";
 import {
   legacyAfterWindowLines
-} from "../chunk-4HGIZWAQ.js";
+} from "../chunk-IKB6FQ5T.js";
 import "../chunk-DTKAHMBE.js";
 import {
   compileRules,
@@ -612,11 +612,11 @@ import {
   queryPatterns,
   syncModuleHealth,
   writeCompiledRules
-} from "../chunk-NYMFW75X.js";
+} from "../chunk-S6UQBCVE.js";
 import {
   appendRouteTurn,
   readRouteTurns
-} from "../chunk-TB37IHU7.js";
+} from "../chunk-KDBAZYCQ.js";
 import {
   CONTAINER_PROCESS_CAP,
   CONTAINER_WRAPPERS,
@@ -655,7 +655,7 @@ import {
   runCommandChain,
   tokenizeCommand,
   validatePackAt
-} from "../chunk-D5DOMFE7.js";
+} from "../chunk-QP76X6VX.js";
 import {
   MODULE_REGISTRIES_UNIT,
   ONBOARDING_STAGES,
@@ -669,7 +669,7 @@ import {
   stagesBefore,
   statusLine,
   unitRowsForStage
-} from "../chunk-XJRPUOOE.js";
+} from "../chunk-JO2IPAU2.js";
 import {
   appendHooksLog
 } from "../chunk-OJEFCP53.js";
@@ -677,7 +677,7 @@ import {
   FRAMEWORK_PACKAGE_MAP,
   getLegacyCapabilities,
   getPrimaryStack
-} from "../chunk-Q7HH6PSO.js";
+} from "../chunk-Y72M5GYY.js";
 import {
   CHECKS_RUNNING_CEILING_MS,
   clearAgentRunRecord,
@@ -706,49 +706,49 @@ import {
   runFixtures,
   setRuleText,
   upsertScriptEntry
-} from "../chunk-5JE3J3NN.js";
+} from "../chunk-5P3J3ND5.js";
 import {
   isOnPath,
   loadRuleScriptMap,
   missingBinaries,
   parseScriptHeader,
   runPool
-} from "../chunk-LBHKEN6Q.js";
+} from "../chunk-XMYMD4LA.js";
 import {
   scanWorkingTree
 } from "../chunk-CMK42U6O.js";
 import {
   CHANGE_METRICS_RUN_DOC_TYPE,
   RULE_RUN_DOC_TYPE
-} from "../chunk-VZ3JOROV.js";
+} from "../chunk-6LORUWAT.js";
 import "../chunk-6ZPCZ2MN.js";
 import {
   activeChangeFiles,
   isTestFile,
   loadChangeEvidence,
   readGitChangedFiles
-} from "../chunk-SSC72LO3.js";
+} from "../chunk-3ZEPLBKD.js";
 import {
   markerNarrationLine
-} from "../chunk-K5K72JZJ.js";
+} from "../chunk-RMHKQXUK.js";
 import {
   bundleArtifactFile,
   checkBundleArtifacts,
   classifyBundlePath,
   laneRunsSpecPipeline,
   normalizeArtifactPath
-} from "../chunk-JLB73YZV.js";
+} from "../chunk-QH3IMCUP.js";
 import {
   compositionForRoute,
   readSessionRoute,
   writeSessionRoute
-} from "../chunk-C7QXLRAF.js";
+} from "../chunk-S55HOWV4.js";
 import {
   ROUTED_WORKFLOWS,
   isFeatureDevelopmentRoute,
   readWorkflowState,
   writeWorkflowState
-} from "../chunk-VW2B3TBJ.js";
+} from "../chunk-TAMEF6BU.js";
 import {
   AUTO_RESPONDER,
   DECISION_CATEGORIES,
@@ -807,7 +807,7 @@ import {
   slicesView,
   suggestEarlierAnswer,
   titleActiveFeature
-} from "../chunk-DV7NKTNQ.js";
+} from "../chunk-YYQJIUGJ.js";
 import {
   moneyText
 } from "../chunk-5SB4YTFK.js";
@@ -852,7 +852,7 @@ import {
   syncProjectProfile,
   validateCapabilitiesForStack,
   writeProjectProfile
-} from "../chunk-YRZ6GKBU.js";
+} from "../chunk-HDUU4EDE.js";
 import "../chunk-PYDVHE4G.js";
 import {
   hudCostCachePath,
@@ -894,8 +894,8 @@ import {
   settleTicketAction,
   stampFeatureDocument,
   stampMergeCommit
-} from "../chunk-ZCZ4FE34.js";
-import "../chunk-74M6HLO2.js";
+} from "../chunk-TC6DHTMT.js";
+import "../chunk-VAP3AZPY.js";
 import {
   execa,
   parseCommandString
@@ -920,7 +920,7 @@ import {
   readChangeConstants,
   readFeatureRecord,
   resolveAgentIdentity
-} from "../chunk-RZDCS56V.js";
+} from "../chunk-U3BSQOHM.js";
 import {
   AGENT_ATTACHED_JOURNEY,
   HEAVY_RUN_RECLAIM_KIND,
@@ -939,7 +939,7 @@ import {
   sha256Hex,
   stampBundleRow,
   validateVisualEvidenceRecord
-} from "../chunk-LVBP7V3I.js";
+} from "../chunk-EYAL66CU.js";
 import {
   AGENT_HOST_TARGETS,
   CHIEF_ARCHITECT_AGENT_NAME,
@@ -961,7 +961,7 @@ import {
   splitSkillFrontmatter,
   stageForAgentName,
   stripPluginAgentNamespace
-} from "../chunk-YGC4WN22.js";
+} from "../chunk-WMWFHFRW.js";
 import {
   DecisionPacketCorruptError,
   FrameworkError,
@@ -969,7 +969,7 @@ import {
   SchemaVersionError,
   engineLog,
   getProjectSecret
-} from "../chunk-TEPEFUJ6.js";
+} from "../chunk-6AOFIYRV.js";
 import {
   readGitState
 } from "../chunk-IIA7LV3W.js";
@@ -1011,7 +1011,7 @@ import {
   stripRuleMarker,
   syncFrameworkConfig,
   versionAtLeast
-} from "../chunk-42573RTV.js";
+} from "../chunk-IUO3DG75.js";
 import {
   DEFAULT_BASE_BRANCH,
   DEFAULT_TRACKER_PATTERNS,
@@ -43498,8 +43498,8 @@ function defaultSliceGateSteps(options) {
   const rules = async (files) => {
     if (files.length === 0) return [];
     const [{ enforceRuleScripts }, { resolveRuleComplianceMode }] = await Promise.all([
-      import("../enforce-YDYS34U6.js"),
-      import("../capability-IOQKUWF7.js")
+      import("../enforce-JHXIV7C7.js"),
+      import("../capability-QE2AMVUX.js")
     ]);
     const result2 = await enforceRuleScripts({
       projectRoot,
